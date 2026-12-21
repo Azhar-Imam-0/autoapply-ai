@@ -18,6 +18,20 @@ export default function AuthCallbackPage() {
         return;
       }
 
+      // Google OAuth uses the PKCE authorization-code flow. Exchange the code
+      // before checking for the resulting Supabase session.
+      const params = new URLSearchParams(window.location.search);
+      const code = params.get("code");
+      if (code) {
+        const { error } = await supabase.auth.exchangeCodeForSession(code);
+        if (error) {
+          if (active) { setFailed(true); setMessage(error.message); }
+          return;
+        }
+        window.location.replace("/");
+        return;
+      }
+
       // Standard Supabase email templates return a session in the URL hash.
       const { data: sessionData } = await supabase.auth.getSession();
       if (sessionData.session) {
@@ -26,7 +40,6 @@ export default function AuthCallbackPage() {
       }
 
       // Custom email templates may return a token_hash in the query string.
-      const params = new URLSearchParams(window.location.search);
       const tokenHash = params.get("token_hash");
       const type = params.get("type") as EmailOtpType | null;
       if (tokenHash && type) {
