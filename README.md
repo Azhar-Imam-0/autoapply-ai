@@ -3,7 +3,10 @@
 A job discovery and application workspace for performance marketing, growth, paid media, e-commerce and adjacent roles.
 
 ## Current status
-Initial scaffold and database design. Not yet connected to Supabase, deployed, or authorized to submit applications.
+- Next.js dashboard scaffold committed.
+- Supabase project connected; database tables and private resume storage configured.
+- Email magic-link sign-in UI is being added.
+- Live job sourcing, profile/resume workflows and deployment are still in progress.
 
 ## Product rules
 - Sort verified job posting dates newest first; keep undated/unverified dates separate.
@@ -15,18 +18,24 @@ Initial scaffold and database design. Not yet connected to Supabase, deployed, o
 - Respect site terms, rate limits, authentication, CAPTCHAs and anti-bot controls.
 
 ## Stack
-Next.js App Router, TypeScript, Supabase Postgres and private Storage (planned).
+Next.js App Router, TypeScript, Supabase Postgres, Supabase Auth and private Storage.
 
 ## Local setup
 1. Install Node.js 20.9+.
-2. Run npm install.
-3. Copy .env.example to .env.local and add Supabase values.
-4. Run npm run dev.
+2. Run `npm install`.
+3. Copy `.env.example` to `.env.local`.
+4. Set `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`.
+5. Run `npm run dev`.
 
-The dashboard runs with demo data when Supabase credentials are absent. SQL migration: supabase/migrations/0001_initial_schema.sql.
+Use the project's publishable key in the browser. Never expose a Supabase secret/service-role key in client code or a `NEXT_PUBLIC_` variable.
+
+## Database
+Migrations:
+- `supabase/migrations/0001_initial_schema.sql`
+- `supabase/migrations/0002_private_resume_storage.sql`
 
 ## Security
-Never expose the Supabase service-role key in browser code. Enable Row Level Security and keep resumes in a private bucket.
+RLS is enabled on user-owned tables. Resume files are stored in a private bucket with user-folder policies. Keep candidate documents private and use authenticated access only.
 
 ## Roadmap
-See docs/ROADMAP.md. Job eligibility and employer requirements must be verified against the original listing before an application is prepared or submitted.
+See `docs/ROADMAP.md`. Job eligibility and employer requirements must be verified against the original listing before an application is prepared or submitted.
