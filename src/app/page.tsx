@@ -21,7 +21,7 @@ export default function Home(){
  const router=useRouter();
  const [uid,setUid]=useState(""); const [email,setEmail]=useState(""); const [name,setName]=useState("Candidate");
  const [active,setActive]=useState("Overview"); const [loading,setLoading]=useState(true); const [busy,setBusy]=useState(false); const [error,setError]=useState(""); const [notice,setNotice]=useState("");
- const [jobs,setJobs]=useState<Job[]>([]); const [sources,setSources]=useState<JobSource[]>([]); const [lastRun,setLastRun]=useState<IngestionRun|null>(null); const [freshOnly,setFreshOnly]=useState(false); const [matches,setMatches]=useState<Match[]>([]); const [applications,setApplications]=useState<Application[]>([]); const [profile,setProfile]=useState<Profile|null>(null); const [resumes,setResumes]=useState<Resume[]>([]);
+ const [jobs,setJobs]=useState<Job[]>([]); const [sources,setSources]=useState<JobSource[]>([]); const [lastRun,setLastRun]=useState<IngestionRun|null>(null); const [freshOnly,setFreshOnly]=useState(true); const [matches,setMatches]=useState<Match[]>([]); const [applications,setApplications]=useState<Application[]>([]); const [profile,setProfile]=useState<Profile|null>(null); const [resumes,setResumes]=useState<Resume[]>([]);
  const [query,setQuery]=useState(""); const [jobFilter,setJobFilter]=useState("all"); const [appFilter,setAppFilter]=useState("all");
  const supabase=createSupabaseBrowserClient();
  const loadData=useCallback(async(userId:string,userEmail:string,userName:string)=>{
