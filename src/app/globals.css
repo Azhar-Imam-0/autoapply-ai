@@ -14,3 +14,5 @@
 .settings-card ul{padding-left:18px;margin:0;display:grid;gap:10px}.settings-card li{font-size:11px;line-height:1.5;color:#68766e}
 @media(max-width:650px){.form-grid{grid-template-columns:1fr}.record-card{align-items:flex-start;flex-direction:column}.record-actions{justify-content:flex-start}.job-card{flex-wrap:wrap}.job-buttons{flex-direction:row;margin-left:51px}.job-source{gap:7px}}
 
+
+.source-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:10px 0 18px}.source-card{display:grid;gap:4px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:11px;min-width:0}.source-card b{font-size:11px;color:var(--ink)}.source-card span,.source-card small{font-size:9px;color:var(--muted);overflow-wrap:anywhere}.source-card .source-error{color:#a34d40}.section-heading p{font-size:10px;color:var(--muted);margin:5px 0 0}.toolbar .field{font-size:10px;color:var(--muted);margin:0}.toolbar .field input{width:auto}
