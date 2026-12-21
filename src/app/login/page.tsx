@@ -22,7 +22,7 @@ export default function LoginPage() {
     setLoading(true);
     const { error: signInError } = await supabase.auth.signInWithOtp({
       email: email.trim(),
-      options: { emailRedirectTo: `${window.location.origin}/auth/callback` },
+      options: { emailRedirectTo: `${process.env.NEXT_PUBLIC_APP_URL || window.location.origin}/auth/callback` },
     });
     setLoading(false);
     if (signInError) setError(signInError.message);
