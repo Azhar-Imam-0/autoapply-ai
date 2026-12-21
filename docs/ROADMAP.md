@@ -1,0 +1,12 @@
+# Roadmap
+- [x] Initialize Next.js + TypeScript dashboard.
+- [x] Add job sorting, broad role overlap and location eligibility helpers.
+- [x] Add initial Supabase schema with row-level security.
+- [ ] Connect Supabase project and authentication.
+- [ ] Add private resume upload and candidate profile editor.
+- [ ] Build source adapters for permitted job sources.
+- [ ] Add deduplication, posting-date evidence and location verification.
+- [ ] Add application answer drafting with source traceability.
+- [ ] Add application tracker and confirmation capture.
+- [ ] Add permitted browser-assisted form filling and submission safeguards.
+- [ ] Add tests, monitoring and deployment.
