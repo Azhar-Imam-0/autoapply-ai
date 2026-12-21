@@ -7,6 +7,7 @@ import { createSupabaseBrowserClient } from "@/lib/supabase";
 export default function LoginPage() {
   const [email, setEmail] = useState("");
   const [loading, setLoading] = useState(false);
+  const [googleLoading, setGoogleLoading] = useState(false);
   const [cooldown, setCooldown] = useState(0);
   const [message, setMessage] = useState("");
   const [error, setError] = useState("");
@@ -16,6 +17,27 @@ export default function LoginPage() {
     const timer = window.setTimeout(() => setCooldown(value => Math.max(0, value - 1)), 1000);
     return () => window.clearTimeout(timer);
   }, [cooldown]);
+
+  async function handleGoogleSignIn() {
+    if (googleLoading) return;
+    setMessage("");
+    setError("");
+    const supabase = createSupabaseBrowserClient();
+    if (!supabase) {
+      setError("Supabase is not configured. Add the project URL and publishable key to your deployment environment variables.");
+      return;
+    }
+
+    setGoogleLoading(true);
+    const { error: signInError } = await supabase.auth.signInWithOAuth({
+      provider: "google",
+      options: { redirectTo: `${window.location.origin}/auth/callback` },
+    });
+    if (signInError) {
+      setGoogleLoading(false);
+      setError(signInError.message);
+    }
+  }
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -58,10 +80,14 @@ export default function LoginPage() {
         <span className="eyebrow">YOUR CAREER WORKSPACE</span>
         <h1>Sign in to continue</h1>
         <p>We’ll email you a one-time secure link. No password required.</p>
+        <button type="button" onClick={handleGoogleSignIn} disabled={googleLoading || loading}>
+          {googleLoading ? "Connecting to Google…" : "Continue with Google"}
+        </button>
+        <div className="auth-divider" aria-hidden="true"><span>or use email</span></div>
         <form onSubmit={handleSubmit} className="auth-form">
           <label htmlFor="email">Email address</label>
           <input id="email" type="email" autoComplete="email" required value={email} onChange={e => setEmail(e.target.value)} placeholder="you@example.com" />
-          <button type="submit" disabled={loading || cooldown > 0}>
+          <button type="submit" disabled={loading || googleLoading || cooldown > 0}>
             {loading ? "Sending link…" : cooldown > 0 ? `Wait ${cooldown}s` : "Send sign-in link"}
           </button>
         </form>
