@@ -32,7 +32,9 @@ export default function Home(){
      supabase.from("job_matches").select("id,job_id,status,overlap_tags,jobs(*)").eq("user_id",userId),
      supabase.from("applications").select("id,job_id,status,created_at,submitted_at,application_url,notes,jobs(*)").eq("user_id",userId).order("created_at",{ascending:false}),
      supabase.from("candidate_profiles").select("*").eq("id",userId).maybeSingle(),
-     supabase.from("resumes").select("id,file_name,storage_path,is_primary,created_at").eq("user_id",userId).order("created_at",{ascending:false})
+     supabase.from("resumes").select("id,file_name,storage_path,is_primary,created_at").eq("user_id",userId).order("created_at",{ascending:false}),
+     supabase.from("job_sources").select("id,source_name,ats_type,enabled,last_checked_at,last_success_at,last_error,jobs_found").order("source_name"),
+     supabase.from("job_ingestion_runs").select("*").order("started_at",{ascending:false}).limit(1).maybeSingle()
    ]);
    const firstError=j.error||m.error||a.error||p.error||r.error||s.error||run.error;
    if(firstError)setError(firstError.message);
