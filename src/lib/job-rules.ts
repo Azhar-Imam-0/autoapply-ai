@@ -1,0 +1,8 @@
+import type { Job, LocationEligibility } from "./types";
+/** Verified posting dates first, newest to oldest. Undated/unverified records remain at the end. */
+export function sortJobsNewestFirst<T extends Pick<Job,"postedAt"|"postedDateVerified">>(jobs:T[]):T[]{return [...jobs].sort((a,b)=>{const av=Boolean(a.postedAt&&a.postedDateVerified&&!Number.isNaN(Date.parse(a.postedAt)));const bv=Boolean(b.postedAt&&b.postedDateVerified&&!Number.isNaN(Date.parse(b.postedAt)));if(av!==bv)return av?-1:1;if(!av||!bv)return 0;return Date.parse(b.postedAt!)-Date.parse(a.postedAt!);});}
+/** India: all modes. International: remote only, explicitly accepting India-based applicants. */
+export function classifyEligibility(input:{countryCode:string|null;workMode:Job["workMode"];explicitlyAcceptsIndia:boolean}):LocationEligibility{if(!input.countryCode)return "needs_verification";if(input.countryCode.toUpperCase()==="IN")return "india_eligible";if(input.workMode!=="remote")return "not_eligible";return input.explicitlyAcceptsIndia?"india_eligible":"needs_verification";}
+const ROLE_TERMS=["performance marketing","growth marketing","digital marketing","paid media","meta ads","facebook ads","google ads","ppc","e-commerce","ecommerce","customer acquisition","marketing operations","marketing automation","d2c","campaign manager","marketing analyst","conversion rate","cro"];
+/** Broad matching: return genuine overlap tags; never enforce a hard score threshold. */
+export function findRoleOverlaps(text:string):string[]{const normalized=text.toLowerCase();return ROLE_TERMS.filter(term=>normalized.includes(term));}
