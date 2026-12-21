@@ -40,6 +40,20 @@ export default function Home(){
    if(firstError)setError(firstError.message);
    setJobs((j.data||[]) as Job[]);setMatches((m.data||[]) as unknown as Match[]);setApplications((a.data||[]) as unknown as Application[]);
    setProfile((p.data as Profile|null)||emptyProfile(userId,userEmail,userName));setResumes((r.data||[]) as Resume[]);setSources((s.data||[]) as JobSource[]);setLastRun((run.data as IngestionRun|null)||null);setLoading(false);
+   const staleRun=!run.data||Date.now()-Date.parse(run.data.started_at)>6*60*60*1000;
+   if(staleRun){
+     supabase.functions.invoke("ingest-jobs",{body:{}}).then(async({error:ingestError})=>{
+       if(ingestError){setError("Automatic job refresh failed: "+ingestError.message);return;}
+       const [jobsFresh,sourcesFresh,runFresh]=await Promise.all([
+         supabase.from("jobs").select("*").order("posted_date_verified",{ascending:false}).order("posted_at",{ascending:false}),
+         supabase.from("job_sources").select("id,source_name,ats_type,enabled,last_checked_at,last_success_at,last_error,jobs_found").order("source_name"),
+         supabase.from("job_ingestion_runs").select("*").order("started_at",{ascending:false}).limit(1).maybeSingle()
+       ]);
+       if(jobsFresh.error||sourcesFresh.error||runFresh.error){setError("Refresh completed, but the dashboard could not reload all source data.");return;}
+       setJobs((jobsFresh.data||[]) as Job[]);setSources((sourcesFresh.data||[]) as JobSource[]);setLastRun((runFresh.data as IngestionRun|null)||null);
+       setNotice("Automatic job refresh completed.");
+     });
+   }
  },[supabase]);
  useEffect(()=>{
    let alive=true;
