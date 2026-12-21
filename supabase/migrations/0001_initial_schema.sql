@@ -1,0 +1,20 @@
+create extension if not exists pgcrypto;
+create table if not exists public.candidate_profiles(id uuid primary key references auth.users(id) on delete cascade,full_name text not null default '',email text not null default '',phone text not null default '',country_of_residence text not null default 'India',profile_json jsonb not null default '{}'::jsonb,created_at timestamptz not null default now(),updated_at timestamptz not null default now());
+create table if not exists public.resumes(id uuid primary key default gen_random_uuid(),user_id uuid not null references auth.users(id) on delete cascade,file_name text not null,storage_path text not null,is_primary boolean not null default false,parsed_text text,created_at timestamptz not null default now(),unique(user_id,storage_path));
+create table if not exists public.jobs(id uuid primary key default gen_random_uuid(),title text not null,company text not null,location_text text not null default '',country_code text,work_mode text not null default 'unknown' check(work_mode in('remote','hybrid','onsite','unknown')),posted_at timestamptz,posted_date_verified boolean not null default false,source_name text not null,source_url text not null unique,description text,skills text[] not null default '{}',relevance_tags text[] not null default '{}',india_eligibility text not null default 'needs_verification' check(india_eligibility in('india_eligible','needs_verification','not_eligible')),discovered_at timestamptz not null default now(),created_at timestamptz not null default now());
+create index if not exists jobs_posted_at_idx on public.jobs(posted_at desc nulls last);
+create index if not exists jobs_discovered_at_idx on public.jobs(discovered_at desc);
+create index if not exists jobs_eligibility_idx on public.jobs(india_eligibility);
+create table if not exists public.job_matches(id uuid primary key default gen_random_uuid(),user_id uuid not null references auth.users(id) on delete cascade,job_id uuid not null references public.jobs(id) on delete cascade,overlap_tags text[] not null default '{}',match_notes text,status text not null default 'new' check(status in('new','saved','preparing','applied','rejected','archived')),created_at timestamptz not null default now(),updated_at timestamptz not null default now(),unique(user_id,job_id));
+create table if not exists public.applications(id uuid primary key default gen_random_uuid(),user_id uuid not null references auth.users(id) on delete cascade,job_id uuid not null references public.jobs(id) on delete restrict,status text not null default 'draft' check(status in('draft','ready_for_review','submitted','confirmation_pending','rejected','withdrawn')),tailored_resume_path text,answers_json jsonb not null default '{}'::jsonb,submitted_at timestamptz,confirmation_reference text,application_url text,notes text,created_at timestamptz not null default now(),updated_at timestamptz not null default now());
+alter table public.candidate_profiles enable row level security;
+alter table public.resumes enable row level security;
+alter table public.jobs enable row level security;
+alter table public.job_matches enable row level security;
+alter table public.applications enable row level security;
+create policy "Users manage own candidate profile" on public.candidate_profiles for all using(auth.uid()=id) with check(auth.uid()=id);
+create policy "Users manage own resumes" on public.resumes for all using(auth.uid()=user_id) with check(auth.uid()=user_id);
+create policy "Authenticated users can read jobs" on public.jobs for select to authenticated using(true);
+create policy "Users manage own job matches" on public.job_matches for all using(auth.uid()=user_id) with check(auth.uid()=user_id);
+create policy "Users manage own applications" on public.applications for all using(auth.uid()=user_id) with check(auth.uid()=user_id);
+-- Create a private Supabase Storage bucket named resumes. Scope object access to the authenticated user's folder prefix.
