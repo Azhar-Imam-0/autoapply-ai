@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import type { EmailOtpType } from "@supabase/supabase-js";
 import { createSupabaseBrowserClient } from "@/lib/supabase";
 
 export default function AuthCallbackPage() {
@@ -16,17 +17,30 @@ export default function AuthCallbackPage() {
         if (active) { setFailed(true); setMessage("Supabase is not configured for this deployment."); }
         return;
       }
-      const params = new URLSearchParams(window.location.search);
-      const tokenHash = params.get("token_hash");
-      const type = params.get("type");
-      if (!tokenHash || !type) {
-        if (active) { setFailed(true); setMessage("This sign-in link is incomplete or has expired. Request a new one."); }
+
+      // Standard Supabase email templates return a session in the URL hash.
+      const { data: sessionData } = await supabase.auth.getSession();
+      if (sessionData.session) {
+        window.location.replace("/");
         return;
       }
-      const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type: type as "email" | "magiclink" });
+
+      // Custom email templates may return a token_hash in the query string.
+      const params = new URLSearchParams(window.location.search);
+      const tokenHash = params.get("token_hash");
+      const type = params.get("type") as EmailOtpType | null;
+      if (tokenHash && type) {
+        const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type });
+        if (active) {
+          if (error) { setFailed(true); setMessage(error.message); }
+          else window.location.replace("/");
+        }
+        return;
+      }
+
       if (active) {
-        if (error) { setFailed(true); setMessage(error.message); }
-        else window.location.replace("/");
+        setFailed(true);
+        setMessage("This sign-in link is incomplete or has expired. Request a new one.");
       }
     }
     void verify();
