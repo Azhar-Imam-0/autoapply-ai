@@ -31,7 +31,7 @@ export default function Home(){
    setLoading(true);setError("");
    const [j,m,a,p,r,s,run]=await Promise.all([
      supabase.from("jobs").select("id,title,company,location_text,country_code,work_mode,posted_at,posted_date_verified,source_name,source_url,skills,relevance_tags,india_eligibility").order("posted_date_verified",{ascending:false}).order("posted_at",{ascending:false}).limit(150),
-     supabase.from("job_matches").select("id,job_id,status,overlap_tags,undefined").eq("user_id",userId),
+     supabase.from("job_matches").select("id,job_id,status,overlap_tags").eq("user_id",userId),
      supabase.from("applications").select("id,job_id,status,created_at,submitted_at,application_url,notes,answers_json,jobs(id,title,company,location_text,country_code,source_url,source_name,posted_at,posted_date_verified,india_eligibility)").eq("user_id",userId).order("created_at",{ascending:false}),
      supabase.from("candidate_profiles").select("*").eq("id",userId).maybeSingle(),
      supabase.from("resumes").select("id,file_name,storage_path,is_primary,created_at").eq("user_id",userId).order("created_at",{ascending:false}),
