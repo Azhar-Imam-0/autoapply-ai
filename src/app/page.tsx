@@ -36,7 +36,9 @@ const beginnerGlossary:Record<string,{meaning:string;example:string}>={
 };
 function getBeginnerTerms(lesson:any){
  const text=[lesson.title,lesson.summary,lesson.transcript].filter(Boolean).join(" ").toLowerCase();
- return Object.entries(beginnerGlossary).filter(([term])=>new RegExp("\\\\b"+term.replace(/[.*+?^${}()|[\\]\\\\]/g,"\\\\export default function Home(){")+"\\\\b","i").test(text)).slice(0,7);
+ return Object.entries(beginnerGlossary).filter(([term])=>text.includes(term)).slice(0,7);
+}
+export default function Home(){")+"\\\\b","i").test(text)).slice(0,7);
 }
 \nexport default function Home(){
  const router=useRouter();
