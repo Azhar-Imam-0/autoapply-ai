@@ -131,3 +131,16 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:10px;pa
 
 .lesson-quiz{display:grid;gap:7px;margin-top:14px;padding:12px;background:#f7faf8;border:1px solid var(--line);border-radius:9px}
 .lesson-quiz>b{font-size:11px;color:var(--ink)}.lesson-quiz label{display:flex;align-items:center;gap:7px;font-size:10px;color:#53645a}.lesson-quiz input{accent-color:var(--green)}.lesson-quiz small{font-size:10px;line-height:1.5;color:var(--green-dark)}
+
+.syllabus-groups{display:grid;gap:6px;margin-top:12px}
+.syllabus-groups details{border:1px solid var(--line);border-radius:9px;padding:10px 12px;background:#fff}
+.syllabus-groups summary{font-size:10px;font-weight:750;color:var(--ink);cursor:pointer}
+.syllabus-groups summary small{float:right;color:var(--muted);font-weight:500}
+.syllabus-item{display:flex;justify-content:space-between;gap:12px;padding:9px 3px;border-top:1px solid var(--line);font-size:10px;color:var(--ink)}
+.syllabus-item:first-of-type{margin-top:8px}
+.syllabus-item span{display:grid;gap:3px}.syllabus-item span small{font-size:9px;line-height:1.4;color:var(--muted)}
+.syllabus-item em{font-size:8px;font-style:normal;text-transform:uppercase;color:var(--green);white-space:nowrap}
+.youtube-source-list{display:grid;gap:7px;margin-top:16px;padding-top:13px;border-top:1px solid var(--line)}
+.youtube-source-list>b{font-size:11px;color:var(--ink)}
+.youtube-source-list>a{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 10px;border:1px solid var(--line);border-radius:8px;color:var(--green);text-decoration:none;font-size:10px}
+.youtube-source-list>a span{display:grid;gap:3px;font-weight:700}.youtube-source-list>a small{font-size:9px;line-height:1.4;color:var(--muted);font-weight:400}.youtube-source-list>a em{font-size:9px;font-style:normal;white-space:nowrap}
