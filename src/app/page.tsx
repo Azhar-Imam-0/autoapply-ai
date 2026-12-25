@@ -37,9 +37,7 @@ function getBeginnerTerms(lesson:any){
  const text=[lesson.title,lesson.summary,lesson.transcript].filter(Boolean).join(" ").toLowerCase();
  return Object.entries(beginnerGlossary).filter(([term])=>text.includes(term)).slice(0,7);
 }
-export default function Home(){")+"\\\\b","i").test(text)).slice(0,7);
-}
-\nexport default function Home(){
+export default function Home(){
  const router=useRouter();
  const [uid,setUid]=useState(""); const [email,setEmail]=useState(""); const [name,setName]=useState("Candidate");
  const [active,setActive]=useState("Overview"); const [loading,setLoading]=useState(true); const [busy,setBusy]=useState(false); const [error,setError]=useState(""); const [notice,setNotice]=useState("");
