@@ -48,3 +48,11 @@ The initial schema, private resume storage and authenticated RLS policies are ma
 RLS is enabled on user-owned tables. Resume files are stored in a private bucket with user-folder policies. Keep candidate documents private and use authenticated access only. Never automate CAPTCHA bypasses, credentials, or legal attestations.
 
 See [docs/ROADMAP.md](docs/ROADMAP.md) for remaining work.
+
+
+## Hindi lesson audio (Sarvam Shreya)
+- The RBI learning centre uses Sarvam Bulbul v4 Flash with the Hindi conversational Shreya persona for generated lesson audio.
+- Set `SARVAM_API_KEY` as a server-only Vercel environment variable to enable audio generation. Never expose it with a `NEXT_PUBLIC_` prefix.
+- Audio is generated only when the user presses **Generate / Play Shreya**. It is not generated automatically.
+- Current published pay-as-you-go rate is ₹2 per 1,000 characters, excluding GST. Sarvam currently grants ₹100 in signup credits to verified users; requests stop when credits are exhausted unless the account is topped up.
+- Lesson transcripts are split into separate MP3 parts at the API character limit; the app provides playback and per-part downloads. Generated audio is kept in page memory and is not persisted to the database or storage.
