@@ -48,7 +48,7 @@ export async function POST(request: Request) {
   const supabase = createServerClient(supabaseUrl, supabaseKey, {
     cookies: {
       getAll() { return cookieStore.getAll(); },
-      setAll(cookiesToSet) {
+      setAll(cookiesToSet: Array<{ name: string; value: string; options?: any }>) {
         try { cookiesToSet.forEach(({ name, value, options }) => cookieStore.set(name, value, options)); }
         catch { /* The middleware refreshes session cookies when needed. */ }
       },
