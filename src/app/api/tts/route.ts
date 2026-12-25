@@ -57,7 +57,8 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Please sign in to generate lesson audio." }, { status: 401 });
   }
 
-  const workerUrl = process.env.MITHI_TTS_URL?.replace(/\\/$/, "");
+  let workerUrl = process.env.MITHI_TTS_URL || "";
+  while (workerUrl.endsWith("/")) workerUrl = workerUrl.slice(0, -1);
   const workerToken = process.env.MITHI_TTS_TOKEN;
   if (!workerUrl || !workerToken) {
     return NextResponse.json({
