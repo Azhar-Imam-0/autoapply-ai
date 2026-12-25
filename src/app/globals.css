@@ -144,3 +144,24 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:10px;pa
 .youtube-source-list>b{font-size:11px;color:var(--ink)}
 .youtube-source-list>a{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:9px 10px;border:1px solid var(--line);border-radius:8px;color:var(--green);text-decoration:none;font-size:10px}
 .youtube-source-list>a span{display:grid;gap:3px;font-weight:700}.youtube-source-list>a small{font-size:9px;line-height:1.4;color:var(--muted);font-weight:400}.youtube-source-list>a em{font-size:9px;font-style:normal;white-space:nowrap}
+
+.ga-archive-card{margin:16px 0}
+.ga-archive-head{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.ga-archive-head h3{font-size:16px;margin:5px 0}
+.ga-archive-head p{font-size:10px;color:var(--muted);line-height:1.6;margin:0;max-width:560px}
+.ga-view-tabs,.ga-month-picker{display:flex;gap:6px;flex-wrap:wrap}
+.ga-view-tabs button,.ga-month-picker button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:8px 11px;font-size:10px;color:var(--ink);cursor:pointer}
+.ga-view-tabs button.active,.ga-month-picker button.active{background:var(--green);border-color:var(--green);color:#fff}
+.ga-date-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:17px;padding:12px;background:#f7faf8;border:1px solid var(--line);border-radius:8px;font-size:11px}
+.ga-date-heading span,.ga-date-group summary small{color:var(--muted);font-size:9px;font-weight:500}
+.ga-archive-items{display:grid;gap:8px;margin-top:9px}
+.ga-archive-items article{padding:11px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.ga-archive-items article>b{font-size:11px;color:var(--ink);line-height:1.5}
+.ga-archive-items article p{font-size:10px;color:#53645a;line-height:1.6;margin:5px 0}
+.ga-archive-items article small{display:block;color:var(--muted);font-size:9px}
+.ga-archive-items article a{display:inline-block;margin-top:6px;font-size:9px;color:var(--green);text-decoration:none}
+.ga-month-picker{margin:14px 0}
+.ga-date-group{border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-top:8px}
+.ga-date-group summary{font-size:11px;font-weight:700;color:var(--ink);cursor:pointer}
+.ga-date-group summary small{float:right}
+@media(max-width:700px){.ga-archive-head{display:grid}.ga-view-tabs{width:100%}.ga-view-tabs button{flex:1}.ga-date-heading{align-items:flex-start;flex-direction:column}}
