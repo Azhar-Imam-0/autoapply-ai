@@ -1,4 +1,6 @@
 import { NextResponse } from "next/server";
+import { cookies } from "next/headers";
+import { createServerClient } from "@supabase/ssr";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -37,6 +39,26 @@ function splitText(text: string): string[] {
 }
 
 export async function POST(request: Request) {
+  const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
+  if (!supabaseUrl || !supabaseKey) {
+    return NextResponse.json({ error: "Authentication is not configured for this deployment." }, { status: 503 });
+  }
+  const cookieStore = cookies();
+  const supabase = createServerClient(supabaseUrl, supabaseKey, {
+    cookies: {
+      getAll() { return cookieStore.getAll(); },
+      setAll(cookiesToSet) {
+        try { cookiesToSet.forEach(({ name, value, options }) => cookieStore.set(name, value, options)); }
+        catch { /* The middleware refreshes session cookies when needed. */ }
+      },
+    },
+  });
+  const { data: authData, error: authError } = await supabase.auth.getUser();
+  if (authError || !authData.user) {
+    return NextResponse.json({ error: "Please sign in to generate lesson audio." }, { status: 401 });
+  }
+
   const apiKey = process.env.SARVAM_API_KEY;
   if (!apiKey) {
     return NextResponse.json(
@@ -68,7 +90,6 @@ export async function POST(request: Request) {
       },
       body: JSON.stringify({
         text: chunks[index],
-        target_language_code: "hi-IN",
         language_code: "hi-IN",
         model: "bulbul:v4-flash",
         speaker: "shreya_hi_conversational",
