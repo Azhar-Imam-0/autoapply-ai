@@ -4,9 +4,10 @@ import { createServerClient } from "@supabase/ssr";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 const MAX_TOTAL_CHARACTERS = 10000;
-const MAX_CHUNK_CHARACTERS = 2300;
+const MAX_CHUNK_CHARACTERS = 1800;
 
 function splitText(text: string): string[] {
   const sentences = text.replace(/\\r/g, "").split(/(?<=[.!?।])\\s+/u).filter(Boolean);
@@ -56,15 +57,15 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Please sign in to generate lesson audio." }, { status: 401 });
   }
 
-  const apiKey = process.env.ELEVENLABS_API_KEY;
-  const voiceId = process.env.ELEVENLABS_VOICE_ID;
-  if (!apiKey || !voiceId) {
+  const workerUrl = process.env.MITHI_TTS_URL?.replace(/\\/$/, "");
+  const workerToken = process.env.MITHI_TTS_TOKEN;
+  if (!workerUrl || !workerToken) {
     return NextResponse.json({
-      error: "ElevenLabs is selected, but setup is incomplete. Add ELEVENLABS_API_KEY and an API-eligible Indian female voice ID as server-only Vercel environment variables. No audio has been generated."
+      error: "The free local Hindi voice worker is not connected yet. Start the Mithi worker on your Windows PC and configure MITHI_TTS_URL and MITHI_TTS_TOKEN in Vercel. No paid voice API is used."
     }, { status: 503 });
   }
 
-  let body: { text?: unknown };
+  let body: { text?: unknown; voice?: unknown };
   try { body = await request.json(); }
   catch { return NextResponse.json({ error: "Invalid JSON request." }, { status: 400 }); }
   if (typeof body.text !== "string" || !body.text.trim()) {
@@ -72,38 +73,44 @@ export async function POST(request: Request) {
   }
   const text = body.text.trim();
   if (text.length > MAX_TOTAL_CHARACTERS) {
-    return NextResponse.json({ error: `This lesson has ${text.length.toLocaleString()} characters. The safety limit is ${MAX_TOTAL_CHARACTERS.toLocaleString()} characters per generation to protect your free allowance.` }, { status: 413 });
+    return NextResponse.json({ error: `This lesson has ${text.length.toLocaleString()} characters. The safety limit is ${MAX_TOTAL_CHARACTERS.toLocaleString()} characters per generation.` }, { status: 413 });
   }
-
+  const allowedVoices = ["charvi", "ahana", "vaidehi", "malini", "jahnavi"];
+  const voice = typeof body.voice === "string" && allowedVoices.includes(body.voice) ? body.voice : (process.env.MITHI_DEFAULT_VOICE || "charvi");
   const chunks = splitText(text);
   const audioSegments: string[] = [];
+
   for (let index = 0; index < chunks.length; index++) {
-    const upstream = await fetch(`https://api.elevenlabs.io/v1/text-to-speech/${encodeURIComponent(voiceId)}?output_format=mp3_44100_128`, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", "xi-api-key": apiKey, "Accept": "audio/mpeg" },
-      body: JSON.stringify({
-        text: chunks[index],
-        model_id: "eleven_multilingual_v2",
-        language_code: "hi",
-        voice_settings: { stability: 0.55, similarity_boost: 0.75, style: 0.2, use_speaker_boost: true },
-      }),
-      cache: "no-store",
-    });
-    if (!upstream.ok) {
-      const message = await upstream.text().catch(() => "");
-      return NextResponse.json({ error: `ElevenLabs stopped at part ${index + 1} (HTTP ${upstream.status}): ${message.slice(0, 500) || "voice or API request failed"}` }, { status: upstream.status === 429 ? 429 : 502 });
+    let upstream: Response;
+    try {
+      upstream = await fetch(workerUrl + "/synthesize", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Worker-Token": workerToken },
+        body: JSON.stringify({ text: chunks[index], voice, lang: "hi" }),
+        cache: "no-store",
+        signal: AbortSignal.timeout(55000),
+      });
+    } catch {
+      return NextResponse.json({ error: "Cannot reach your Mithi worker. Check that your Windows worker and secure tunnel are running." }, { status: 502 });
     }
-    const bytes = Buffer.from(await upstream.arrayBuffer());
-    if (!bytes.length) return NextResponse.json({ error: `ElevenLabs returned no audio for part ${index + 1}.` }, { status: 502 });
-    audioSegments.push("data:audio/mpeg;base64," + bytes.toString("base64"));
+    if (!upstream.ok) {
+      const details = await upstream.text().catch(() => "");
+      return NextResponse.json({ error: `Mithi worker failed on part ${index + 1} (HTTP ${upstream.status}): ${details.slice(0, 350)}` }, { status: 502 });
+    }
+    const payload = await upstream.json().catch(() => null);
+    if (!payload || typeof payload.audio_base64 !== "string" || !payload.audio_base64) {
+      return NextResponse.json({ error: `Mithi worker returned no audio for part ${index + 1}.` }, { status: 502 });
+    }
+    audioSegments.push("data:audio/wav;base64," + payload.audio_base64);
   }
 
   return NextResponse.json({
     audioSegments,
-    provider: "ElevenLabs",
-    model: "eleven_multilingual_v2",
-    voiceId,
+    provider: "Mithi v2 Flash (self-hosted)",
+    voice,
+    format: "wav",
+    sampleRate: 24000,
     characterCount: text.length,
-    freeAllowanceNote: "ElevenLabs Free API allowance is limited; generation is user-triggered only.",
+    paidApiUsed: false,
   });
 }
