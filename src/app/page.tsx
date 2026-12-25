@@ -32,7 +32,6 @@ const beginnerGlossary:Record<string,{meaning:string;example:string}>={
  "npa":{meaning:"A Non-Performing Asset is a loan on which scheduled payments have remained overdue for the regulatory period.",example:"A bank loan that stays unpaid for a prolonged period may be classified as an NPA."},
  "crr":{meaning:"Cash Reserve Ratio: the share of a bank's specified net demand and time liabilities that it must keep as cash balance with the RBI.",example:"A higher CRR leaves banks with less of these funds available to lend."},
  "slr":{meaning:"Statutory Liquidity Ratio: the share of specified liabilities banks must maintain in approved liquid assets, such as cash, gold or eligible securities.",example:"Government securities are commonly used to meet SLR requirements."},
- "msp":{meaning:"Minimum Support Price: a government-announced price intended to protect farmers from a sharp fall in prices for selected crops.",example:"It provides a price reference for eligible procurement."}
 };
 function getBeginnerTerms(lesson:any){
  const text=[lesson.title,lesson.summary,lesson.transcript].filter(Boolean).join(" ").toLowerCase();
