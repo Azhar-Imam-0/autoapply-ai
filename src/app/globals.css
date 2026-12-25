@@ -112,3 +112,19 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:10px;pa
 
 
 .source-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px;margin:10px 0 18px}.source-card{display:grid;gap:4px;background:#fff;border:1px solid var(--line);border-radius:9px;padding:11px;min-width:0}.source-card b{font-size:11px;color:var(--ink)}.source-card span,.source-card small{font-size:9px;color:var(--muted);overflow-wrap:anywhere}.source-card .source-error{color:#a34d40}.section-heading p{font-size:10px;color:var(--muted);margin:5px 0 0}.toolbar .field{font-size:10px;color:var(--muted);margin:0}.toolbar .field input{width:auto}
+
+/* RBI Grade B learning centre */
+.learning-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0}
+.learning-stats>div{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px;display:grid;gap:5px}
+.learning-stats b{font:800 20px system-ui;color:var(--green-dark)}.learning-stats span{font-size:9px;color:var(--muted)}
+.learning-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:12px 0 24px}
+.learning-topic{display:flex;gap:12px;padding:15px;background:#fff;border:1px solid var(--line);border-radius:12px}
+.learning-topic-icon{width:36px;height:36px;flex:0 0 36px;display:grid;place-items:center;background:var(--mint);color:var(--green);border-radius:10px}
+.learning-topic b{font-size:10px;color:var(--green)}.learning-topic h3{font:700 12px system-ui;margin:4px 0;color:var(--ink)}.learning-topic p{font-size:10px;line-height:1.5;color:var(--muted);margin:0 0 7px}.learning-topic a,.learning-lesson a{font-size:10px;color:var(--green);text-decoration:none;font-weight:700}
+.learning-lessons{margin-top:18px}.learning-lesson{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin:9px 0}
+.lesson-main h3{font:750 13px system-ui;margin:5px 0;color:var(--ink)}.lesson-main p{font-size:10px;line-height:1.5;color:var(--muted);margin:0 0 7px}.lesson-main small{font-size:9px;color:#8b988f}
+.lesson-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap;justify-content:flex-end}.lesson-actions .primary-btn{margin:0}
+.learning-lesson details{grid-column:1/-1;border-top:1px solid var(--line);padding-top:10px}
+.learning-lesson summary{font-size:10px;color:var(--green);font-weight:700;cursor:pointer}
+.learning-lesson details p{font-size:11px;line-height:1.7;color:#53645a;white-space:pre-wrap;margin:10px 0}
+@media(max-width:700px){.learning-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.learning-grid{grid-template-columns:1fr}.learning-lesson{grid-template-columns:1fr}.lesson-actions{justify-content:flex-start}}
