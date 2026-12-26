@@ -10,7 +10,7 @@ const MAX_TOTAL_CHARACTERS = 10000;
 const MAX_CHUNK_CHARACTERS = 1800;
 
 function splitText(text: string): string[] {
-  const sentences = text.replace(/\\r/g, "").split(/(?<=[.!?।])\\s+/u).filter(Boolean);
+  const sentences = text.replace(/\r/g, "").split(/(?<=[.!?।])\s+/u).filter(Boolean);
   const chunks: string[] = [];
   let current = "";
   for (const sentence of sentences) {
