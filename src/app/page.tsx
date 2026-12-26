@@ -99,6 +99,7 @@ export default function Home(){
  if(typeof window==="undefined"||!("speechSynthesis" in window)){setError("This browser does not support built-in speech. Try Microsoft Edge or Chrome.");return;}
  const synth=window.speechSynthesis;synth.cancel();
  const voices=synth.getVoices();
+ if(voices.length===0){synth.onvoiceschanged=()=>{synth.onvoiceschanged=null;playBrowserHindiVoice(lessonId,transcript);};setNotice("Loading the Hindi voices installed on this device…");return;}
  const hindi=voices.filter(v=>v.lang.toLowerCase().startsWith("hi"));
  const indianEnglish=voices.filter(v=>v.lang.toLowerCase().startsWith("en-in"));
  const preferred=hindi.find(v=>/swara|heera|kalpana|female|google.*hindi|microsoft.*hindi/i.test(v.name))||hindi[0]||indianEnglish.find(v=>/female|heera|swara/i.test(v.name))||indianEnglish[0];
