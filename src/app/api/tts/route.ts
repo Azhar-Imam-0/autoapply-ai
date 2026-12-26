@@ -4,15 +4,15 @@ import { createServerClient } from "@supabase/ssr";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
+export const maxDuration = 60;
 
 const MAX_TOTAL_CHARACTERS = 10000;
-const MAX_CHUNK_CHARACTERS = 2300;
+const MAX_CHUNK_CHARACTERS = 1800;
 
 function splitText(text: string): string[] {
   const sentences = text.replace(/\r/g, "").split(/(?<=[.!?।])\s+/u).filter(Boolean);
   const chunks: string[] = [];
   let current = "";
-
   for (const sentence of sentences) {
     if (sentence.length > MAX_CHUNK_CHARACTERS) {
       if (current) { chunks.push(current); current = ""; }
@@ -30,9 +30,7 @@ function splitText(text: string): string[] {
     if (candidate.length > MAX_CHUNK_CHARACTERS) {
       if (current) chunks.push(current);
       current = sentence;
-    } else {
-      current = candidate;
-    }
+    } else current = candidate;
   }
   if (current) chunks.push(current);
   return chunks;
@@ -50,7 +48,7 @@ export async function POST(request: Request) {
       getAll() { return cookieStore.getAll(); },
       setAll(cookiesToSet: Array<{ name: string; value: string; options?: any }>) {
         try { cookiesToSet.forEach(({ name, value, options }) => cookieStore.set(name, value, options)); }
-        catch { /* The middleware refreshes session cookies when needed. */ }
+        catch { /* Middleware refreshes session cookies when needed. */ }
       },
     },
   });
@@ -59,66 +57,61 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Please sign in to generate lesson audio." }, { status: 401 });
   }
 
-  const apiKey = process.env.SARVAM_API_KEY;
-  if (!apiKey) {
-    return NextResponse.json(
-      { error: "Shreya voice is ready in AutoApply AI, but SARVAM_API_KEY is not configured. Add it as a server-only environment variable in Vercel. No audio has been generated." },
-      { status: 503 }
-    );
+  let workerUrl = process.env.MITHI_TTS_URL || "";
+  while (workerUrl.endsWith("/")) workerUrl = workerUrl.slice(0, -1);
+  const workerToken = process.env.MITHI_TTS_TOKEN;
+  if (!workerUrl || !workerToken) {
+    return NextResponse.json({
+      error: "The free local Hindi voice worker is not connected yet. Start the Mithi worker on your Windows PC and configure MITHI_TTS_URL and MITHI_TTS_TOKEN in Vercel. No paid voice API is used."
+    }, { status: 503 });
   }
 
-  let body: { text?: unknown };
+  let body: { text?: unknown; voice?: unknown };
   try { body = await request.json(); }
   catch { return NextResponse.json({ error: "Invalid JSON request." }, { status: 400 }); }
-
   if (typeof body.text !== "string" || !body.text.trim()) {
     return NextResponse.json({ error: "Provide lesson transcript text." }, { status: 400 });
   }
   const text = body.text.trim();
   if (text.length > MAX_TOTAL_CHARACTERS) {
-    return NextResponse.json({ error: `This lesson has ${text.length.toLocaleString()} characters. The current safety limit is ${MAX_TOTAL_CHARACTERS.toLocaleString()} characters per generation to control API costs.` }, { status: 413 });
+    return NextResponse.json({ error: `This lesson has ${text.length.toLocaleString()} characters. The safety limit is ${MAX_TOTAL_CHARACTERS.toLocaleString()} characters per generation.` }, { status: 413 });
   }
-
+  const allowedVoices = ["charvi", "ahana", "vaidehi", "malini", "jahnavi"];
+  const voice = typeof body.voice === "string" && allowedVoices.includes(body.voice) ? body.voice : (process.env.MITHI_DEFAULT_VOICE || "charvi");
   const chunks = splitText(text);
   const audioSegments: string[] = [];
-  for (let index = 0; index < chunks.length; index++) {
-    const upstream = await fetch("https://api.sarvam.ai/text-to-speech", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "api-subscription-key": apiKey,
-      },
-      body: JSON.stringify({
-        text: chunks[index],
-        language_code: "hi-IN",
-        model: "bulbul:v4-flash",
-        speaker: "shreya_hi_conversational",
-        pace: 0.92,
-        speech_sample_rate: 24000,
-        output_audio_codec: "mp3",
-        enable_preprocessing: true,
-      }),
-      cache: "no-store",
-    });
 
-    const payload = await upstream.json().catch(() => ({}));
+  for (let index = 0; index < chunks.length; index++) {
+    let upstream: Response;
+    try {
+      upstream = await fetch(workerUrl + "/synthesize", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "X-Worker-Token": workerToken },
+        body: JSON.stringify({ text: chunks[index], voice, lang: "hi" }),
+        cache: "no-store",
+        signal: AbortSignal.timeout(55000),
+      });
+    } catch {
+      return NextResponse.json({ error: "Cannot reach your Mithi worker. Check that your Windows worker and secure tunnel are running." }, { status: 502 });
+    }
     if (!upstream.ok) {
-      const message = payload?.error?.message || payload?.message || `Sarvam returned HTTP ${upstream.status}.`;
-      return NextResponse.json({ error: `Audio generation stopped at part ${index + 1}: ${message}` }, { status: upstream.status === 429 ? 429 : 502 });
+      const details = await upstream.text().catch(() => "");
+      return NextResponse.json({ error: `Mithi worker failed on part ${index + 1} (HTTP ${upstream.status}): ${details.slice(0, 350)}` }, { status: 502 });
     }
-    const audio = payload?.audios?.[0];
-    if (typeof audio !== "string" || !audio) {
-      return NextResponse.json({ error: `Sarvam returned no audio for part ${index + 1}.` }, { status: 502 });
+    const payload = await upstream.json().catch(() => null);
+    if (!payload || typeof payload.audio_base64 !== "string" || !payload.audio_base64) {
+      return NextResponse.json({ error: `Mithi worker returned no audio for part ${index + 1}.` }, { status: 502 });
     }
-    audioSegments.push("data:audio/mpeg;base64," + audio);
+    audioSegments.push("data:audio/wav;base64," + payload.audio_base64);
   }
 
   return NextResponse.json({
     audioSegments,
-    speaker: "shreya_hi_conversational",
-    model: "bulbul:v4-flash",
-    pace: 0.92,
+    provider: "Mithi v2 Flash (self-hosted)",
+    voice,
+    format: "wav",
+    sampleRate: 24000,
     characterCount: text.length,
-    estimatedCostINR: Math.round((text.length / 1000) * 2 * 100) / 100,
+    paidApiUsed: false,
   });
 }
