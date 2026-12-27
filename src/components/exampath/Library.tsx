@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, ChevronRight, ExternalLink, FileText, Folder, Video } from "lucide-react";
+import { ArrowLeft, ChevronRight, ClipboardList, ExternalLink, FileText, Folder, Video } from "lucide-react";
 import { createSupabaseBrowserClient } from "@/lib/supabase";
 import AudioControls from "@/components/exampath/AudioControls";
 import { getExam, slugify, videosForExam, videosForTopic } from "@/lib/exampath-content";
@@ -95,6 +95,10 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
         <span className="ep-folder-icon"><Folder size={23}/></span>
         <span className="ep-folder-copy"><b>Syllabus</b><small>Subjects, topics and subtopics</small><em>{syllabusCount === null ? "Open folder" : `${syllabusCount} syllabus entries`}</em></span><ChevronRight size={18}/>
       </Link>
+      {(examSlug === "rbi-grade-b" || examSlug === "nabard-grade-a" || examSlug === "sebi-grade-a") && <Link href={`/exam-prep/${examSlug}/pyqs`} className="ep-folder-card">
+        <span className="ep-folder-icon"><ClipboardList size={23}/></span>
+        <span className="ep-folder-copy"><b>Previous Year Papers & Solutions</b><small>Year-wise papers, answer keys and detailed explanations</small><em>2016–2026 archive · verification in progress</em></span><ChevronRight size={18}/>
+      </Link>}
       <Link href={`/exam-prep/${examSlug}/videos`} className="ep-folder-card">
         <span className="ep-folder-icon"><Video size={23}/></span>
         <span className="ep-folder-copy"><b>Video library</b><small>Official and selected learning videos</small><em>{videosForExam(examSlug).length} videos available</em></span><ChevronRight size={18}/>
@@ -276,5 +280,99 @@ export function ExamVideosPage({ examSlug }: { examSlug: string }) {
       })}
     </div> : <div className="ep-video-grid">{videosForExam(examSlug).map((video) => <article className="ep-video-card" key={video.id}><VideoEmbed id={video.id} title={video.title}/><div><span className="ep-eyebrow">{video.publisher}</span><h2>{video.title}</h2><p>{video.description}</p><a href={video.sourceUrl} target="_blank" rel="noreferrer">Publisher website <ExternalLink size={13}/></a></div></article>)}</div>}
     <p className="ep-video-disclaimer">Only topic-matched videos are shown inside each topic page. A video is not labelled as a recent update unless its upload date has been checked.</p>
+  </PageShell>;
+}
+
+
+type PyqQuestion = {
+  id: string;
+  question: string;
+  options: string[] | null;
+  correct_option: number | null;
+  explanation: string | null;
+  why_others_wrong: string | null;
+  source_url: string | null;
+  source_reference: string | null;
+  exam_year: number | null;
+  paper_code: string | null;
+  provenance: string | null;
+  answer_status: string | null;
+};
+
+export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
+  const exam = getExam(examSlug);
+  const supabase = useMemo(() => createSupabaseBrowserClient(), []);
+  const [papers, setPapers] = useState<PyqQuestion[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+
+  useEffect(() => {
+    if (!supabase || !exam) { setLoading(false); return; }
+    let alive = true;
+    supabase.from("rbi_gk_questions")
+      .select("id,question,options,correct_option,explanation,why_others_wrong,source_url,source_reference,exam_year,paper_code,provenance,answer_status")
+      .contains("exam_codes", [exam.code])
+      .gte("exam_year", 2016)
+      .order("exam_year", { ascending: false })
+      .then(({ data, error }) => {
+        if (!alive) return;
+        if (error) setError(error.message);
+        const verifiedPastPaperQuestions = ((data || []) as PyqQuestion[]).filter((item) =>
+          item.exam_year !== null &&
+          item.answer_status === "verified" &&
+          /official|previous.year|past.paper|pyq/i.test(item.provenance || "")
+        );
+        setPapers(verifiedPastPaperQuestions);
+        setLoading(false);
+      });
+    return () => { alive = false; };
+  }, [supabase, exam]);
+
+  if (!exam || !["rbi-grade-b", "nabard-grade-a", "sebi-grade-a"].includes(examSlug)) {
+    return <PageShell examSlug={examSlug} current="Previous year papers"><div className="ep-empty"><h2>Folder not available</h2><Link href={`/exam-prep/${examSlug}`}>Return to exam library</Link></div></PageShell>;
+  }
+
+  const yearGroups = [...new Set(papers.map((paper) => paper.exam_year).filter((year): year is number => year !== null))];
+
+  return <PageShell examSlug={examSlug} current="Previous Year Papers">
+    <section className="ep-page-heading">
+      <span className="ep-eyebrow">{exam.name} · PRACTICE ARCHIVE</span>
+      <h1>Previous Year Papers & Solutions</h1>
+      <p>Work through authentic papers year by year. Each published question must be linked to its paper source and have a checked answer with an explanation.</p>
+    </section>
+    <article className="ep-material-card ep-pyq-guidance">
+      <span className="ep-eyebrow">ARCHIVE COVERAGE</span>
+      <h2>2016–2026</h2>
+      <p>We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions.</p>
+      <p><b>Important:</b> Memory-based questions will be clearly labelled. They will not be presented as official papers.</p>
+    </article>
+    {error && <p className="ep-inline-note">The paper archive could not be loaded: {error}</p>}
+    {loading ? <div className="ep-loading">Checking verified paper records…</div> : yearGroups.length ? <div className="ep-subject-list ep-pyq-years">
+      {yearGroups.map((year) => {
+        const yearPapers = papers.filter((paper) => paper.exam_year === year);
+        const paperGroups = [...new Set(yearPapers.map((paper) => paper.paper_code || "Paper not specified"))];
+        return <article className="ep-material-card" key={year}>
+          <h2>{year}</h2>
+          {paperGroups.map((paperCode) => <details className="ep-pyq-paper" key={paperCode}>
+            <summary>{paperCode} · {yearPapers.filter((paper) => (paper.paper_code || "Paper not specified") === paperCode).length} verified questions</summary>
+            {yearPapers.filter((paper) => (paper.paper_code || "Paper not specified") === paperCode).map((item, index) => <div className="ep-question" key={item.id}>
+              <b>{index + 1}. {item.question}</b>
+              {item.options?.length ? <ol type="A">{item.options.map((option, optionIndex) => <li key={optionIndex}>{option}</li>)}</ol> : null}
+              <p><b>Answer:</b> {item.correct_option === null ? "See explanation" : String.fromCharCode(65 + item.correct_option)}</p>
+              {item.explanation && <p>{item.explanation}</p>}
+              {item.why_others_wrong && <p>{item.why_others_wrong}</p>}
+              {(item.source_url || item.source_reference) && <a href={item.source_url || item.source_reference || "#"} target="_blank" rel="noreferrer" className="ep-official-link">Paper/source reference <ExternalLink size={13}/></a>}
+            </div>)}
+          </details>)}
+        </article>;
+      })}
+    </div> : <article className="ep-material-card">
+      <span className="ep-eyebrow">PAPER COLLECTION IN PROGRESS</span>
+      <h2>No verified previous-year paper solutions published yet</h2>
+      <p>The database currently does not contain authenticated 2016–2026 past-paper records for {exam.name}. I have kept unverified and newly generated practice questions out of this archive so they are not mistaken for actual PYQs.</p>
+      <p>When papers are added, they will appear here year-wise with paper/phase, source reference, answer key and detailed solution.</p>
+    </article>}
+    <p className="ep-video-disclaimer">Only source-attributed, answer-checked questions appear in this archive. Original practice sets remain separate.</p>
+    <Link href={`/exam-prep/${examSlug}`} className="ep-official-link"><ArrowLeft size={14}/> Back to {exam.name}</Link>
   </PageShell>;
 }
