@@ -793,7 +793,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
       "Phase II"
     ],
     "topicKeywords": [
-      "economic and social issues",
       "measurement of national income",
       "poverty and employment",
       "fiscal policy and public finance",
