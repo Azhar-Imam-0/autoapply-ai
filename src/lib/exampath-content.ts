@@ -252,33 +252,22 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "History, classification, UCBs, StCBs, DCCBs, PACS, rural cooperative structures, regulation, supervision and reforms. Pair with a separate RRB lesson; this video does not cover RRBs in depth."
   },
   {
-    id: "esYZrd7ZuWQ",
-    title: "NBFC (Non Banking Financial Companies) | Types | Functions | Roles | Explained in Detail",
+    id: "GXzlVCjV5ho",
+    title: "NBFCs Explained | RBI's New Proposed NBFC Rules",
     examSlugs: ["rbi-grade-b"],
-    publisher: "StudyIQ IAS",
-    duration: "Video lecture",
-    description: "A foundation lesson introducing NBFCs, their types, functions and role in the Indian financial system.",
-    sourceUrl: "https://www.youtube.com/watch?v=esYZrd7ZuWQ",
-    tags: ["NBFC", "non-banking financial companies", "financial institutions", "RBI"],
-    topicKeywords: ["nbfcs and specialised institutions", "nbfc types", "non banking financial companies", "housing finance companies"],
+    publisher: "Drishti IAS English",
+    duration: "Video lecture · 19 minutes",
+    description: "A recent overview of NBFC meaning, types, functions, RBI's Scale-Based Regulation, bank-versus-NBFC differences and proposed ownership/governance changes.",
+    sourceUrl: "https://www.youtube.com/watch?v=GXzlVCjV5ho",
+    tags: ["NBFC", "non-banking financial companies", "RBI", "Scale-Based Regulation", "financial stability"],
+    topicKeywords: ["nbfcs and specialised institutions", "nbfc types", "non banking financial companies", "housing finance companies", "nbfc"],
+    publishedAt: "2026-12-14",
     language: "English",
-    videoType: "foundation",
-    coverage: "NBFC meaning, types, functions and role. Older foundational material; do not use for current RBI regulatory thresholds or directions."
+    videoType: "current-update",
+    coverage: "Meaning, types, functions, regulatory layers and proposed 2026 ownership/governance changes. Proposed changes must not be presented as final rules; supplement with RBI directions for HFCs, deposit-taking NBFCs and specialised institutions such as SIDBI/NABARD/EXIM/NHB/NaBFID.",
   },
-  {
-    id: "7gbngRXn1jo",
-    title: "Non-Banking System for RBI Grade B",
-    examSlugs: ["rbi-grade-b"],
-    publisher: "RBI Grade B Officer",
-    duration: "Video lecture",
-    description: "An RBI Grade B-oriented lesson on the non-banking financial system.",
-    sourceUrl: "https://www.youtube.com/watch?v=7gbngRXn1jo",
-    tags: ["NBFC", "non-banking system", "RBI Grade B", "financial system"],
-    topicKeywords: ["nbfcs and specialised institutions", "nbfc", "non banking financial companies", "specialised institutions"],
-    language: "English",
-    videoType: "concept",
-    coverage: "Non-banking financial system overview. Check the linked lesson against the topic checklist; use current RBI sources for regulatory changes."
-  },
+
+
   {
     id: "wEBqyWtfJq8",
     title: "Priority Sector Lending (PSL) in India | Banking Awareness Class-09",
