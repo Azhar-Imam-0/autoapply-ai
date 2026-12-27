@@ -50,3 +50,7 @@ where not exists(select 1 from public.rbi_gk_syllabus_items x where x.exam_code=
 update public.exam_question_styles set applicable_exams=array_append(applicable_exams,'RBI_GRADE_A')
 where style_code in ('single_correct','multiple_statement','application_caselet','data_interpretation','numerical','essay','precis','comprehension')
 and not ('RBI_GRADE_A'=any(applicable_exams));
+
+insert into public.exam_source_registry(source_name,source_type,url,authority_level,exam_codes,subjects,verification_policy,enabled,last_verified_at,notes)
+values('RBI Grade A General CSG Cadre PY 2026 official notification','official_exam','https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241',1,array['RBI_GRADE_A'],array['Reasoning','Quantitative Aptitude','Data Analysis and Interpretation','English Language','General Awareness'],'Use official notice and Appendix II as authority; chapter-wise topic map is preparation guidance.',true,now(),'Appendix II: https://rbidocs.rbi.org.in/rdocs/content/pdfs/DARODR04122026_AP2.pdf')
+on conflict do nothing;
