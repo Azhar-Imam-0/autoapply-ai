@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, BookOpen, ChevronRight, ExternalLink, FileText, Folder, Video } from "lucide-react";
+import { ArrowLeft, ChevronRight, ExternalLink, FileText, Folder, Video } from "lucide-react";
 import { createSupabaseBrowserClient } from "@/lib/supabase";
+import AudioControls from "@/components/exampath/AudioControls";
 import { getExam, slugify, videosForExam } from "@/lib/exampath-content";
 
 type SyllabusItem = {
@@ -219,7 +220,7 @@ export function TopicMaterialPage({ examSlug, topicId }: { examSlug: string; top
           {lesson.exam_relevance && <article className="ep-material-card"><h3>Why this matters in {exam.name}</h3><div className="ep-reading-copy">{lesson.exam_relevance}</div></article>}
           {sections.map((section) => <article className="ep-material-card" key={section.id}><span className="ep-eyebrow">{section.section_type.replaceAll("_", " ")}</span><h3>{section.heading}</h3><div className="ep-reading-copy">{section.content}</div></article>)}
           {lesson.key_takeaways?.length ? <article className="ep-material-card"><h3>Key takeaways</h3><ul>{lesson.key_takeaways.map((point, index) => <li key={index}>{point}</li>)}</ul></article> : null}
-          {lesson.audio_script || lesson.transcript ? <article className="ep-material-card"><h3>Listen to this topic</h3><p>Audio script is available in the lesson. Audio playback can be added as a separate player.</p><details><summary>Read audio transcript</summary><div className="ep-reading-copy">{lesson.audio_script || lesson.transcript}</div></details></article> : null}
+          {lesson.audio_script || lesson.transcript ? <article className="ep-material-card"><h3>Listen to this topic</h3><p>Audio uses the Hindi voice available on your device or browser.</p><AudioControls script={lesson.audio_script || lesson.transcript || ""}/><details><summary>Read audio transcript</summary><div className="ep-reading-copy">{lesson.audio_script || lesson.transcript}</div></details></article> : null}
           {questions.length > 0 && <article className="ep-material-card"><h3>Check your understanding</h3>{questions.map((question) => <div className="ep-question" key={question.id}><b>{question.question}</b><div className="ep-options">{(question.options || []).map((option, index) => <label key={index}><input type="radio" name={question.id} checked={answers[question.id] === index} onChange={() => setAnswers((current) => ({ ...current, [question.id]: index }))}/>{String.fromCharCode(65 + index)}. {option}</label>)}</div><button className="ep-secondary-button" disabled={answers[question.id] === undefined} onClick={() => setRevealed((current) => ({ ...current, [question.id]: true }))}>Check answer</button>{revealed[question.id] && <p className="ep-answer-note">{answers[question.id] === question.correct_option ? "Correct." : `Correct answer: ${String.fromCharCode(65 + question.correct_option)}.`} {question.explanation} {question.why_others_wrong || ""}</p>}</div>)}</article>}
           <article className="ep-material-card"><h3>Original source</h3>{lesson.source_name && <p>{lesson.source_name}</p>}{lesson.source_url && <a href={lesson.source_url} target="_blank" rel="noreferrer" className="ep-official-link">Open source <ExternalLink size={14}/></a>}</article>
         </> : <article className="ep-material-card"><span className="ep-eyebrow">MATERIAL STATUS</span><h2>Study material is being prepared</h2><p>This topic is already mapped in the syllabus. Its beginner notes, source-checked lesson and practice questions will appear here after review. We will not show unverified content as finished material.</p>{topic.official_source_url && <a href={topic.official_source_url} target="_blank" rel="noreferrer" className="ep-official-link">Read official syllabus source <ExternalLink size={14}/></a>}</article>}
