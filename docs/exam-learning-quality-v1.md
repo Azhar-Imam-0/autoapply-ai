@@ -60,12 +60,12 @@ Otherwise keep it in review/draft. Never auto-publish unreviewed feed summaries.
 - Additive exam mapping and provenance fields on existing lessons, questions and syllabus items.
 
 ## Syllabus coverage currently mapped
-- RBI Grade B: 78 mapped syllabus entries across the existing foundation topics plus ESI and General Finance & Management additions.
-- SEBI Grade A General stream: 17 mapped entries covering securities-market awareness plus Commerce/Accountancy, Management, Finance, Costing, Companies Act and Economics. The 2026 detailed syllabus remains pending.
-- NABARD Grade A Generalist: 21 mapped entries across GA, ESI and ARD foundations, expanded for the 2026-27 cycle. Specialist disciplines are not yet complete.
+- RBI Grade B: 88 mapped syllabus entries across the existing foundation topics plus ESI and General Finance & Management additions.
+- SEBI Grade A General stream: 32 mapped entries covering securities-market awareness plus Commerce/Accountancy, Management, Finance, Costing, Companies Act and Economics. The 2026 detailed syllabus remains pending.
+- NABARD Grade A Generalist: 43 mapped entries across GA, ESI and ARD foundations, expanded for the 2026-27 cycle. Specialist disciplines are not yet complete.
 
 ## Implementation status and remaining work
-- The exam-specific /exam-prep interface now reads the exam catalogue, syllabus, question-style taxonomy, lessons, sections and verified questions. It includes phase/paper pattern summaries, syllabus search, lesson checkpoints, audio playback and descriptive answer drafting.
+- The exam-specific /exam-prep interface now reads the exam catalogue, syllabus, question-style taxonomy, lessons, sections and verified questions. It includes phase/paper and stream filters, exam-mapped current-affairs archive, a non-publishing review queue, syllabus search, section-level checkpoints, browser Hindi/Hinglish audio playback and descriptive answer drafting.
 - Three source-checked foundation lessons have been seeded (RBI, SEBI and NABARD), with two original-practice questions each and ordered lesson sections. These are examples of the content standard, not a claim that the full course is complete.
 - Unreviewed current-affairs briefs are archived from the published feed. The revised RSS pipeline classifies for syllabus relevance, excludes routine administrative/individual orders and stores new briefs as drafts requiring human verification; it no longer auto-publishes them.
 - Legacy question rows are explicitly marked unverified until their provenance and answer keys are audited.
