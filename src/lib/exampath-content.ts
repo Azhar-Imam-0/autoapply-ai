@@ -2035,7 +2035,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
       "social sector and human development",
       "environment and science technology",
       "awards appointments sports and miscellany",
-      "general awareness and financial sector"
+      "general awareness and financial sector",
       "awards",
       "appointments",
       "sports",
