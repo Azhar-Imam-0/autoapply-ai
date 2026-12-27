@@ -686,7 +686,68 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "Hindi",
     videoType: "concept",
     coverage: "LONG-FORM OVERVIEW, NOT A GUARANTEE OF FULL DETAIL. The chapters explicitly include PPP (04:07:37), alternative finance (04:18:13), financial inclusion (04:28:59), corporate governance (04:44:36), risk management (04:57:04), IT (05:12:59), Basel (05:29:09), derivatives (05:37:23) and accounting/ratios (05:58:20). Use it as a broad lecture; each chapter still needs subtopic-level checking and supplementary detailed lessons where any concept, calculation, regulation or current update is missing."
+  },\n
+  {
+    id: "qxhmDlTCbYM",
+    title: "NABARD Grade A ARD — 12-Hour Chaptered Complete Revision Course",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "12 hours · chaptered",
+    description: "Long-form ARD revision with chapters on soil profile, soil-water potential, erosion, irrigation, crop water needs, seed certification, fisheries, dairy, weeds, dryland agriculture, cropping patterns, farming systems, plant nutrients, horticulture post-harvest, agroforestry, social forestry, agricultural economics and cooperatives.",
+    sourceUrl: "https://www.youtube.com/watch?v=qxhmDlTCbYM",
+    tags: ["NABARD Grade A", "ARD", "agronomy", "soil", "irrigation", "animal husbandry", "fisheries", "forestry"],
+    topicKeywords: ["agronomy and crop production", "seeds and agricultural meteorology", "soil and water conservation", "irrigation and water resources", "plantation and horticulture", "animal husbandry and livestock", "fisheries and aquaculture", "forestry and forest management", "indian agriculture and farm management", "horticulture and plantation crops", "forestry and natural resources", "agricultural credit and rural institutions"],
+    publishedAt: "2025-11-17",
+    language: "English",
+    videoType: "concept",
+    coverage: "CHAPTERED ARD REVISION — chapter list explicitly includes soil, irrigation, seed certification, fish culture, dairy, weeds, dryland farming, cropping patterns, nutrients, horticulture post-harvest, agroforestry, social forestry, agricultural economics and cooperatives. It does not explicitly list every ARD syllabus item (for example farm engineering, extension systems, forestry legislation, climate finance, all rural development programmes); use additional topic lessons for those gaps and verify current schemes/data separately."
   },
+  {
+    id: "Nn3lJjCPu3w",
+    title: "NABARD Grade A ARD — 7-Hour Theory, 400 MCQs and PYQs",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduAastra",
+    duration: "Approx. 7 hours",
+    description: "A consolidated ARD course advertised as covering agriculture basics, cropping patterns, soil, irrigation, inputs, mechanisation, horticulture, animal husbandry, fisheries, forestry, rural development, schemes and NABARD-focused PYQs/MCQs.",
+    sourceUrl: "https://www.youtube.com/watch?v=Nn3lJjCPu3w",
+    tags: ["NABARD Grade A", "ARD", "400 MCQs", "PYQs", "full syllabus revision"],
+    topicKeywords: ["agronomy and crop production", "seeds and agricultural meteorology", "precision and sustainable farming", "soil and water conservation", "irrigation and water resources", "farm engineering and storage", "plantation and horticulture", "animal husbandry and livestock", "fisheries and aquaculture", "forestry and forest management", "agricultural extension", "ecology and climate change", "indian agriculture and farm management", "rural economy and livelihoods", "panchayati raj and rural programmes", "agricultural extension and technology", "agricultural risk management", "animal husbandry and dairy development", "fisheries and allied activities"],
+    publishedAt: "2025-12-15",
+    language: "Hindi",
+    videoType: "exam-practice",
+    coverage: "BROAD ARD THEORY + 400 MCQs/PYQs, based on the publisher's syllabus description. The video description groups topics broadly and does not provide a detailed timestamp for every syllabus subtopic. Use alongside the chaptered EduTap ARD session and topic-specific lessons; independently verify current schemes and facts."
+  },
+  {
+    id: "OfxQUm818II",
+    title: "SEBI Grade A Paper 2 — 400+ MCQs, Part 1",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Long-form MCQ session",
+    description: "Free exam-oriented Paper 2 practice with chapters for Management, Commerce and Accountancy, and Costing.",
+    sourceUrl: "https://www.youtube.com/watch?v=OfxQUm818II",
+    tags: ["SEBI Grade A", "Paper 2", "Management", "Commerce", "Accountancy", "Costing", "MCQ"],
+    topicKeywords: ["management", "commerce and accountancy", "accountancy", "costing"],
+    publishedAt: "2025-12-13",
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "PART 1 — chapters explicitly cover Management (from 01:52), Commerce & Accounts (01:56:17) and Costing (03:01:31). This is practice/revision, not full concept teaching. Pair with the Paper 2 Part 2 session and topic-wise theory lessons."
+  },
+  {
+    id: "hk7auZWGtP8",
+    title: "SEBI Grade A Paper 2 — 400+ MCQs, Part 2",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Long-form MCQ session",
+    description: "Free exam-oriented Paper 2 practice with chapters for Economics, Finance and Companies Law.",
+    sourceUrl: "https://www.youtube.com/watch?v=hk7auZWGtP8",
+    tags: ["SEBI Grade A", "Paper 2", "Economics", "Finance", "Companies Act", "MCQ"],
+    topicKeywords: ["economics", "finance", "companies act", "company law"],
+    publishedAt: "2025-12-14",
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "PART 2 — chapters explicitly cover Economics (from 01:57), Finance (03:08:53) and Companies Law (05:16:20). This is practice/revision, not full concept teaching. Pair with the Paper 2 Part 1 session and topic-wise theory lessons."
+  },
+
 ];
 
 
