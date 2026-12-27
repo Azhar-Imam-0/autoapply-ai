@@ -2162,6 +2162,553 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "concept",
     "coverage": "CORE MANAGEMENT FUNCTIONS. Covers planning, organising, staffing, directing and controlling. Supplement with decision-making, organisational design, management schools, managerial roles and nudge theory."
   },
+  {
+    "id": "A_6VJN_YLrg",
+    "title": "Complete ESI RBI Grade B — Multiculturalism",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "ESI lesson on multiculturalism with chapters on the definition and models of cultural diversity in India.",
+    "sourceUrl": "https://www.youtube.com/watch?v=A_6VJN_YLrg",
+    "tags": [
+      "ESI",
+      "multiculturalism",
+      "social structure"
+    ],
+    "topicKeywords": [
+      "social structure and inclusion",
+      "multiculturalism and demographic trends",
+      "multiculturalism"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "MULTICULTURALISM LESSON. The description exposes chapters on definition and models of cultural diversity; supplement with demographic trends and current social indicators."
+  },
+  {
+    "id": "uGmzXctbhWE",
+    "title": "RBI Grade B Complete ESI — Social Structure in India",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B ESI lesson dedicated to Social Structure in India.",
+    "sourceUrl": "https://www.youtube.com/watch?v=uGmzXctbhWE",
+    "tags": [
+      "ESI",
+      "social structure",
+      "demography"
+    ],
+    "topicKeywords": [
+      "social structure and inclusion",
+      "demography and social structure",
+      "demographic trends",
+      "gender",
+      "social justice"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "SOCIAL STRUCTURE OVERVIEW. Use with the dedicated multiculturalism, demographic trends, urbanisation/migration and gender lessons; the title alone does not prove each subtopic is fully covered."
+  },
+  {
+    "id": "3NlebAbAlQc",
+    "title": "World Bank and Other Institutions | ESI Lecture 23 | RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "ESI lesson on the World Bank and other international institutions for regulatory-body exams.",
+    "sourceUrl": "https://www.youtube.com/watch?v=3NlebAbAlQc",
+    "tags": [
+      "ESI",
+      "World Bank",
+      "international institutions"
+    ],
+    "topicKeywords": [
+      "international economic institutions",
+      "international institutions",
+      "world bank",
+      "regional development banks"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "WORLD BANK AND OTHER INSTITUTIONS. Supplement with IMF, WTO, BIS, FSB and regional development bank mandates and current developments."
+  },
+  {
+    "id": "ZYjGXqsUX9w",
+    "title": "International Monetary Fund Explained — Part 2 | RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "IMF lesson covering funding, quota system, Special Drawing Rights and reserve-tranche position.",
+    "sourceUrl": "https://www.youtube.com/watch?v=ZYjGXqsUX9w",
+    "tags": [
+      "ESI",
+      "IMF",
+      "quota",
+      "SDR"
+    ],
+    "topicKeywords": [
+      "international economic institutions",
+      "imf",
+      "international economic cooperation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "IMF PART 2. Description confirms quotas, SDRs, funding and reserve-tranche position; pair with Part 1 for mandate, governance, lending and surveillance."
+  },
+  {
+    "id": "Ao6zhO3q-YA",
+    "title": "International Monetary Fund Explained — Part 1 | RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "Part 1 of the IMF topic lecture for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Ao6zhO3q-YA",
+    "tags": [
+      "ESI",
+      "IMF",
+      "international institutions"
+    ],
+    "topicKeywords": [
+      "international economic institutions",
+      "imf",
+      "international economic cooperation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "IMF PART 1. Study together with Part 2 for quotas, SDRs and reserve-tranche position; confirm governance, surveillance and lending facilities across both."
+  },
+  {
+    "id": "F3jMpZbHLJk",
+    "title": "IMF and World Bank — Complete Class | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "Dedicated ESI class on the IMF and World Bank for RBI Grade B 2026.",
+    "sourceUrl": "https://www.youtube.com/watch?v=F3jMpZbHLJk",
+    "tags": [
+      "ESI",
+      "IMF",
+      "World Bank",
+      "international institutions"
+    ],
+    "topicKeywords": [
+      "international economic institutions",
+      "imf",
+      "world bank",
+      "international economic cooperation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "IMF + WORLD BANK CLASS. Verify the lesson against institutional mandates, governance, lending windows, membership and regional development bank coverage."
+  },
+  {
+    "id": "9P6OPPZCS00",
+    "title": "Foreign Trade Policy and Balance of Payments | RBI Grade B 2026 ESI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "ESI lecture on Foreign Trade Policy and Balance of Payments for RBI Grade B.",
+    "sourceUrl": "https://www.youtube.com/watch?v=9P6OPPZCS00",
+    "tags": [
+      "ESI",
+      "foreign trade policy",
+      "balance of payments"
+    ],
+    "topicKeywords": [
+      "globalisation and balance of payments",
+      "balance of payments",
+      "export import policy",
+      "trade policy",
+      "current account",
+      "capital account"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FOREIGN TRADE POLICY / BOP. Check current-account and capital-account components, exchange rates, trade policy tools, capital flows and external vulnerability."
+  },
+  {
+    "id": "GqVO7aoayZk",
+    "title": "Balance of Payments Explained in One Shot | RBI Grade B 2026 ESI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "One-shot lesson",
+    "description": "One-shot lesson on the Balance of Payments concept for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=GqVO7aoayZk",
+    "tags": [
+      "ESI",
+      "balance of payments",
+      "external sector"
+    ],
+    "topicKeywords": [
+      "globalisation and balance of payments",
+      "balance of payments",
+      "current account",
+      "capital account",
+      "external sector"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "BOP ONE-SHOT. The publisher describes it as a complete BOP concept lesson; supplement with exchange-rate regimes, capital flows, forex reserves and current trade-policy changes."
+  },
+  {
+    "id": "0B_rbtfkQEU",
+    "title": "Fiscal Policy: Part 1 | RBI Grade B 2026 ESI Lecture 15",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "First part of the RBI Grade B 2026 ESI Fiscal Policy lecture sequence.",
+    "sourceUrl": "https://www.youtube.com/watch?v=0B_rbtfkQEU",
+    "tags": [
+      "ESI",
+      "fiscal policy",
+      "public finance"
+    ],
+    "topicKeywords": [
+      "fiscal policy and public finance",
+      "government receipts",
+      "government expenditure",
+      "fiscal deficit",
+      "public debt",
+      "frbm"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FISCAL POLICY PART 1. Study with Part 2; check taxation, receipts, expenditure, deficit measures, public debt, FRBM and fiscal federalism across both."
+  },
+  {
+    "id": "JQDK9XkgV1c",
+    "title": "Monetary Policy — Part 2 | RBI Grade B 2026 ESI Lecture 14",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "Second part of the Monetary Policy lecture sequence for RBI Grade B 2026 ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=JQDK9XkgV1c",
+    "tags": [
+      "ESI",
+      "monetary policy",
+      "RBI"
+    ],
+    "topicKeywords": [
+      "monetary policy",
+      "mpc",
+      "inflation targeting",
+      "repo corridor",
+      "liquidity tools",
+      "transmission"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "MONETARY POLICY PART 2. Pair with Part 1 and the dedicated monetary policy instruments lecture; confirm MPC, inflation targeting, policy corridor, liquidity tools and transmission."
+  },
+  {
+    "id": "RbErQ2rSoUE",
+    "title": "Economic History of India — Part 2 | RBI Grade B 2026 ESI Lecture 13",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "ESI lesson on India's economic history and planning, including the mixed-economy model and planning context.",
+    "sourceUrl": "https://www.youtube.com/watch?v=RbErQ2rSoUE",
+    "tags": [
+      "ESI",
+      "economic history",
+      "economic planning"
+    ],
+    "topicKeywords": [
+      "indian economic history and reforms",
+      "economic history of india",
+      "economic planning",
+      "structural transformation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "ECONOMIC HISTORY PART 2. Chapter description confirms economic planning and the mixed-economy model; pair with Part 1 and the 1991 reforms lesson."
+  },
+  {
+    "id": "LAro-ndFOC8",
+    "title": "Economic History of India — Part 1 | RBI Grade B 2026 ESI Lecture 12",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "First lesson in the Economic History of India sequence for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=LAro-ndFOC8",
+    "tags": [
+      "ESI",
+      "economic history",
+      "Indian economy"
+    ],
+    "topicKeywords": [
+      "indian economic history and reforms",
+      "economic history of india",
+      "economic planning",
+      "structural transformation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "ECONOMIC HISTORY PART 1. Study with Part 2 and the 1991 reforms lesson for a full historical sequence; check industrial and labour policy changes separately."
+  },
+  {
+    "id": "3ko8ln4iXC8",
+    "title": "Sustainable Development | ESI Live Lecture 11 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "ESI lesson on sustainable development with chapters on development goals and related frameworks.",
+    "sourceUrl": "https://www.youtube.com/watch?v=3ko8ln4iXC8",
+    "tags": [
+      "ESI",
+      "sustainable development",
+      "SDGs"
+    ],
+    "topicKeywords": [
+      "growth, development and sustainability",
+      "sustainable development",
+      "sustainable development and environment",
+      "sdgs",
+      "resource sustainability"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "SUSTAINABLE DEVELOPMENT. Description exposes chapters on development frameworks; pair with Lecture 10 and current environment/climate-policy updates."
+  },
+  {
+    "id": "-_fQ56O0LtQ",
+    "title": "Sustainable Development | ESI Live Lecture 10 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "First lesson in the Sustainable Development sequence for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=-_fQ56O0LtQ",
+    "tags": [
+      "ESI",
+      "sustainable development",
+      "environment"
+    ],
+    "topicKeywords": [
+      "growth, development and sustainability",
+      "sustainable development",
+      "sustainable development and environment",
+      "environmental externalities",
+      "climate policy"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "SUSTAINABLE DEVELOPMENT PART 1. Pair with Lecture 11 and current environment/climate-policy sources for a complete treatment."
+  },
+  {
+    "id": "lQI38A0Ep2A",
+    "title": "Unemployment in India | ESI Live Lecture 09 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "Dedicated ESI lesson on unemployment in India for RBI Grade B and other regulatory exams.",
+    "sourceUrl": "https://www.youtube.com/watch?v=lQI38A0Ep2A",
+    "tags": [
+      "ESI",
+      "unemployment",
+      "employment generation"
+    ],
+    "topicKeywords": [
+      "poverty and employment",
+      "employment generation",
+      "unemployment",
+      "labour force indicators",
+      "labour market"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "UNEMPLOYMENT LESSON. Check types and measurement of unemployment, labour-force indicators, labour-market trends and employment-generation policies against the full lecture."
+  },
+  {
+    "id": "w-gtWZ06lHs",
+    "title": "Poverty in India — Part 2 | ESI Live Lecture 08 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "Second part of the Poverty in India sequence for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=w-gtWZ06lHs",
+    "tags": [
+      "ESI",
+      "poverty",
+      "poverty measurement"
+    ],
+    "topicKeywords": [
+      "poverty and employment",
+      "poverty alleviation",
+      "poverty measurement",
+      "poverty in india"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "POVERTY PART 2. Study with Part 1; verify poverty-line methods, multidimensional poverty, estimates, causes and major poverty-alleviation programmes across both."
+  },
+  {
+    "id": "QJ_XJrRL6hs",
+    "title": "Poverty in India — Part 1 | ESI Live Lecture 07 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "First part of the Poverty in India sequence for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=QJ_XJrRL6hs",
+    "tags": [
+      "ESI",
+      "poverty",
+      "poverty measurement"
+    ],
+    "topicKeywords": [
+      "poverty and employment",
+      "poverty alleviation",
+      "poverty measurement",
+      "poverty in india"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "POVERTY PART 1. Study with Part 2; verify poverty-line methods, multidimensional poverty, estimates, causes and major poverty-alleviation programmes across both."
+  },
+  {
+    "id": "JBFdATHkYVI",
+    "title": "National Income — Part 3 | ESI Live Lecture 06 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "Third part of the National Income sequence for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=JBFdATHkYVI",
+    "tags": [
+      "ESI",
+      "national income",
+      "GDP",
+      "GVA"
+    ],
+    "topicKeywords": [
+      "measurement of national income",
+      "measurement of growth",
+      "gdp",
+      "gva",
+      "ndp",
+      "nnp",
+      "per capita income"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "NATIONAL INCOME PART 3. Study with Parts 1 and 2; verify aggregates, nominal/real measures, base year, methods and limitations across the sequence."
+  },
+  {
+    "id": "w0-CRIxl4dw",
+    "title": "National Income — Part 2 | ESI Live Lecture 05 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "Second part of the National Income sequence for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=w0-CRIxl4dw",
+    "tags": [
+      "ESI",
+      "national income",
+      "GDP",
+      "GVA"
+    ],
+    "topicKeywords": [
+      "measurement of national income",
+      "measurement of growth",
+      "gdp",
+      "gva",
+      "ndp",
+      "nnp",
+      "per capita income"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "NATIONAL INCOME PART 2. Study with Parts 1 and 3; verify aggregates, nominal/real measures, base year, methods and limitations across the sequence."
+  },
+  {
+    "id": "EfwPtmucEpo",
+    "title": "National Income — Part 1 | ESI Live Lecture 04 | RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED · Mayank Sir",
+    "duration": "Topic lesson",
+    "description": "First part of the National Income sequence for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=EfwPtmucEpo",
+    "tags": [
+      "ESI",
+      "national income",
+      "GDP",
+      "GVA"
+    ],
+    "topicKeywords": [
+      "measurement of national income",
+      "measurement of growth",
+      "gdp",
+      "gva",
+      "ndp",
+      "nnp",
+      "per capita income"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "NATIONAL INCOME PART 1. Study with Parts 2 and 3; verify aggregates, nominal/real measures, base year, methods and limitations across the sequence."
+  },
+  {
+    "id": "3yjZAtgjaWg",
+    "title": "Demographic Trends in India | ESI RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WritED",
+    "duration": "Topic lesson",
+    "description": "ESI lesson on demographic trends in India.",
+    "sourceUrl": "https://www.youtube.com/watch?v=3yjZAtgjaWg",
+    "tags": [
+      "ESI",
+      "demography",
+      "population"
+    ],
+    "topicKeywords": [
+      "demography and social structure",
+      "demographic trends",
+      "population",
+      "demographic dividend"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "DEMOGRAPHIC TRENDS. Check population growth, age structure, demographic dividend, dependency ratio, fertility, ageing and migration trends in the full lesson."
+  },
 ];
 
 
