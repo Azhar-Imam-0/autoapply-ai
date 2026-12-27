@@ -690,18 +690,18 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
 
   {
     id: "qxhmDlTCbYM",
-    title: "NABARD Grade A ARD — 12-Hour Chaptered Complete Revision Course",
+    title: "Agriculture & Rural Development Classes for NABARD Grade A 2025 | Complete ARD for NABARD",
     examSlugs: ["nabard-grade-a"],
     publisher: "EduTap · Regulatory Bodies Examinations",
-    duration: "12 hours · chaptered",
-    description: "Long-form ARD revision with chapters on soil profile, soil-water potential, erosion, irrigation, crop water needs, seed certification, fisheries, dairy, weeds, dryland agriculture, cropping patterns, farming systems, plant nutrients, horticulture post-harvest, agroforestry, social forestry, agricultural economics and cooperatives.",
+    duration: "Long-form course · exact runtime not independently confirmed",
+    description: "EduTap ARD course for NABARD Grade A 2025. The publisher presents it as a complete ARD course, but the available source extraction did not expose a reliable full chapter list; use it as a broad revision resource, not proof that every syllabus subtopic is taught.",
     sourceUrl: "https://www.youtube.com/watch?v=qxhmDlTCbYM",
     tags: ["NABARD Grade A", "ARD", "agronomy", "soil", "irrigation", "animal husbandry", "fisheries", "forestry"],
     topicKeywords: ["agronomy and crop production", "seeds and agricultural meteorology", "soil and water conservation", "irrigation and water resources", "plantation and horticulture", "animal husbandry and livestock", "fisheries and aquaculture", "forestry and forest management", "indian agriculture and farm management", "horticulture and plantation crops", "forestry and natural resources", "agricultural credit and rural institutions"],
     publishedAt: "2025-11-17",
     language: "English",
-    videoType: "concept",
-    coverage: "CHAPTERED ARD REVISION — chapter list explicitly includes soil, irrigation, seed certification, fish culture, dairy, weeds, dryland farming, cropping patterns, nutrients, horticulture post-harvest, agroforestry, social forestry, agricultural economics and cooperatives. It does not explicitly list every ARD syllabus item (for example farm engineering, extension systems, forestry legislation, climate finance, all rural development programmes); use additional topic lessons for those gaps and verify current schemes/data separately."
+    videoType: "foundation",
+    coverage: "BROAD ARD COURSE / REVISION RESOURCE. The accessible source did not let me independently verify a complete chapter-by-chapter syllabus map. Do not count this as proof of full coverage for any ARD topic; use topic-specific lessons and the syllabus checklist to confirm every subtopic, and verify current schemes/data separately."
   },
   {
     id: "Nn3lJjCPu3w",
