@@ -2,8 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { useRouter } from "next/navigation";
-import { ArrowLeft, BookOpen, ChevronRight, ClipboardList, ExternalLink, FileText, Folder, GraduationCap, PlayCircle, Video } from "lucide-react";
+import { ArrowLeft, BookOpen, ChevronRight, ExternalLink, FileText, Folder, Video } from "lucide-react";
 import { createSupabaseBrowserClient } from "@/lib/supabase";
 import { getExam, slugify, videosForExam } from "@/lib/exampath-content";
 
@@ -193,7 +192,7 @@ export function TopicMaterialPage({ examSlug, topicId }: { examSlug: string; top
       if (topicError) setError(topicError.message);
       if (!topicData) { setLoading(false); return; }
       setTopic(topicData as SyllabusItem);
-      const { data: lessonData, error: lessonError } = await supabase.from("rbi_gk_lessons").select("id,title,summary,section,beginner_explanation,background_context,exam_relevance,key_takeaways,audio_script,transcript,source_name,source_url,estimated_minutes,quality_status,exam_codes,syllabus_item_ids").eq("status", "published").eq("quality_status", "verified").contains("syllabus_item_ids", [topicId]).contains("exam_codes", [exam.code]).maybeSingle();
+      const { data: lessonData, error: lessonError } = await supabase.from("rbi_gk_lessons").select("id,title,summary,section,beginner_explanation,background_context,exam_relevance,key_takeaways,audio_script,transcript,source_name,source_url,estimated_minutes,quality_status,exam_codes,syllabus_item_ids").eq("status", "published").eq("quality_status", "verified").contains("syllabus_item_ids", [topicId]).contains("exam_codes", [exam.code]).limit(1).maybeSingle();
       if (!alive) return;
       if (lessonError) setError(lessonError.message);
       setLesson(lessonData as Lesson | null);
