@@ -609,36 +609,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "foundation",
     coverage: "Complete-syllabus playlist reference. Individual syllabus subtopics such as all motivation theories, leadership models, transactional analysis, Johari Window, change models and ethics frameworks must be checked against the lesson list before completion is claimed."
   },
-  {
-    id: "nFUh4bh65DA",
-    title: "RBI Grade B Finance — 6-Hour Comprehensive One-Shot",
-    examSlugs: ["rbi-grade-b"],
-    publisher: "ARYAN'S GRADE B",
-    duration: "6+ hours",
-    description: "Long-form finance session with chapters for regulators, RBI, banks, NBFCs, DFIs, money and capital markets, bonds, forex, global markets, PPP, inclusion, risk, IT, Basel, derivatives and accounting.",
-    sourceUrl: "https://www.youtube.com/watch?v=nFUh4bh65DA",
-    tags: ["finance", "financial system", "financial markets", "RBI Grade B"],
-    topicKeywords: ["financial institutions and rbi", "non-banking and digital finance", "market structure and instruments", "risk management and derivatives", "budget and public finance", "accounting and financial statements", "inflation and macro policy", "financial system and institutions", "financial markets and instruments", "risk management and regulation", "financial inclusion and fintech", "financial system structure and institutions", "financial system developments", "financial markets", "general finance topics", "public-private partnerships and project appraisal"],
-    publishedAt: "2025-06-07",
-    language: "Hindi",
-    videoType: "concept",
-    coverage: "Comprehensive finance one-shot with chaptered coverage of the major finance syllabus areas. It is not a substitute for detailed lessons on every subtopic or current RBI/SEBI regulatory updates; use it as the core lecture and verify each topic checklist."
-  },
-  {
-    id: "960Zf7jIZdI",
-    title: "Complete Indian Economy — 11-Hour One-Video Course",
-    examSlugs: ["rbi-grade-b"],
-    publisher: "PW OnlyIAS",
-    duration: "11+ hours",
-    description: "Marathon course with chapters on GDP, inflation, monetary and fiscal policy, banking, payments, financial markets, trade, BoP, global institutions, inequality and employment.",
-    sourceUrl: "https://www.youtube.com/watch?v=960Zf7jIZdI",
-    tags: ["Indian economy", "GDP", "inflation", "fiscal policy", "RBI Grade B"],
-    topicKeywords: ["national income accounting", "inflation and price indices", "fiscal policy and public finance", "external sector", "economic planning and reforms", "measurement of national income", "growth and development", "poverty and employment", "indian economic history and reforms", "globalisation and balance of payments", "financial markets", "financial instruments", "financial markets and instruments", "budget and public finance", "inflation and macro policy"],
-    publishedAt: "2025-04-19",
-    language: "Hindi",
-    videoType: "foundation",
-    coverage: "Broad Indian-economy foundation and revision marathon. It does not fully replace the ESI social-structure, agriculture, industry, services, environmental and current-report coverage."
-  },
+
+
   {
     id: "PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bkO3",
     title: "Banking Awareness — 20-Hour Hindi Course Playlist",
@@ -652,6 +624,52 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "Hindi",
     videoType: "foundation",
     coverage: "Long-form banking-awareness playlist. It is a strong foundation, but current RBI directions, payment-system rules, specialised institutions and all listed subtopics must be verified separately."
+  },
+
+  {
+    id: "5i7J3CyI8fo",
+    title: "RBI Grade B 2026 ESI — Lecture 1: Economics Basics",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "WritED",
+    duration: "57 min",
+    description: "A beginner-friendly starting lesson introducing the ESI syllabus, scarcity, wealth and welfare perspectives, growth, and microeconomics versus macroeconomics.",
+    sourceUrl: "https://www.youtube.com/watch?v=5i7J3CyI8fo",
+    tags: ["ESI", "economics basics", "beginner", "RBI Grade B 2026"],
+    topicKeywords: ["growth and development", "measurement of national income", "national income", "poverty and employment", "indian economy"],
+    publishedAt: "2026-02-05",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "FOUNDATION ONLY — this is the opening lecture, not complete ESI coverage. It does not complete national income, poverty, employment, Indian agriculture, industry, services, globalisation, social structure, reports or current affairs."
+  },
+  {
+    id: "Spr3jWLgXW8",
+    title: "RBI Grade B 2026 Finance — Course Structure and Syllabus Orientation",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "WritED",
+    duration: "38 min",
+    description: "Introduces the Finance syllabus, how the series is structured, and how Finance concepts connect to markets and RBI developments.",
+    sourceUrl: "https://www.youtube.com/watch?v=Spr3jWLgXW8",
+    tags: ["Finance", "RBI Grade B 2026", "course orientation"],
+    topicKeywords: ["financial system and institutions", "financial markets", "financial institutions and rbi"],
+    publishedAt: "2026-02-03",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "ORIENTATION ONLY — this video explains the course roadmap and is not a Finance topic lecture. It must never be counted as completion of financial system, markets, risk, derivatives, accounting, inflation or any other syllabus topic."
+  },
+  {
+    id: "8urG2jxWwaQ",
+    title: "RBI Grade B 2026 Finance — Inflation: Meaning, Causes and Control",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "WritED",
+    duration: "Approx. 40 min",
+    description: "Topic lesson covering the meaning and measurement of inflation, CPI versus WPI, core inflation, demand-pull and cost-push inflation, inflation targeting and RBI's role.",
+    sourceUrl: "https://www.youtube.com/watch?v=8urG2jxWwaQ",
+    tags: ["inflation", "CPI", "WPI", "monetary policy", "RBI Grade B"],
+    topicKeywords: ["inflation", "inflation and macro policy"],
+    publishedAt: "2026-02-13",
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "TOPIC LESSON — covers the core inflation concepts listed in the description. It still needs supplementary coverage of detailed WPI/CPI components and trends, historical estimates, inflation-growth trade-offs and current RBI policy data."
   },
 ];
 
