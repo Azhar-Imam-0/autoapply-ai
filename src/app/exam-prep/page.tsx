@@ -14,6 +14,11 @@ const STYLE_LABELS:Record<string,string> = {
  single_correct:"Single correct answer", multiple_statement:"Multiple statements", assertion_reason:"Assertion and reason", match_following:"Match the following", chronology:"Chronology / sequence", incorrect_pair:"Identify the incorrect pair", application_caselet:"Application / caselet", data_interpretation:"Data interpretation", numerical:"Numerical problem", descriptive_short:"Short descriptive answer", descriptive_long:"Long descriptive answer", essay:"Essay", precis:"Precis writing", comprehension:"Reading comprehension"
 };
 const PATTERNS:Record<string,{label:string;detail:string;source:string;url:string}[]> = {
+ RBI_GRADE_A:[
+  {label:"CBT Paper I · Objective",detail:"200 marks. Reasoning: 50 questions / 50 marks / 45 minutes; Quantitative Aptitude including Data Analysis & Interpretation: 50 / 50 / 45 minutes; English Language: 20 / 20 / 15 minutes; General Awareness: 50 / 50 / 30 minutes. Negative marking: one-third of the marks assigned to the question.",source:"RBI Grade A General CSG Cadre PY 2026 · Appendix II",url:"https://rbidocs.rbi.org.in/rdocs/content/pdfs/DARODR04122026_AP2.pdf"},
+  {label:"CBT Paper II · Descriptive English",detail:"45 minutes, 30 marks: two short essays (10 marks each) and one précis (10 marks). Answers are typed using the keyboard.",source:"RBI Grade A General CSG Cadre PY 2026 · Appendix II",url:"https://rbidocs.rbi.org.in/rdocs/content/pdfs/DARODR04122026_AP2.pdf"},
+  {label:"Personal interaction",detail:"Group Activities: 20 marks; Interview: 20 marks. CBT contributes 200 marks, giving 240 total marks for final merit.",source:"RBI Grade A General CSG Cadre PY 2026 official notification",url:"https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241"}
+ ],
  RBI_GRADE_B:[
   {label:"Phase I",detail:"Objective paper: General Awareness, English, Quantitative Aptitude and Reasoning. 200 marks; 120 minutes with sectional timing.",source:"RBI Grade B 2026 notification",url:"https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=4997"},
   {label:"Phase II · ESI",detail:"Objective and descriptive components. The 2026 scheme lists 30 objective questions for 50 marks and 6 descriptive questions (attempt 4) for 50 marks.",source:"RBI Grade B 2026 scheme",url:"https://rbi.org.in/scripts/Bs_viewcontent.aspx?Id=4997"},
