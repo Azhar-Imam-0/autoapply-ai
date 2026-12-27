@@ -580,6 +580,79 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Foundational concepts for financial inclusion, government initiatives, DFI classification and NBFCs. Older lesson; update scheme names, institutional mandates and regulatory rules from current official sources."
   },
 
+
+  {
+    id: "PLbI9ZO9ICK9eN2V9QxGrdhwPOOUSLFkiz",
+    title: "RBI Grade B ESI — Complete Topic-Wise Course Playlist",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "CGBMentors",
+    duration: "Multi-lesson playlist",
+    description: "Structured ESI course playlist. Use each lesson alongside the syllabus checklist; current Economic Survey, Budget, RBI and government data still require separate updates.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLbI9ZO9ICK9eN2V9QxGrdhwPOOUSLFkiz",
+    tags: ["ESI", "economic and social issues", "RBI Grade B", "full course"],
+    topicKeywords: ["growth and development", "poverty and employment", "indian economic reforms", "external sector and globalisation", "demography and social structure", "social justice and human development", "health and education", "sustainable development", "measurement of national income", "fiscal policy and public finance", "globalisation and balance of payments", "international economic institutions", "social structure and inclusion"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Full-course playlist reference for ESI. Lesson-by-lesson subtopic verification is still required; do not treat current-affairs reports, schemes or official data as covered by this static playlist."
+  },
+  {
+    id: "PLBtFp6a9Pv-f6PaaFs-nbrDiC6DW2ZePe",
+    title: "RBI Grade B Management — Complete Syllabus Playlist",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "YouTube course playlist",
+    duration: "Multi-lesson playlist",
+    description: "Topic-wise management lessons covering management foundations, organisational behaviour and workplace themes. Follow the individual lessons in sequence.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLBtFp6a9Pv-f6PaaFs-nbrDiC6DW2ZePe",
+    tags: ["management", "organisational behaviour", "RBI Grade B"],
+    topicKeywords: ["management foundations", "organisational behaviour", "governance and ethics", "human resource management", "management principles", "motivation", "leadership", "communication", "ethics and corporate governance"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Complete-syllabus playlist reference. Individual syllabus subtopics such as all motivation theories, leadership models, transactional analysis, Johari Window, change models and ethics frameworks must be checked against the lesson list before completion is claimed."
+  },
+  {
+    id: "nFUh4bh65DA",
+    title: "RBI Grade B Finance — 6-Hour Comprehensive One-Shot",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "ARYAN'S GRADE B",
+    duration: "6+ hours",
+    description: "Long-form finance session with chapters for regulators, RBI, banks, NBFCs, DFIs, money and capital markets, bonds, forex, global markets, PPP, inclusion, risk, IT, Basel, derivatives and accounting.",
+    sourceUrl: "https://www.youtube.com/watch?v=nFUh4bh65DA",
+    tags: ["finance", "financial system", "financial markets", "RBI Grade B"],
+    topicKeywords: ["financial institutions and rbi", "non-banking and digital finance", "market structure and instruments", "risk management and derivatives", "budget and public finance", "accounting and financial statements", "inflation and macro policy", "financial system and institutions", "financial markets and instruments", "risk management and regulation", "financial inclusion and fintech", "financial system structure and institutions", "financial system developments", "financial markets", "general finance topics", "public-private partnerships and project appraisal"],
+    publishedAt: "2025-06-07",
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Comprehensive finance one-shot with chaptered coverage of the major finance syllabus areas. It is not a substitute for detailed lessons on every subtopic or current RBI/SEBI regulatory updates; use it as the core lecture and verify each topic checklist."
+  },
+  {
+    id: "960Zf7jIZdI",
+    title: "Complete Indian Economy — 11-Hour One-Video Course",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "PW OnlyIAS",
+    duration: "11+ hours",
+    description: "Marathon course with chapters on GDP, inflation, monetary and fiscal policy, banking, payments, financial markets, trade, BoP, global institutions, inequality and employment.",
+    sourceUrl: "https://www.youtube.com/watch?v=960Zf7jIZdI",
+    tags: ["Indian economy", "GDP", "inflation", "fiscal policy", "RBI Grade B"],
+    topicKeywords: ["national income accounting", "inflation and price indices", "fiscal policy and public finance", "external sector", "economic planning and reforms", "measurement of national income", "growth and development", "poverty and employment", "indian economic history and reforms", "globalisation and balance of payments", "financial markets", "financial instruments", "financial markets and instruments", "budget and public finance", "inflation and macro policy"],
+    publishedAt: "2025-04-19",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "Broad Indian-economy foundation and revision marathon. It does not fully replace the ESI social-structure, agriculture, industry, services, environmental and current-report coverage."
+  },
+  {
+    id: "PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bkO3",
+    title: "Banking Awareness — 20-Hour Hindi Course Playlist",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Oliveboard",
+    duration: "20+ hours · 22 lessons",
+    description: "Structured Hindi banking-awareness playlist covering banking history, banks and NBFCs, financial institutions and monetary policy.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bkO3",
+    tags: ["banking awareness", "RBI", "banking structure", "monetary policy"],
+    topicKeywords: ["indian banking structure", "rbi structure and functions", "monetary policy", "banking regulation", "bank financial health", "banking products and services", "payment systems", "financial inclusion", "cooperative banks and rrbs", "nbfcs and specialised institutions"],
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "Long-form banking-awareness playlist. It is a strong foundation, but current RBI directions, payment-system rules, specialised institutions and all listed subtopics must be verified separately."
+  },
 ];
 
 
