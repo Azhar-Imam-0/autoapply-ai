@@ -15,6 +15,9 @@ from (values
 ) as v(section,paper,subject,topic,subtopic,priority,source_basis,sort_order,phase)
 where not exists(select 1 from public.rbi_gk_syllabus_items x where x.exam_code='RBI_GRADE_A' and x.paper=v.paper and x.subject=v.subject and x.topic=v.topic);
 
+update public.rbi_gk_syllabus_items set phase='Phase I · CBT Paper I' where exam_code='RBI_GRADE_A' and paper='CBT Paper I';
+update public.rbi_gk_syllabus_items set phase='Phase I · CBT Paper II' where exam_code='RBI_GRADE_A' and paper='CBT Paper II';
+
 -- Additional chapter-level preparation map for each officially named CBT subject.
 -- These chapter names are study navigation aids; the RBI notice specifies the broad test areas.
 insert into public.rbi_gk_syllabus_items(section,paper,subject,topic,subtopic,priority,source_basis,status,sort_order,exam_code,stream,phase,official_source_url)
