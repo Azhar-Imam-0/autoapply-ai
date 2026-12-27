@@ -217,6 +217,63 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "PMJDY, JAM Trinity, DBT, account access and financial inclusion outcomes; does not by itself cover BC and SHG-bank linkage in depth.",
   },
+  {
+    id: "9wA4hrpUCLY",
+    title: "Cooperative Banks in India Explained | Types, Structure & RBI Regulation",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Drishti IAS English",
+    duration: "Full topic lecture",
+    description: "A detailed lecture on cooperative banking history, classification, urban and rural structures, RBI/RCS/NABARD roles, regulation and reforms.",
+    sourceUrl: "https://www.youtube.com/watch?v=9wA4hrpUCLY",
+    tags: ["cooperative banks", "UCB", "StCB", "DCCB", "PACS", "NABARD", "RBI regulation"],
+    topicKeywords: ["cooperative banks and r r bs", "cooperative banks", "urban cooperative banks", "rural cooperative credit", "cooperative banking"],
+    publishedAt: "2026-10-26",
+    language: "English",
+    videoType: "concept",
+    coverage: "History, classification, UCBs, StCBs, DCCBs, PACS, rural cooperative structures, regulation, supervision and reforms. Pair with a separate RRB lesson; this video does not cover RRBs in depth."
+  },
+  {
+    id: "esYZrd7ZuWQ",
+    title: "NBFC (Non Banking Financial Companies) | Types | Functions | Roles | Explained in Detail",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "StudyIQ IAS",
+    duration: "Video lecture",
+    description: "A foundation lesson introducing NBFCs, their types, functions and role in the Indian financial system.",
+    sourceUrl: "https://www.youtube.com/watch?v=esYZrd7ZuWQ",
+    tags: ["NBFC", "non-banking financial companies", "financial institutions", "RBI"],
+    topicKeywords: ["nbfcs and specialised institutions", "nbfc types", "non banking financial companies", "housing finance companies"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "NBFC meaning, types, functions and role. Older foundational material; do not use for current RBI regulatory thresholds or directions."
+  },
+  {
+    id: "7gbngRXn1jo",
+    title: "Non-Banking System for RBI Grade B",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "RBI Grade B Officer",
+    duration: "Video lecture",
+    description: "An RBI Grade B-oriented lesson on the non-banking financial system.",
+    sourceUrl: "https://www.youtube.com/watch?v=7gbngRXn1jo",
+    tags: ["NBFC", "non-banking system", "RBI Grade B", "financial system"],
+    topicKeywords: ["nbfcs and specialised institutions", "nbfc", "non banking financial companies", "specialised institutions"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Non-banking financial system overview. Check the linked lesson against the topic checklist; use current RBI sources for regulatory changes."
+  },
+  {
+    id: "wEBqyWtfJq8",
+    title: "Priority Sector Lending (PSL) in India | Banking Awareness Class-09",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "KGS Banking Exams · Sukesh Sir",
+    duration: "Class lecture",
+    description: "A focused lesson on Priority Sector Lending for banking and insurance examinations.",
+    sourceUrl: "https://www.youtube.com/watch?v=wEBqyWtfJq8",
+    tags: ["priority sector lending", "PSL", "banking products", "bank credit"],
+    topicKeywords: ["banking products and services", "priority sector lending", "psl"],
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Priority Sector Lending only. This is one subtopic within Banking Products and Services, not full coverage of deposits, loans, KYC/AML and customer protection."
+  },
 ];
 
 export function getExam(slug: string) {
