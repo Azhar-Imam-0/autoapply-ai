@@ -16,10 +16,23 @@ function parse(xml: string) {
  const blocks=xml.match(/<item\b[\s\S]*?<\/item>/gi)||[];
  return blocks.map(b=>({title:tag(b,"title"),description:tag(b,"description")||tag(b,"summary"),url:tag(b,"link")||(b.match(/<link[^>]*href=["']([^"']+)/i)||[])[1]||"",date:tag(b,"pubDate")||tag(b,"published")||tag(b,"updated")})).filter(x=>x.title&&x.url);
 }
+const EXCLUDE = /appeal no\.?|rti appeal|individual adjudication|personal hearing|recovery certificate|notice of attachment|release order|completion order|tender|procurement|transfer posting|appointment of|event invitation|webinar|conference inaugurated|holiday|routine auction result/i;
+const HIGH_SIGNAL = /monetary policy|repo rate|cash reserve ratio|statutory liquidity ratio|banking regulation|rbi directions|regulatory framework|securities market|capital market|investor protection|financial stability|financial inclusion|payment systems?|upi|digital rupee|gdp|gross domestic product|cpi inflation|wpi inflation|index of industrial production|iip|balance of payments|current account deficit|union budget|economic survey|fiscal deficit|government finances|employment|poverty|agriculture|rural development|rural credit|nabard|minimum support price|msp|crop insurance|food security|msme|microfinance|financial markets|annual report|financial stability report|report on currency|handbook of statistics/i;
+const MEDIUM_SIGNAL = /scheme|cabinet approves|new guidelines|draft directions|consultation paper|policy announcement|trade data|export|import|forex|foreign exchange|bank credit|npa|non-performing asset|mutual fund|insurance|pension|cooperative bank|regional rural bank|self help group|farmer producer organisation|fpo|irrigation|watershed|livelihood/i;
 function relevance(title: string, description: string, weight: number) {
  const text=(title+" "+description).toLowerCase();
- const hits=KEYWORDS.filter(k=>text.includes(k)).length;
- return Math.min(100,weight*10+hits*7);
+ if(EXCLUDE.test(text)) return 0;
+ const high=HIGH_SIGNAL.test(text), medium=MEDIUM_SIGNAL.test(text);
+ if(!high&&!medium) return 0;
+ const evidence=description.trim().length>=180?15:0;
+ return Math.min(100,(high?65:45)+evidence+Math.min(10,weight*2));
+}
+function examsFor(title:string,description:string):string[] {
+ const t=(title+" "+description).toLowerCase(); const out=new Set<string>();
+ if(/rbi|bank|monetary|inflation|gdp|fiscal|payments?|forex|financial market|financial stability|budget|economy|employment|poverty|msme/.test(t)) out.add("RBI_GRADE_B");
+ if(/sebi|securities|capital market|stock exchange|mutual fund|investor|merchant banker|depository/.test(t)) out.add("SEBI_GRADE_A");
+ if(/nabard|agriculture|rural|farm|crop|msp|irrigation|livestock|fisher|self help group|fpo/.test(t)) out.add("NABARD_GRADE_A");
+ return [...out];
 }
 function categoryFor(title: string, description: string, fallback: string) {
  const t=(title+" "+description).toLowerCase();
@@ -50,14 +63,17 @@ Deno.serve(async (req) => {
    const xml=await response.text(); const items=parse(xml); fetched+=items.length;
    for(const item of items){
     const score=relevance(item.title,item.description,source.weight);
-    if(score<25) continue;
+    if(score<45) continue;
     let publishedAt=item.date?new Date(item.date):new Date();
     if(Number.isNaN(publishedAt.getTime())) publishedAt=new Date();
     const category=categoryFor(item.title,item.description,source.category);
+    const mappedExams=examsFor(item.title,item.description);
+    if(mappedExams.length===0) continue;
     const {data:topic}=await db.from("rbi_gk_topics").select("id").eq("section","general_awareness").eq("subject",category).maybeSingle();
     const description=item.description.slice(0,1800);
     const spokenSummary=description||"Open the original official publication for the full details.";
-    const transcript="आज की General Awareness update. Source: "+source.name+". Topic: "+category+". Headline: "+item.title+". Simple explanation: "+spokenSummary+". RBI Grade B exam angle: identify the institution, policy or scheme, affected sector, reference period and reported figures. Important: proposals, recommendations and final notifications are different. Original source जरूर पढ़ें.";
+    const examLabel=mappedExams.map(code=>code==="RBI_GRADE_B"?"RBI Grade B":code==="SEBI_GRADE_A"?"SEBI Grade A":"NABARD Grade A").join(", ");
+    const transcript="आज की General Awareness update. Source: "+source.name+". Topic: "+category+". Headline: "+item.title+". Simple explanation: "+spokenSummary+". Exam angle for "+examLabel+": identify the institution, policy or scheme, affected sector, reference period and reported figures. Important: proposals, recommendations and final notifications are different. Original source जरूर पढ़ें.";
     const categoryBackground:Record<string,string>={
       "RBI Updates":"RBI is India's central bank and regulates monetary policy, banks and payment systems. Read this update in the context of financial stability, inflation, liquidity, banking regulation or customer protection, depending on the announcement.",
       "Financial Regulators":"Financial regulators set rules and supervise institutions and markets. Identify the regulator, the entities covered, the legal instrument and the effective date.",
@@ -66,10 +82,10 @@ Deno.serve(async (req) => {
       "Reports and Global Economy":"International reports differ by publisher, methodology, coverage and release frequency. Identify the institution, report period, key finding and whether a ranking is comparable across editions."
     };
     const background=categoryBackground[category]||"Identify the institution, the issue being addressed, the affected sector and the date of the official announcement.";
-    const examRelevance="RBI Grade B focus: identify the institution, policy or scheme, affected sector, reference period and reported figures. Check whether the announcement is a draft, recommendation, approval or final notification. Verify operative details from the original source before memorising.";
+    const examRelevance=examLabel+" focus: identify the institution, policy or scheme, affected sector, reference period and reported figures. Check whether the announcement is a draft, recommendation, approval or final notification. Verify operative details from the original source before memorising.";
     const keyTakeaways=[item.title,spokenSummary].filter(Boolean);
     const learningObjectives=["Explain the official update in simple terms.","Identify the institution and policy area.","Connect the update with the relevant RBI Grade B topic.","Separate confirmed facts from proposals or recommendations."];
-    const row={topic_id:topic?.id||null,section:"general_awareness",title:item.title.slice(0,500),summary:(description||"Official update from "+source.name).slice(0,1400),transcript,language:"Hinglish audio · Hindi narration with English exam terms",source_name:source.name,source_url:item.url,published_at:publishedAt.toISOString(),status:"published",beginner_explanation:"In simple terms: "+spokenSummary,background_context:background,exam_relevance:examRelevance,key_takeaways:keyTakeaways,learning_objectives:learningObjectives,difficulty:"beginner",estimated_minutes:5,quality_status:"needs_review",last_verified_at:null,content_version:1,updated_at:new Date().toISOString()};
+    const row={topic_id:topic?.id||null,section:"general_awareness",title:item.title.slice(0,500),summary:(description||"Official update from "+source.name).slice(0,1400),transcript,language:"Hinglish audio · Hindi narration with English exam terms",source_name:source.name,source_url:item.url,published_at:publishedAt.toISOString(),status:"draft",exam_codes:mappedExams,importance_level:score>=65?"high":"medium",content_kind:"current_affairs_brief",source_tier:source.name==="PIB Government Releases"?2:1,audio_script:transcript,audio_duration_seconds:Math.max(30,Math.ceil(transcript.split(/\s+/).length/2.4)),fact_check_notes:"Auto-ingested source brief. Requires human verification of source claim, effective date, figures and syllabus mapping before publication.",beginner_explanation:"In simple terms: "+spokenSummary,background_context:background,exam_relevance:examRelevance,key_takeaways:keyTakeaways,learning_objectives:learningObjectives,difficulty:"beginner",estimated_minutes:2,quality_status:"needs_review",last_verified_at:null,content_version:1,updated_at:new Date().toISOString()};
     const {data:existing}=await db.from("rbi_gk_lessons").select("id").eq("section","general_awareness").eq("source_url",item.url).maybeSingle();
     if(existing){const {error}=await db.from("rbi_gk_lessons").update(row).eq("id",existing.id);if(error) failures.push(source.name+": "+error.message);else updated++;}
     else {const {error}=await db.from("rbi_gk_lessons").insert(row);if(error) failures.push(source.name+": "+error.message);else inserted++;}
@@ -91,6 +107,7 @@ Deno.serve(async (req) => {
     const link=(entry.split("<link").slice(1).map(x=>x.split(">")[0]).find(x=>x.includes("href="))||"").match(/href=["']([^"']+)/i)?.[1]||"";
     if(!title||!videoId)continue;
     const score=relevance(title,"",3);
+    if(score<45)continue;
     const {error}=await db.from("rbi_gk_youtube_videos").upsert({source_id:channel.id,video_id:videoId,title,video_url:link||"https://www.youtube.com/watch?v="+videoId,published_at:published?new Date(published).toISOString():null,relevance_score:score,updated_at:new Date().toISOString()},{onConflict:"video_id",ignoreDuplicates:true});
     if(error) failures.push(channel.channel_name+": "+error.message);
    }
