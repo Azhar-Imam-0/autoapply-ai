@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { BookOpen, ChevronRight, ExternalLink, GraduationCap, Landmark, Play, ShieldCheck, Video } from "lucide-react";
+import { BookOpen, ChevronRight, ExternalLink, GraduationCap, Landmark, ShieldCheck } from "lucide-react";
 import { EXAMS, OFFICIAL_VIDEOS } from "@/lib/exampath-content";
 
 function VideoEmbed({ id, title }: { id: string; title: string }) {
