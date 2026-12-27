@@ -1751,7 +1751,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
       "awards honours and appointments",
       "books sports and important days",
       "places and culture",
-      "current affairs",
       "appointments",
       "sports",
       "important days",
@@ -2027,7 +2026,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
       "Economy"
     ],
     "topicKeywords": [
-      "current affairs",
       "rbi and banking updates",
       "financial sector and regulators",
       "government schemes and policies",
@@ -2060,7 +2058,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
       "December 2026"
     ],
     "topicKeywords": [
-      "current affairs",
       "rbi and banking updates",
       "financial sector and regulators",
       "government schemes and policies",
