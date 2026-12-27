@@ -1902,6 +1902,115 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "current-update",
     "coverage": "DATE-SPECIFIC FINANCE CURRENT AFFAIRS SESSION. Use its linked weekly finance updates and Basel III masterclass for current developments; this one recording does not provide complete static theory or historical global financial-system coverage."
   },
+  {
+    "id": "gaKenqOnJXk",
+    "title": "RBI Grade B ESI — Fiscal Policy: Part 2 | Lecture 16",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B 2026 ESI course",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B ESI lesson on Fiscal Policy, Part 2. The source exposes chapter markers beginning with introductory concepts.",
+    "sourceUrl": "https://www.youtube.com/watch?v=gaKenqOnJXk",
+    "tags": [
+      "ESI",
+      "Fiscal Policy",
+      "FRBM",
+      "Public Finance"
+    ],
+    "topicKeywords": [
+      "fiscal policy and public finance",
+      "budget",
+      "deficit concepts",
+      "taxation",
+      "frbm",
+      "public debt",
+      "fiscal federalism"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FISCAL POLICY PART 2. This is the second part of a multi-lesson series; use Part 1 and verify government receipts/expenditure, deficit measures, FRBM, debt and fiscal federalism across both."
+  },
+  {
+    "id": "tCBSBRSK_1o",
+    "title": "RBI Grade B ESI — Fiscal Policy | Concept Building Series",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Dinkar Sir · ESI Concept Building Series",
+    "duration": "Topic lesson",
+    "description": "Dedicated ESI concept-building lecture on Fiscal Policy for RBI Grade B.",
+    "sourceUrl": "https://www.youtube.com/watch?v=tCBSBRSK_1o",
+    "tags": [
+      "ESI",
+      "Fiscal Policy",
+      "public finance"
+    ],
+    "topicKeywords": [
+      "fiscal policy and public finance",
+      "fiscal deficit",
+      "public debt",
+      "government receipts",
+      "government expenditure"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FISCAL POLICY CONCEPT LESSON. Pair with the 2026 fiscal policy lectures for current FRBM targets, budget figures, fiscal federalism and latest policy developments."
+  },
+  {
+    "id": "zo5lFQHqpzQ",
+    "title": "Urbanisation and Migration — RBI Grade B / NABARD Grade A",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Officer ESI lecture",
+    "duration": "Topic lesson",
+    "description": "Dedicated ESI lesson on Urbanisation and Migration for RBI Grade B and NABARD Grade A.",
+    "sourceUrl": "https://www.youtube.com/watch?v=zo5lFQHqpzQ",
+    "tags": [
+      "ESI",
+      "urbanisation",
+      "migration",
+      "social structure"
+    ],
+    "topicKeywords": [
+      "urbanisation and migration",
+      "demography and social structure",
+      "migration",
+      "urbanisation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "URBANISATION AND MIGRATION. Covers the named topic; supplement with current urbanisation data, migration patterns, urban policy, housing, informal work and service-delivery issues."
+  },
+  {
+    "id": "zGY0A1TTanM",
+    "title": "Union Budget 2026–27 — Complete Revision for RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B / NABARD / SEBI exam preparation",
+    "duration": "Complete revision session",
+    "description": "Exam-oriented revision of the Union Budget 2026–27 for RBI Grade B and other regulatory exams.",
+    "sourceUrl": "https://www.youtube.com/watch?v=zGY0A1TTanM",
+    "tags": [
+      "ESI",
+      "Union Budget",
+      "Finance",
+      "Current Affairs"
+    ],
+    "topicKeywords": [
+      "economic survey and union budget",
+      "union budget",
+      "budget",
+      "government receipts",
+      "government expenditure",
+      "fiscal policy and public finance"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "UNION BUDGET 2026–27 ONLY. Covers the current Budget revision, not the full static public-finance syllabus. Recheck all figures and announcements against the official Budget documents."
+  },
 ];
 
 
