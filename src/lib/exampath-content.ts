@@ -620,7 +620,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured Hindi banking-awareness playlist covering banking history, banks and NBFCs, financial institutions and monetary policy.",
     sourceUrl: "https://www.youtube.com/playlist?list=PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bkO3",
     tags: ["banking awareness", "RBI", "banking structure", "monetary policy"],
-    topicKeywords: ["indian banking structure", "rbi structure and functions", "monetary policy", "banking regulation", "bank financial health", "banking products and services", "payment systems", "financial inclusion", "cooperative banks and rrbs", "nbfcs and specialised institutions", "structure and functions of financial institutions", "functions of rbi", "banking system and aifis", "global financial system developments", "it in banking and finance", "non banking system", "digital payments", "primary and secondary markets", "financial inclusion concepts"],
+    topicKeywords: ["indian banking structure", "rbi structure and functions", "monetary policy", "banking regulation", "bank financial health", "banking products and services", "payment systems", "financial inclusion", "cooperative banks and rrbs", "nbfcs and specialised institutions", "structure and functions of financial institutions", "functions of rbi", "banking system and aifis", "non banking system", "digital payments", "financial inclusion concepts"],
     language: "Hindi",
     videoType: "foundation",
     coverage: "Long-form banking-awareness playlist. It is a strong foundation, but current RBI directions, payment-system rules, specialised institutions and all listed subtopics must be verified separately."
@@ -635,7 +635,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "A beginner-friendly starting lesson introducing the ESI syllabus, scarcity, wealth and welfare perspectives, growth, and microeconomics versus macroeconomics.",
     sourceUrl: "https://www.youtube.com/watch?v=5i7J3CyI8fo",
     tags: ["ESI", "economics basics", "beginner", "RBI Grade B 2026"],
-    topicKeywords: ["growth and development", "measurement of national income", "national income", "poverty and employment", "indian economy"],
+    topicKeywords: ["esi orientation"],
     publishedAt: "2026-02-05",
     language: "Hindi",
     videoType: "foundation",
@@ -650,7 +650,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Introduces the Finance syllabus, how the series is structured, and how Finance concepts connect to markets and RBI developments.",
     sourceUrl: "https://www.youtube.com/watch?v=Spr3jWLgXW8",
     tags: ["Finance", "RBI Grade B 2026", "course orientation"],
-    topicKeywords: ["financial system and institutions", "financial markets", "financial institutions and rbi"],
+    topicKeywords: ["finance orientation"],
     publishedAt: "2026-02-03",
     language: "Hindi",
     videoType: "foundation",
@@ -670,6 +670,22 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "Hindi",
     videoType: "concept",
     coverage: "TOPIC LESSON — covers the core inflation concepts listed in the description. It still needs supplementary coverage of detailed WPI/CPI components and trends, historical estimates, inflation-growth trade-offs and current RBI policy data."
+  },
+
+  {
+    id: "nFUh4bh65DA",
+    title: "RBI Grade B Finance — 6-Hour Chaptered One-Shot",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "ARYAN'S GRADE B",
+    duration: "6 hr 20 min",
+    description: "A long-form, chaptered finance lesson covering regulators, RBI, commercial and cooperative banks, NBFCs, DFIs, money and capital markets, bonds, forex, international banking, PPP, alternative finance, inclusion, corporate governance, risk, IT, Basel, derivatives and accounting ratios.",
+    sourceUrl: "https://www.youtube.com/watch?v=nFUh4bh65DA",
+    tags: ["finance", "financial system", "markets", "risk management", "derivatives", "accounting"],
+    topicKeywords: ["structure and functions of financial institutions", "functions of rbi", "banking system and aifis", "global financial system developments", "it in banking and finance", "non banking system", "digital payments", "primary and secondary markets", "financial risk management", "basics of derivatives", "global financial markets and international banking", "financial inclusion", "alternative finance and ppp", "corporate governance in banking", "union budget", "accounting and financial statements", "inflation"],
+    publishedAt: "2025-06-07",
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "LONG-FORM OVERVIEW, NOT A GUARANTEE OF FULL DETAIL. The chapters explicitly include PPP (04:07:37), alternative finance (04:18:13), financial inclusion (04:28:59), corporate governance (04:44:36), risk management (04:57:04), IT (05:12:59), Basel (05:29:09), derivatives (05:37:23) and accounting/ratios (05:58:20). Use it as a broad lecture; each chapter still needs subtopic-level checking and supplementary detailed lessons where any concept, calculation, regulation or current update is missing."
   },
 ];
 
