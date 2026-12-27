@@ -582,6 +582,28 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
 
 ];
 
+
+/**
+ * Homepage is a small editorial shelf, not the full topic-video catalogue.
+ * Only videos published by the regulator / institution itself (or its official
+ * investor-awareness channel) belong here. Coaching and third-party explainers
+ * remain available only inside their mapped syllabus topics.
+ */
+export const HOME_FEATURED_VIDEO_IDS = [
+  "umdk_knaKrc",       // RBI official KYC awareness
+  "8-PvJCKhIaw",       // RBI Talks: KYC
+  "qesLMj7NwUw",       // RBI Talks: CBDC
+  "hHeqcl5N2ek",       // RBI CBDC explainer
+  "vUyTeikO-wM",       // SEBI investor awareness
+  "QTDVI99qLoo",       // NABARD corporate film
+] as const;
+
+export function videosForHome() {
+  return HOME_FEATURED_VIDEO_IDS
+    .map((id) => OFFICIAL_VIDEOS.find((video) => video.id === id))
+    .filter((video): video is OfficialVideo => Boolean(video));
+}
+
 export function getExam(slug: string) {
   return EXAMS.find((exam) => exam.slug === slug);
 }
