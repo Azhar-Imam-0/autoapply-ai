@@ -749,6 +749,416 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "PART 2 — chapters explicitly cover Economics (from 01:57), Finance (03:08:53) and Companies Law (05:16:20). This is practice/revision, not full concept teaching. Pair with the Paper 2 Part 1 session and topic-wise theory lessons."
   },
 
+  {
+    "id": "PLr2VV_Q8IsEI9ySFo-BYa1_3EMfY67e4b",
+    "title": "RBI ESI Course — Topic-wise Lecture Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Officer",
+    "duration": "Multi-lesson playlist",
+    "description": "A free RBI ESI lecture series. Search-visible playlist entries include a National Income lecture (GDP, GNP, NDP and NNP) and subsequent topic lessons. Follow the individual lessons in sequence.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLr2VV_Q8IsEI9ySFo-BYa1_3EMfY67e4b",
+    "tags": [
+      "RBI Grade B",
+      "ESI",
+      "national income",
+      "poverty",
+      "employment"
+    ],
+    "topicKeywords": [
+      "measurement of national income",
+      "measurement of growth",
+      "poverty alleviation",
+      "employment generation",
+      "growth and development"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "TOPIC-WISE ESI SERIES. The playlist title and indexed lesson names are verified, but the full playlist contents were not exposed in the page extraction. Treat it as a lesson collection, not as proof every ESI subtopic is complete."
+  },
+  {
+    "id": "PLuDlnmmBJpZSpywCiEgMy0Wd_DB6eGFoT",
+    "title": "Complete ESI Lectures for RBI Grade B 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "YouTube course playlist",
+    "duration": "Multi-lesson playlist",
+    "description": "A playlist explicitly titled as complete ESI lectures for RBI Grade B 2026. Use it as a structured course alongside the official syllabus checklist.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLuDlnmmBJpZSpywCiEgMy0Wd_DB6eGFoT",
+    "tags": [
+      "RBI Grade B",
+      "ESI",
+      "Phase II"
+    ],
+    "topicKeywords": [
+      "economic and social issues",
+      "measurement of national income",
+      "poverty and employment",
+      "fiscal policy and public finance",
+      "globalisation and balance of payments",
+      "social structure and inclusion"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "FULL-COURSE PLAYLIST CLAIM BY PUBLISHER. Individual videos and subtopic completeness still need checking; current Economic Survey, Budget, reports, schemes and data must be updated separately."
+  },
+  {
+    "id": "PL32q_1nDbReoSWg6x9bYDWEF_7CW1Vm5A",
+    "title": "RBI Grade B Phase I — Complete Quantitative Aptitude Classes",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "EduTap · Regulatory Bodies Examinations",
+    "duration": "Multi-lesson playlist",
+    "description": "Playlist surfaced as the complete Quant syllabus for RBI Grade B 2026 Phase I, with free quantitative aptitude preparation classes.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PL32q_1nDbReoSWg6x9bYDWEF_7CW1Vm5A",
+    "tags": [
+      "RBI Grade B",
+      "Phase I",
+      "Quantitative Aptitude"
+    ],
+    "topicKeywords": [
+      "quantitative aptitude",
+      "arithmetic",
+      "percentages",
+      "ratios",
+      "averages",
+      "profit and loss",
+      "time and work",
+      "time distance",
+      "data interpretation",
+      "probability"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "QUANT COURSE PLAYLIST. The playlist title is verified; exact lesson coverage for every listed arithmetic and DI subtopic should be checked against the playlist contents before treating the Phase I topic as complete."
+  },
+  {
+    "id": "PLqnuGG-eGNCvzHw7hXneCrRO_xNJ6_7WQ",
+    "title": "Banking Awareness Series — All Lectures",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "YouTube course playlist",
+    "duration": "Multi-lesson playlist",
+    "description": "Banking awareness playlist. Search-visible entries include Indian banking history, monetary policy and banking payment topics.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLqnuGG-eGNCvzHw7hXneCrRO_xNJ6_7WQ",
+    "tags": [
+      "RBI Grade B",
+      "banking awareness",
+      "monetary policy",
+      "payment systems"
+    ],
+    "topicKeywords": [
+      "indian banking structure",
+      "rbi structure and functions",
+      "monetary policy",
+      "payment systems",
+      "banking products and services",
+      "banking regulation"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "BANKING AWARENESS SERIES. Indexed lesson titles confirm banking history, monetary policy and payment-system themes. Verify each lesson and supplement current RBI rules, payment rails, KYC/AML and prudential updates."
+  },
+  {
+    "id": "BNkr7yBT4ME",
+    "title": "RBI Grade B ESI — National Income (Part 2)",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B 2027 Course",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B ESI lesson on National Income. The title and description identify this as National Income Part 2; use it with the preceding part and the syllabus list.",
+    "sourceUrl": "https://www.youtube.com/watch?v=BNkr7yBT4ME",
+    "tags": [
+      "ESI",
+      "national income",
+      "GDP",
+      "GVA",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "measurement of national income",
+      "measurement of growth",
+      "gdp",
+      "gva",
+      "ndp",
+      "nnp",
+      "per capita income"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "NATIONAL INCOME PART 2. This is one part of a multi-part lesson sequence, not a standalone complete topic. Add the preceding National Income lesson and check GDP/GVA, nominal-real, measurement methods and limitations."
+  },
+  {
+    "id": "b6ONjOrqjyQ",
+    "title": "Poverty and Its Causes — ESI | RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Complete Course · Demo",
+    "duration": "Demo lesson",
+    "description": "RBI Grade B ESI demo lecture introducing poverty and its causes.",
+    "sourceUrl": "https://www.youtube.com/watch?v=b6ONjOrqjyQ",
+    "tags": [
+      "ESI",
+      "poverty",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "poverty and employment",
+      "poverty alleviation",
+      "poverty measurement"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "POVERTY INTRODUCTION / DEMO. The title confirms poverty and causes, but it does not establish complete coverage of poverty lines, measurement methods, multidimensional poverty, programmes and social protection."
+  },
+  {
+    "id": "Se8-DY3oF9s",
+    "title": "RBI Grade B ESI — Unemployment | Demo Lecture",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Oliveboard",
+    "duration": "Demo lecture",
+    "description": "RBI Grade B ESI demo lecture focused on unemployment and employment context.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Se8-DY3oF9s",
+    "tags": [
+      "ESI",
+      "unemployment",
+      "employment generation"
+    ],
+    "topicKeywords": [
+      "poverty and employment",
+      "employment generation",
+      "unemployment"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "UNEMPLOYMENT DEMO. The title confirms the topic, but the available description does not verify full coverage of labour force indicators, unemployment types, measurement and employment schemes."
+  },
+  {
+    "id": "UdVvpu-dB9A",
+    "title": "Sustainable Development and Environment Issues — Part 2 | RBI Grade B ESI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B ESI lecture series",
+    "duration": "Topic lesson",
+    "description": "ESI Phase II session on sustainable development and environmental issues. The description also references poverty alleviation and employment, so check the lesson's chapter boundaries while studying.",
+    "sourceUrl": "https://www.youtube.com/watch?v=UdVvpu-dB9A",
+    "tags": [
+      "ESI",
+      "sustainable development",
+      "environment",
+      "poverty",
+      "employment"
+    ],
+    "topicKeywords": [
+      "growth, development and sustainability",
+      "sustainable development and environment",
+      "sustainable development",
+      "environmental externalities",
+      "climate policy"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "SUSTAINABLE DEVELOPMENT / ENVIRONMENT LESSON. The title and description identify the topic family, but the extracted metadata does not confirm all climate-policy frameworks, externalities, SDGs and environmental conventions."
+  },
+  {
+    "id": "3gh1O83c6jg",
+    "title": "Economic History and 1991 Reforms — ESI Class 16 | RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B / NABARD ESI lecture",
+    "duration": "Topic lesson",
+    "description": "Begins the Economic History and Reforms of 1991 chapter, starting with India's pre-reform economic condition and the reform context.",
+    "sourceUrl": "https://www.youtube.com/watch?v=3gh1O83c6jg",
+    "tags": [
+      "ESI",
+      "economic history",
+      "1991 reforms",
+      "industrial policy"
+    ],
+    "topicKeywords": [
+      "indian economic history and reforms",
+      "economic history of india",
+      "economic reforms",
+      "economic planning",
+      "industrial and labour policy",
+      "opening up of the indian economy"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "ECONOMIC HISTORY / 1991 REFORMS — opening lesson of a chapter sequence. It does not alone complete industrial policy, labour policy, privatisation, monetary/fiscal reforms or structural transformation."
+  },
+  {
+    "id": "uklhTdz-osg",
+    "title": "RBI Grade B ESI — Balance of Payments and Export-Import Policy",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Officer",
+    "duration": "Topic lesson",
+    "description": "Dedicated ESI lesson on Balance of Payments and Export-Import Policy.",
+    "sourceUrl": "https://www.youtube.com/watch?v=uklhTdz-osg",
+    "tags": [
+      "ESI",
+      "balance of payments",
+      "export import policy",
+      "globalisation"
+    ],
+    "topicKeywords": [
+      "globalisation and balance of payments",
+      "balance of payments",
+      "external sector",
+      "current account",
+      "capital account",
+      "export import policy"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "BALANCE OF PAYMENTS / EXIM POLICY. The title confirms both areas; verify detailed current/capital account components, exchange-rate regimes, capital flows, trade policy and external vulnerability from supplementary lessons."
+  },
+  {
+    "id": "_4xdxl44brc",
+    "title": "World Economy — WTO and IMF | ESI Concept Building Series",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B ESI Concept Building Series",
+    "duration": "Topic lesson",
+    "description": "Concept-building lesson focused on the world economy, WTO and IMF for RBI Grade B ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=_4xdxl44brc",
+    "tags": [
+      "ESI",
+      "WTO",
+      "IMF",
+      "World Bank",
+      "international institutions"
+    ],
+    "topicKeywords": [
+      "international economic institutions",
+      "imf",
+      "world bank",
+      "wto",
+      "globalisation and balance of payments"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "WORLD ECONOMY / WTO / IMF. The title confirms WTO and IMF; add separate coverage for World Bank Group, regional development banks, mandates, lending windows and international cooperation."
+  },
+  {
+    "id": "Emycu8BWmds",
+    "title": "RBI Grade B Finance — Basics of Derivatives | Unit 13",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WishWise Classes",
+    "duration": "Topic lesson",
+    "description": "Part of a Complete Finance for RBI Grade B 2027 series; this session is specifically on the basics of derivatives.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Emycu8BWmds",
+    "tags": [
+      "Finance",
+      "derivatives",
+      "hedging",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "basics of derivatives",
+      "derivatives",
+      "financial instruments",
+      "risk management and derivatives"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "DERIVATIVES INTRODUCTION. Covers the basics according to the title; confirm forwards, futures, options, swaps, pricing, hedging uses and risks through the full series."
+  },
+  {
+    "id": "PgM4x6TEevA",
+    "title": "RBI Grade B Finance — Risk Management | Unit 3 Part 1",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Finance lecture",
+    "duration": "Topic lesson",
+    "description": "Dedicated Finance lesson on risk management for RBI Grade B.",
+    "sourceUrl": "https://www.youtube.com/watch?v=PgM4x6TEevA",
+    "tags": [
+      "Finance",
+      "risk management",
+      "financial risk"
+    ],
+    "topicKeywords": [
+      "risk management",
+      "financial risk management",
+      "credit risk",
+      "market risk",
+      "liquidity risk",
+      "operational risk"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "RISK MANAGEMENT PART 1. The title confirms the topic but not the full risk taxonomy, measurement tools, mitigation methods, stress testing and Basel treatment."
+  },
+  {
+    "id": "AR5feUh02x4",
+    "title": "RBI Grade B Finance — Financial Ratios",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Finance Simplified · Prateek Sir",
+    "duration": "Topic lesson",
+    "description": "Dedicated RBI Grade B Finance lesson on financial ratios.",
+    "sourceUrl": "https://www.youtube.com/watch?v=AR5feUh02x4",
+    "tags": [
+      "Finance",
+      "accounting",
+      "financial ratios"
+    ],
+    "topicKeywords": [
+      "accounting and financial statements",
+      "financial ratios",
+      "liquidity ratios",
+      "profitability ratios",
+      "debt equity",
+      "roa",
+      "roe"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FINANCIAL RATIOS LESSON. Supplement with balance sheet, profit-and-loss statement, cash-flow statement, ratio formulas, interpretation and all ratios listed in the syllabus."
+  },
+  {
+    "id": "mhDvSPMVOls",
+    "title": "Transactional Analysis and Johari Window",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Management concepts lecture",
+    "duration": "Topic lesson",
+    "description": "Focused lecture on Transactional Analysis and the Johari Window, both named in the RBI Grade B Management interpersonal-relations syllabus.",
+    "sourceUrl": "https://www.youtube.com/watch?v=mhDvSPMVOls",
+    "tags": [
+      "Management",
+      "transactional analysis",
+      "Johari Window",
+      "interpersonal relations"
+    ],
+    "topicKeywords": [
+      "interpersonal relations and conflict",
+      "transactional analysis",
+      "johari window"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "TRANSACTIONAL ANALYSIS AND JOHARI WINDOW ONLY. Does not cover conflict sources/types/management or the wider organisational behaviour syllabus."
+  },
 ];
 
 
