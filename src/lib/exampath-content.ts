@@ -26,6 +26,10 @@ export type OfficialVideo = {
   tags: string[];
   /** Only explicit syllabus terms belong here. Broad exam tags are not topic mappings. */
   topicKeywords: string[];
+  publishedAt?: string;
+  language?: string;
+  videoType?: "foundation" | "concept" | "exam-practice" | "current-update";
+  coverage?: string;
 };
 
 export type TopicVideoTarget = {
@@ -44,7 +48,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "An RBI explainer on Know Your Customer and why it matters in banking.",
     sourceUrl: "https://www.rbi.org.in/",
     tags: ["rbi", "banking", "kyc", "financial inclusion", "central bank"],
-    topicKeywords: ["kyc", "know your customer"],
+    topicKeywords: [],
   },
   {
     id: "hHeqcl5N2ek",
@@ -55,7 +59,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "An official RBI explainer introducing India's central bank digital currency.",
     sourceUrl: "https://www.rbi.org.in/",
     tags: ["rbi", "central bank", "digital currency", "cbdc", "payments", "finance"],
-    topicKeywords: ["cbdc", "central bank digital currency", "digital rupee", "digital currency"],
+    topicKeywords: [],
   },
   {
     id: "vUyTeikO-wM",
@@ -78,6 +82,65 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     sourceUrl: "https://www.nabard.org/",
     tags: ["nabard", "rural", "agriculture", "rural development", "rural credit", "fpo", "shg"],
     topicKeywords: [],
+  },
+  {
+    id: "ZqurYPvAlNk",
+    title: "Functions of Banks, Evolution of Banking System in India, RBI and Banking Structure",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "StudyIQ IAS",
+    duration: "27+ minutes",
+    description: "A structured foundation covering banking evolution, bank categories, RBI's role and a short MCQ segment. Use as a foundation, not as a source for current regulatory rates.",
+    sourceUrl: "https://www.youtube.com/watch?v=ZqurYPvAlNk",
+    tags: ["banking structure", "commercial banks", "RRB", "cooperative banks", "RBI"],
+    topicKeywords: ["indian banking structure", "scheduled and non-scheduled banks", "public private foreign small finance payments banks"],
+    publishedAt: "2025-07-08",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "Banking evolution, types of banks, RBI functions and regulation; includes an MCQ segment.",
+  },
+  {
+    id: "PrzfFCW-yVA",
+    title: "How the Reserve Bank of India Works — Functions of RBI",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Rojgar with Ankit",
+    duration: "Video lecture",
+    description: "A Hindi explainer of RBI's monetary-policy, currency, government-banking, supervision, forex and developmental roles.",
+    sourceUrl: "https://www.youtube.com/watch?v=PrzfFCW-yVA",
+    tags: ["RBI", "central bank", "monetary policy", "bank regulation"],
+    topicKeywords: ["rbi structure and functions", "history ownership organisation departments central board local boards"],
+    publishedAt: "2025-01-09",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "RBI's role, functions, currency issuance, government banking, financial supervision and foreign-exchange management.",
+  },
+  {
+    id: "N7qMYdV07u0",
+    title: "Monetary Policy — Full Lecture 1 | RBI Grade B 2026",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "WritED",
+    duration: "45 minutes",
+    description: "A topic-focused lecture covering monetary-policy instruments including CRR, SLR, LAF, repo, SDF, MSF, OMO and MSS.",
+    sourceUrl: "https://www.youtube.com/watch?v=N7qMYdV07u0",
+    tags: ["monetary policy", "repo", "CRR", "SLR", "LAF", "SDF", "MSF", "OMO"],
+    topicKeywords: ["monetary policy", "mpc inflation targeting repo corridor liquidity tools and transmission"],
+    publishedAt: "2026-04-21",
+    videoType: "concept",
+    coverage: "Monetary-policy objectives and instruments, liquidity management and transmission.",
+  },
+  {
+    id: "aJU9guWDXqM",
+    title: "CRR New Rules 2026 — Concepts, Updates and Exam Questions",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Banking by Rojgar with Ankit",
+    duration: "Video lecture",
+    description: "A recent CRR-focused session covering the 2026 update, CRR vs SLR, liquidity and inflation impact, plus exam-oriented questions and PYQ practice.",
+    sourceUrl: "https://www.youtube.com/watch?v=aJU9guWDXqM",
+    tags: ["CRR", "SLR", "monetary policy", "2026 update", "PYQ"],
+    topicKeywords: ["monetary policy", "mpc inflation targeting repo corridor liquidity tools and transmission", "crr", "cash reserve ratio"],
+    publishedAt: "2026-10-12",
+    language: "Hindi",
+    videoType: "current-update",
+    coverage: "CRR meaning and calculation, CRR vs SLR, 2026 update, liquidity and inflation impact, exam questions and PYQ practice.",
   },
 ];
 
