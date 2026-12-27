@@ -269,19 +269,19 @@ export function ExamVideosPage({ examSlug }: { examSlug: string }) {
   const topicGroups = topics;
 
   return <PageShell examSlug={examSlug} current="Video library">
-    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · TOPIC-WISE LEARNING</span><h1>Video library</h1><p>Choose a topic to open its complete learning page. Each page keeps its videos, notes, audio and verified exam questions together.</p></section>
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · TOPIC-WISE LEARNING</span><h1>Video library</h1><p>Choose a topic to view its linked videos, notes, audio and exam questions. Video links are not treated as complete syllabus coverage unless their coverage is explicitly verified.</p></section>
     {error && <p className="ep-inline-note">Some syllabus topics could not be loaded: {error}</p>}
     {loading ? <div className="ep-loading">Loading topic collections…</div> : <div className="ep-topic-video-library">
       {topicGroups.map((topic, index) => {
         const matches = videosForTopic(examSlug, topic);
         return <Link key={topic.id} href={`/exam-prep/${examSlug}/topic/${topic.id}`} className="ep-topic-video-row">
           <span className="ep-topic-number">{String(index + 1).padStart(2, "0")}</span>
-          <span className="ep-topic-video-copy"><b>{topic.subject}: {topic.topic}</b><small>{topic.phase ? `${topic.phase} · ` : ""}{topic.subtopic}</small><em>{matches.length ? `${matches.length} reviewed video${matches.length === 1 ? "" : "s"}` : "Topic-specific video search available"}</em></span>
+          <span className="ep-topic-video-copy"><b>{topic.subject}: {topic.topic}</b><small>{topic.phase ? `${topic.phase} · ` : ""}{topic.subtopic}</small><em>{matches.length ? `${matches.length} linked video${matches.length === 1 ? "" : "s"} · coverage not certified` : "Topic-specific video search available"}</em></span>
           <span className="ep-topic-video-action">Open topic <ChevronRight size={15}/></span>
         </Link>;
       })}
     </div>}
-    <p className="ep-video-disclaimer">Only topic-matched videos are shown inside each topic page. A video is not labelled as a recent update unless its upload date has been checked.</p>
+    <p className="ep-video-disclaimer">Topic matching is based on syllabus keywords and does not prove full-topic coverage. Read each video’s coverage note; revision, MCQ and broad overview sessions are not substitutes for complete concept lessons.</p>
   </PageShell>;
 }
 
