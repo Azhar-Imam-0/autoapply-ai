@@ -2182,6 +2182,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     .trim();
 
   if (!topicText) return [];
+  const paddedTopicText = ` ${topicText} `;
 
   const typePriority: Record<NonNullable<OfficialVideo["videoType"]>, number> = {
     concept: 0,
@@ -2194,7 +2195,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     video.examSlugs.includes(slug) &&
     video.topicKeywords.some((keyword) => {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-      return normalizedKeyword.length > 0 && topicText.includes(normalizedKeyword);
+      return normalizedKeyword.length > 0 && paddedTopicText.includes(` ${normalizedKeyword} `);
     })
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
