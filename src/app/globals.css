@@ -289,3 +289,58 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:10px;pa
 .exam-quick-practice>.exam-question-card{margin:12px}
 @media(max-width:1000px){.exam-roadmap-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.exam-resource-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exam-top-links>a:nth-child(2),.exam-top-links>a:nth-child(4){display:none}}
 @media(max-width:700px){.exam-study-plan,.exam-resource-desk,.exam-practice-centre{margin:17px 12px;padding:16px}.exam-progress-panel{grid-template-columns:1fr;gap:12px}.exam-roadmap-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exam-weekly-routine{grid-template-columns:1fr;gap:12px}.exam-routine-days{grid-template-columns:1fr}.exam-resource-grid,.exam-practice-options{grid-template-columns:1fr}.exam-ca-tabs{gap:6px}.exam-ca-tabs button{font-size:9px;padding:7px 9px}.exam-top-links>a{display:none!important}}
+
+
+/* ExamPath guided study experience */
+.exam-guided-shell{max-width:1160px;margin:0 auto;padding:0 28px 56px}
+.exam-guided-nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e8eaf0}
+.exam-guided-nav .exam-top-links{display:flex;align-items:center;gap:14px}
+.exam-guided-nav select{border:1px solid #dfe3eb;border-radius:10px;padding:10px 34px 10px 12px;background:#fff;color:#202536;font:inherit;max-width:220px}
+.exam-guided-welcome{padding:64px 0 34px;max-width:760px}
+.exam-guided-welcome h1{font-size:clamp(38px,5vw,60px);line-height:1.06;letter-spacing:-.045em;margin:16px 0}
+.exam-guided-welcome h1 span{color:#6474d9}
+.exam-guided-welcome p,.exam-guided-today-head p{color:#687084;font-size:16px;line-height:1.7;max-width:650px}
+.exam-guided-today{background:linear-gradient(135deg,#f5f7ff,#fff 70%);border:1px solid #e1e6fb;border-radius:22px;padding:30px;box-shadow:0 14px 40px rgba(45,58,110,.06)}
+.exam-guided-today-head{display:flex;align-items:flex-start;justify-content:space-between;gap:24px}
+.exam-guided-today h2{font-size:clamp(25px,3vw,34px);letter-spacing:-.03em;margin:10px 0}
+.exam-guided-time{white-space:nowrap;border-radius:30px;background:#fff;border:1px solid #e4e7f2;padding:8px 13px;color:#59627a;font-size:13px}
+.exam-guided-tasks{border-top:1px solid #e6e9f2;margin-top:26px;padding-top:20px;display:grid;gap:13px}
+.exam-guided-tasks>div{display:flex;align-items:center;gap:10px;color:#343b4d}
+.exam-guided-tasks>div>span:first-child{display:flex;color:#8991a4}
+.exam-guided-tasks .is-done{color:#24976b}
+.exam-guided-tasks small{margin-left:auto;color:#8790a2}
+.exam-guided-progress{display:flex;align-items:center;justify-content:space-between;gap:30px;padding:30px 4px;border-bottom:1px solid #eceef3}
+.exam-guided-progress h2{font-size:21px;margin:8px 0 4px}
+.exam-guided-progress p{color:#788094;margin:0;font-size:13px}
+.exam-guided-progress .exam-progress-track{width:min(40%,340px)}
+.exam-guided-shortcuts{padding:34px 0}
+.exam-guided-shortcuts h2{font-size:25px;margin:8px 0 20px}
+.exam-guided-shortcut-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.exam-guided-shortcut-grid>a{display:flex;flex-direction:column;gap:9px;padding:20px;border:1px solid #e8eaf0;border-radius:15px;color:#293047;text-decoration:none;background:#fff;transition:transform .18s,border-color .18s}
+.exam-guided-shortcut-grid>a:hover{transform:translateY(-2px);border-color:#aab5f0}
+.exam-guided-shortcut-grid svg{color:#6878d7;width:20px;height:20px}
+.exam-guided-shortcut-grid small{color:#7b8395;line-height:1.5}
+.exam-guided-details{border:1px solid #e8eaf0;border-radius:14px;margin:12px 0;background:#fff;overflow:hidden}
+.exam-guided-details>summary{cursor:pointer;list-style:none;padding:18px 20px;font-weight:650;display:flex;justify-content:space-between;align-items:center}
+.exam-guided-details>summary::-webkit-details-marker{display:none}
+.exam-guided-details>summary:after{content:"+";font-size:20px;color:#7d86a0}
+.exam-guided-details[open]>summary:after{content:"−"}
+.exam-guided-details>summary span{font-weight:400;font-size:12px;color:#7e8799;margin-left:auto;margin-right:14px}
+.exam-guided-details>details{margin:10px 18px;border:1px solid #edf0f4;border-radius:10px;padding:12px}
+.exam-guided-details .exam-toolbar{padding:12px 18px}
+.exam-guided-details .exam-syllabus-row{padding:14px 20px}
+.exam-guided-lesson-row{width:100%;display:flex;align-items:center;justify-content:space-between;text-align:left;padding:17px 20px;background:#fff;border:0;border-top:1px solid #eef0f4;color:#293047;cursor:pointer}
+.exam-guided-lesson-row span{display:grid;gap:5px}
+.exam-guided-lesson-row small{color:#7e8799}
+.exam-guided-lesson-row svg{transform:rotate(180deg);color:#7781d3}
+.exam-guided-source-links{display:flex;flex-wrap:wrap;gap:12px;padding:16px 20px}
+.exam-guided-source-links a{color:#596bc8}
+.exam-guided-lesson{max-width:850px;margin:40px auto;padding:24px 0}
+.exam-guided-lesson>h1{font-size:clamp(32px,4vw,48px);line-height:1.12;letter-spacing:-.04em;margin:18px 0 10px}
+.exam-guided-lead{color:#687084;font-size:17px;line-height:1.7;margin-bottom:24px}
+.exam-guided-lesson .exam-lesson-block{padding:25px 0;border-bottom:1px solid #eceef3}
+.exam-guided-lesson .exam-lesson-block h2{font-size:22px;margin:8px 0 12px}
+.exam-guided-lesson .exam-lesson-block p,.exam-guided-lesson .exam-lesson-block li{font-size:16px;line-height:1.8;color:#424a5d}
+.exam-guided-lesson .exam-audio-row{position:sticky;top:72px;background:#fff;padding:12px 0;border-bottom:1px solid #eceef3;z-index:5}
+.exam-guided-lesson .exam-primary-link{margin-top:24px}
+@media(max-width:760px){.exam-guided-shell{padding:0 16px 40px}.exam-guided-nav{padding:10px 0}.exam-guided-nav .exam-top-links{gap:8px}.exam-guided-nav select{max-width:150px;padding:9px 24px 9px 8px;font-size:12px}.exam-guided-welcome{padding:42px 0 24px}.exam-guided-today{padding:20px;border-radius:17px}.exam-guided-today-head{display:block}.exam-guided-time{display:inline-block;margin:4px 0 12px}.exam-guided-shortcut-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exam-guided-progress{display:block}.exam-guided-progress .exam-progress-track{width:100%;margin-top:16px}.exam-guided-lesson{margin:24px auto;padding:8px 0}.exam-guided-lesson .exam-audio-row{top:60px}}
