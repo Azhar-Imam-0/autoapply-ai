@@ -1949,11 +1949,21 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
 
   if (!topicText) return [];
 
+  const typePriority: Record<NonNullable<OfficialVideo["videoType"]>, number> = {
+    concept: 0,
+    foundation: 1,
+    "current-update": 2,
+    "exam-practice": 3,
+  };
+
   return OFFICIAL_VIDEOS.filter((video) =>
     video.examSlugs.includes(slug) &&
     video.topicKeywords.some((keyword) => {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       return normalizedKeyword.length > 0 && topicText.includes(normalizedKeyword);
     })
+  ).sort((a, b) =>
+    (typePriority[a.videoType || "foundation"] ?? 1) -
+    (typePriority[b.videoType || "foundation"] ?? 1)
   );
 }
