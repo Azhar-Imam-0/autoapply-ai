@@ -279,6 +279,21 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Priority Sector Lending only. This is one subtopic within Banking Products and Services, not full coverage of deposits, loans, KYC/AML and customer protection."
   },
   {
+    id: "DiV272LWx_I",
+    title: "Reserve Bank - Integrated Ombudsman Scheme (RB-IOS)",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Reserve Bank of India",
+    duration: "Official RBI explainer",
+    description: "An official RBI video introducing the Integrated Ombudsman Scheme and the grievance-redress mechanism for customers of RBI-regulated entities.",
+    sourceUrl: "https://www.youtube.com/watch?v=DiV272LWx_I",
+    tags: ["RBI Ombudsman", "customer protection", "grievance redressal", "banking complaints"],
+    topicKeywords: ["banking products and services", "customer protection", "integrated ombudsman scheme", "banking ombudsman", "grievance redressal"],
+    publishedAt: "2021-11-24",
+    language: "English",
+    videoType: "foundation",
+    coverage: "Official overview of RB-IOS. Older scheme explainer; pair with current RBI directions and complaint-management updates before exam use.",
+  },
+  {
     id: "4Kk8rAy3mWE",
     title: "Regional Rural Banks (RRB) | History, Functions, Structure & Shareholding",
     examSlugs: ["rbi-grade-b"],
