@@ -45,7 +45,7 @@ export default function ExamPreparationPage(){
  const mappedLessons=useMemo(()=>lessons.filter(l=>l.quality_status==="verified"&&Array.isArray(l.exam_codes)&&l.exam_codes.includes(examCode)),[lessons,examCode]);
  const questionCount=mappedLessons.reduce((n,l)=>n+questions.filter(q=>q.lesson_id===l.id&&q.answer_status==="verified").length,0);
  const mappedStyles=styles.filter(style=>Array.isArray(style.applicable_exams)&&style.applicable_exams.includes(examCode));
- const streamOptions=[...new Set(syllabus.filter(x=>x.exam_code===examCode).map(x=>x.stream).filter(Boolean))].sort();
+ const streamOptions=[...new Set(syllabus.filter(x=>x.exam_code===examCode).map(x=>x.stream).filter((value):value is string=>value!==null))].sort();
  const currentAffairs=mappedLessons.filter(l=>l.section==="general_awareness"&&l.content_kind!=="foundational"&&!!l.published_at);
  const reviewQueue=lessons.filter(l=>l.status==="draft"&&l.quality_status==="needs_review"&&Array.isArray(l.exam_codes)&&l.exam_codes.includes(examCode));
  const currentAffairsMonths=[...new Set(currentAffairs.map(l=>l.published_at?.slice(0,7)).filter((value):value is string=>Boolean(value)))].sort().reverse();
