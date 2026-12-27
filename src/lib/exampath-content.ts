@@ -590,7 +590,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured ESI course playlist. Use each lesson alongside the syllabus checklist; current Economic Survey, Budget, RBI and government data still require separate updates.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLbI9ZO9ICK9eN2V9QxGrdhwPOOUSLFkiz",
     tags: ["ESI", "economic and social issues", "RBI Grade B", "full course"],
-    topicKeywords: ["growth and development", "poverty and employment", "indian economic reforms", "external sector and globalisation", "demography and social structure", "social justice and human development", "health and education", "sustainable development", "measurement of national income", "fiscal policy and public finance", "globalisation and balance of payments", "international economic institutions", "social structure and inclusion"],
+    topicKeywords: ["growth and development", "poverty and employment", "indian economic reforms", "external sector and globalisation", "demography and social structure", "social justice and human development", "health and education", "sustainable development", "measurement of national income", "fiscal policy and public finance", "globalisation and balance of payments", "international economic institutions", "social structure and inclusion", "measurement of growth", "poverty alleviation", "employment generation", "sustainable development and environment", "economic history of india", "industrial and labour policy", "monetary and fiscal policy since 1991", "economic survey and union budget", "indian money and financial markets", "role of banks and rbi in development", "public finance and political economy", "industrial development in india", "indian agriculture", "services sector in india", "opening up of the indian economy", "balance of payments", "export import policy", "multiculturalism and demographic trends", "urbanisation and migration", "gender issues and social justice"],
     language: "English",
     videoType: "foundation",
     coverage: "Full-course playlist reference for ESI. Lesson-by-lesson subtopic verification is still required; do not treat current-affairs reports, schemes or official data as covered by this static playlist."
@@ -604,7 +604,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Topic-wise management lessons covering management foundations, organisational behaviour and workplace themes. Follow the individual lessons in sequence.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLBtFp6a9Pv-f6PaaFs-nbrDiC6DW2ZePe",
     tags: ["management", "organisational behaviour", "RBI Grade B"],
-    topicKeywords: ["management foundations", "organisational behaviour", "governance and ethics", "human resource management", "management principles", "motivation", "leadership", "communication", "ethics and corporate governance"],
+    topicKeywords: ["management foundations", "organisational behaviour", "governance and ethics", "human resource management", "management principles", "motivation", "leadership", "communication", "ethics and corporate governance", "management thought and functions", "personality reinforcement and perception", "motivation theories", "leadership and emotional intelligence", "interpersonal relations and conflict", "organisational change and development", "ethics theories and workplace issues", "ethical principles and corporate governance"],
     language: "English",
     videoType: "foundation",
     coverage: "Complete-syllabus playlist reference. Individual syllabus subtopics such as all motivation theories, leadership models, transactional analysis, Johari Window, change models and ethics frameworks must be checked against the lesson list before completion is claimed."
@@ -620,7 +620,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured Hindi banking-awareness playlist covering banking history, banks and NBFCs, financial institutions and monetary policy.",
     sourceUrl: "https://www.youtube.com/playlist?list=PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bkO3",
     tags: ["banking awareness", "RBI", "banking structure", "monetary policy"],
-    topicKeywords: ["indian banking structure", "rbi structure and functions", "monetary policy", "banking regulation", "bank financial health", "banking products and services", "payment systems", "financial inclusion", "cooperative banks and rrbs", "nbfcs and specialised institutions"],
+    topicKeywords: ["indian banking structure", "rbi structure and functions", "monetary policy", "banking regulation", "bank financial health", "banking products and services", "payment systems", "financial inclusion", "cooperative banks and rrbs", "nbfcs and specialised institutions", "structure and functions of financial institutions", "functions of rbi", "banking system and aifis", "global financial system developments", "it in banking and finance", "non banking system", "digital payments", "primary and secondary markets", "financial inclusion concepts"],
     language: "Hindi",
     videoType: "foundation",
     coverage: "Long-form banking-awareness playlist. It is a strong foundation, but current RBI directions, payment-system rules, specialised institutions and all listed subtopics must be verified separately."
