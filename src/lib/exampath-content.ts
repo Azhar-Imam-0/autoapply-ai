@@ -28,14 +28,24 @@ export type OfficialVideo = {
 
 export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
-    id: "8-PvJCKhlaw",
-    title: "RBI Talks: Demystifying KYC",
+    id: "umdk_knaKrc",
+    title: "RBI Basics of Know Your Customer (KYC)",
     examSlugs: ["rbi-grade-a", "rbi-grade-b"],
     publisher: "Reserve Bank of India",
     duration: "Official RBI podcast",
     description: "An RBI explainer on Know Your Customer and why it matters in banking.",
     sourceUrl: "https://www.rbi.org.in/",
     tags: ["rbi", "banking", "kyc", "financial inclusion", "central bank"],
+  },
+  {
+    id: "hHeqcl5N2ek",
+    title: "RBI Central Bank Digital Currency (CBDC) · Hindi",
+    examSlugs: ["rbi-grade-a", "rbi-grade-b"],
+    publisher: "Reserve Bank of India",
+    duration: "Official RBI explainer",
+    description: "An official RBI explainer introducing India's central bank digital currency.",
+    sourceUrl: "https://www.rbi.org.in/",
+    tags: ["rbi", "central bank", "digital currency", "cbdc", "payments", "finance"],
   },
   {
     id: "vUyTeikO-wM",
