@@ -2847,6 +2847,174 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "concept",
     "coverage": "CORPORATE GOVERNANCE THEORIES. Covers Agency, Stakeholder and Stewardship theories; supplement with board structure, governance mechanisms, ethics programmes, code of conduct, CSR and banking-sector governance."
   },
+  {
+    "id": "hYdEbS0bPks",
+    "title": "Motivation Theories for RBI Grade B Management — Maslow, Herzberg, Vroom and More",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Officer",
+    "duration": "Topic lesson",
+    "description": "Dedicated RBI Grade B Management lesson on major motivation theories, including Maslow, Herzberg and Vroom.",
+    "sourceUrl": "https://www.youtube.com/watch?v=hYdEbS0bPks",
+    "tags": [
+      "Management",
+      "motivation theories",
+      "Maslow",
+      "Herzberg",
+      "Vroom"
+    ],
+    "topicKeywords": [
+      "motivation theories",
+      "motivation",
+      "maslow",
+      "alderfer erg",
+      "mcclelland",
+      "herzberg",
+      "adams equity",
+      "vroom expectancy"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "MOTIVATION THEORIES. The title confirms Maslow, Herzberg and Vroom; check Alderfer ERG, McClelland and Adams equity theory in the lesson or use supplementary lessons."
+  },
+  {
+    "id": "xpxwzsNDU9w",
+    "title": "Leadership Theories for RBI Grade B Management",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Testbook · Mahesh Sir",
+    "duration": "Topic lesson",
+    "description": "Dedicated RBI Grade B Management lecture on leadership theories.",
+    "sourceUrl": "https://www.youtube.com/watch?v=xpxwzsNDU9w",
+    "tags": [
+      "Management",
+      "leadership theories",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "leadership and emotional intelligence",
+      "leadership theories",
+      "trait leadership",
+      "behavioural leadership",
+      "contingency leadership",
+      "charismatic leadership",
+      "transactional leadership",
+      "transformational leadership"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "LEADERSHIP THEORIES. Verify trait, behavioural, contingency, charismatic, transactional and transformational models plus emotional-intelligence dimensions against the lesson."
+  },
+  {
+    "id": "W2Gg88fSjLA",
+    "title": "RBI Grade B Phase II — Management Communication Questions Part 2",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Anuj Jindal",
+    "duration": "Question practice",
+    "description": "RBI Grade B Phase II Management communication question-practice session.",
+    "sourceUrl": "https://www.youtube.com/watch?v=W2Gg88fSjLA",
+    "tags": [
+      "Management",
+      "communication",
+      "questions",
+      "Phase II"
+    ],
+    "topicKeywords": [
+      "communication",
+      "communication process",
+      "communication channels",
+      "barriers to communication"
+    ],
+    "language": "English",
+    "videoType": "exam-practice",
+    "coverage": "COMMUNICATION QUESTION PRACTICE. Use after the communication concept lesson; this is not full theory teaching."
+  },
+  {
+    "id": "Euy9t4GxHHE",
+    "title": "RBI Grade B 2025 — Management One Shot",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Management course",
+    "duration": "One-shot revision",
+    "description": "A one-shot session advertised as covering the entire RBI Grade B Management syllabus, including motivation theories and other core topics.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Euy9t4GxHHE",
+    "tags": [
+      "Management",
+      "one shot",
+      "revision",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "management foundations",
+      "management principles",
+      "organisational behaviour",
+      "motivation theories",
+      "leadership and emotional intelligence",
+      "governance and ethics",
+      "human resource management",
+      "communication",
+      "interpersonal relations and conflict",
+      "organisational change and development"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "FULL-SYLLABUS ONE-SHOT REVISION CLAIM (2025). Use as a revision pass, not as a replacement for detailed theory lessons; verify every named model and subtopic and supplement gaps."
+  },
+  {
+    "id": "h3wo2XvPwWc",
+    "title": "Lewin's Change Management Model — Three Stages Explained",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Management concept lecture",
+    "duration": "Focused explainer",
+    "description": "Explains Kurt Lewin's three-stage change model: unfreezing, changing and refreezing.",
+    "sourceUrl": "https://www.youtube.com/watch?v=h3wo2XvPwWc",
+    "tags": [
+      "Management",
+      "organisational change",
+      "Lewin"
+    ],
+    "topicKeywords": [
+      "organisational change and development",
+      "kurt lewin change theory",
+      "organisational development",
+      "change management"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "LEWIN CHANGE MODEL ONLY. Supplement with organisational development, action research, change strategies, resistance to change and positive models."
+  },
+  {
+    "id": "NhRUmNNiY6U",
+    "title": "Workplace Ethics Explained — Real-Life Examples",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Management concept lecture",
+    "duration": "Focused explainer",
+    "description": "Explains workplace ethics and how ethical behaviour supports trust, teamwork and responsible conduct.",
+    "sourceUrl": "https://www.youtube.com/watch?v=NhRUmNNiY6U",
+    "tags": [
+      "Management",
+      "workplace ethics",
+      "ethics"
+    ],
+    "topicKeywords": [
+      "ethics theories and workplace issues",
+      "ethics at workplace",
+      "workplace ethics",
+      "ethical issues in business functions"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "WORKPLACE ETHICS INTRODUCTION. Supplement with utilitarianism, rights/duties, justice/fairness, care ethics, virtue ethics, egoism, relativism and formal ethics programmes."
+  },
 ];
 
 
