@@ -66,11 +66,14 @@ Deno.serve(async (req) => {
     if(score<45) continue;
     let publishedAt=item.date?new Date(item.date):new Date();
     if(Number.isNaN(publishedAt.getTime())) publishedAt=new Date();
-    const category=categoryFor(item.title,item.description,source.category);\n    const mappedExams=examsFor(item.title,item.description);\n    if(mappedExams.length===0) continue;
+    const category=categoryFor(item.title,item.description,source.category);
+    const mappedExams=examsFor(item.title,item.description);
+    if(mappedExams.length===0) continue;
     const {data:topic}=await db.from("rbi_gk_topics").select("id").eq("section","general_awareness").eq("subject",category).maybeSingle();
     const description=item.description.slice(0,1800);
     const spokenSummary=description||"Open the original official publication for the full details.";
-    const examLabel=mappedExams.map(code=>code==="RBI_GRADE_B"?"RBI Grade B":code==="SEBI_GRADE_A"?"SEBI Grade A":"NABARD Grade A").join(", ");\n    const transcript="आज की General Awareness update. Source: "+source.name+". Topic: "+category+". Headline: "+item.title+". Simple explanation: "+spokenSummary+". Exam angle for "+examLabel+": identify the institution, policy or scheme, affected sector, reference period and reported figures. Important: proposals, recommendations and final notifications are different. Original source जरूर पढ़ें.";
+    const examLabel=mappedExams.map(code=>code==="RBI_GRADE_B"?"RBI Grade B":code==="SEBI_GRADE_A"?"SEBI Grade A":"NABARD Grade A").join(", ");
+    const transcript="आज की General Awareness update. Source: "+source.name+". Topic: "+category+". Headline: "+item.title+". Simple explanation: "+spokenSummary+". Exam angle for "+examLabel+": identify the institution, policy or scheme, affected sector, reference period and reported figures. Important: proposals, recommendations and final notifications are different. Original source जरूर पढ़ें.";
     const categoryBackground:Record<string,string>={
       "RBI Updates":"RBI is India's central bank and regulates monetary policy, banks and payment systems. Read this update in the context of financial stability, inflation, liquidity, banking regulation or customer protection, depending on the announcement.",
       "Financial Regulators":"Financial regulators set rules and supervise institutions and markets. Identify the regulator, the entities covered, the legal instrument and the effective date.",
@@ -103,7 +106,8 @@ Deno.serve(async (req) => {
     const published=tag(entry,"published");
     const link=(entry.split("<link").slice(1).map(x=>x.split(">")[0]).find(x=>x.includes("href="))||"").match(/href=["']([^"']+)/i)?.[1]||"";
     if(!title||!videoId)continue;
-    const score=relevance(title,"",3);\n    if(score<45)continue;
+    const score=relevance(title,"",3);
+    if(score<45)continue;
     const {error}=await db.from("rbi_gk_youtube_videos").upsert({source_id:channel.id,video_id:videoId,title,video_url:link||"https://www.youtube.com/watch?v="+videoId,published_at:published?new Date(published).toISOString():null,relevance_score:score,updated_at:new Date().toISOString()},{onConflict:"video_id",ignoreDuplicates:true});
     if(error) failures.push(channel.channel_name+": "+error.message);
    }
