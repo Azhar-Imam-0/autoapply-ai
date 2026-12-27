@@ -1600,6 +1600,170 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "current-update",
     "coverage": "OCTOBER 2025 SCHEME COMPILATION ONLY. Historical reference; check subsequent changes and 2026 updates before using scheme facts."
   },
+  {
+    "id": "PLYSuG-KZy7JBDlzPiljyQ_GObXIyIQY7S",
+    "title": "Complete Ancient, Medieval and Modern Indian History — UPSC Prelims",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "YouTube history course playlist",
+    "duration": "Multi-lesson playlist",
+    "description": "History playlist advertised as covering Ancient, Medieval and Modern Indian History from Pre-history onward.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLYSuG-KZy7JBDlzPiljyQ_GObXIyIQY7S",
+    "tags": [
+      "History",
+      "Ancient India",
+      "Medieval India",
+      "Modern India"
+    ],
+    "topicKeywords": [
+      "ancient and medieval india",
+      "major empires",
+      "religions",
+      "literature",
+      "architecture",
+      "cultural developments",
+      "ancient history",
+      "medieval history"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "ANCIENT + MEDIEVAL + MODERN HISTORY PLAYLIST. Publisher claims complete UPSC Prelims history coverage. Verify specific dynasties, religions, literature, architecture and culture topics relevant to RBI Grade B."
+  },
+  {
+    "id": "PL0pqku99PuCMhfCyjXi2_6p0BYj4ty-u5",
+    "title": "World Geography — Topic-wise Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Study Vines",
+    "duration": "Multi-lesson playlist",
+    "description": "World Geography playlist with indexed lessons on continents, oceans and ocean currents.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PL0pqku99PuCMhfCyjXi2_6p0BYj4ty-u5",
+    "tags": [
+      "World Geography",
+      "Continents",
+      "Oceans",
+      "Phase I"
+    ],
+    "topicKeywords": [
+      "world geography",
+      "continents",
+      "oceans",
+      "straits",
+      "important locations",
+      "climatic zones"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "WORLD GEOGRAPHY PLAYLIST. Search-visible lessons include continents, oceans and ocean currents. Confirm straits, important locations and climatic zones; this is not a complete atlas/current-affairs resource."
+  },
+  {
+    "id": "PLXLsXwBXH6BlB-I7Cr5144lVw4duaRJlK",
+    "title": "Complete Environment — Sambhav Batch Free Series",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Sambhav Batch",
+    "duration": "Multi-lesson playlist",
+    "description": "Environment playlist with indexed chapters on ecology, ecosystem, biodiversity conservation and climate change.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLXLsXwBXH6BlB-I7Cr5144lVw4duaRJlK",
+    "tags": [
+      "Environment",
+      "Ecology",
+      "Climate Change",
+      "Phase I"
+    ],
+    "topicKeywords": [
+      "environment and climate",
+      "climate conventions",
+      "cop",
+      "biodiversity",
+      "protected areas",
+      "pollution",
+      "energy",
+      "sustainable development",
+      "environment policy",
+      "sdgs"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "ENVIRONMENT COURSE PLAYLIST. Indexed topics include ecology, ecosystem, biodiversity and climate change. Add current COP outcomes, conventions, protected-area facts, pollution rules and energy updates separately."
+  },
+  {
+    "id": "PLpuxPG4TUOR6elVandFnVsXVnY-OKB066",
+    "title": "International Organisations — Topic-wise Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "StudyIQ IAS · Dr Vipan Goyal",
+    "duration": "Multi-lesson playlist",
+    "description": "International Organisations playlist with indexed lessons and MCQ practice, including BRICS, ADB and AIIB.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLpuxPG4TUOR6elVandFnVsXVnY-OKB066",
+    "tags": [
+      "International Organisations",
+      "IMF",
+      "World Bank",
+      "BRICS",
+      "G20",
+      "Phase I"
+    ],
+    "topicKeywords": [
+      "international institutions",
+      "imf",
+      "world bank group",
+      "wto",
+      "bis",
+      "fsb",
+      "adb",
+      "aiib",
+      "ndb",
+      "oecd",
+      "multilateral groupings",
+      "g20",
+      "brics",
+      "sco",
+      "asean",
+      "quad",
+      "un"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "INTERNATIONAL ORGANISATIONS PLAYLIST. Playlist title is verified and indexed entries include BRICS, ADB and AIIB. Verify each organisation's mandate, membership, headquarters, leadership and current summit outcomes separately."
+  },
+  {
+    "id": "ZdgW1_geWCY",
+    "title": "Daily Current Affairs — 22 December 2026 Revision",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Adda247 · Ashish Gautam",
+    "duration": "Daily revision session",
+    "description": "Daily current-affairs revision with national/international news, banking and economy, appointments, summits, sports, awards and quiz practice.",
+    "sourceUrl": "https://www.youtube.com/watch?v=ZdgW1_geWCY",
+    "tags": [
+      "Current Affairs",
+      "Daily Revision",
+      "Awards",
+      "Appointments",
+      "Sports",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "awards appointments sports and miscellany",
+      "awards honours and appointments",
+      "books sports and important days",
+      "places and culture",
+      "current affairs",
+      "appointments",
+      "sports",
+      "important days",
+      "books and authors"
+    ],
+    "language": "Hindi",
+    "videoType": "current-update",
+    "coverage": "SINGLE-DATE CURRENT AFFAIRS (22 DECEMBER 2026). Useful for that date's updates only; it does not complete the year or replace daily/monthly archives. Verify facts and dates before exam use."
+  },
 ];
 
 
