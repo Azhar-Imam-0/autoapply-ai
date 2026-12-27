@@ -3207,6 +3207,182 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "foundation",
     "coverage": "MANAGEMENT COURSE PLAYLIST. Search-visible index confirms communication lessons and corporate-governance/management topics. Check the lesson list for each specific theory before considering any subtopic fully covered."
   },
+  {
+    "id": "4UPshVloxpc",
+    "title": "Rural Economy Decoder — Indian Agriculture and Allied Sectors",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Oliveboard · Regulatory Bodies Examinations",
+    "duration": "Topic lesson",
+    "description": "Rural-economy lesson covering Indian agriculture and allied sectors, with relevance to rural credit and agricultural development.",
+    "sourceUrl": "https://www.youtube.com/watch?v=4UPshVloxpc",
+    "tags": [
+      "ESI",
+      "Indian agriculture",
+      "rural economy",
+      "allied sectors"
+    ],
+    "topicKeywords": [
+      "indian agriculture",
+      "agriculture sector in india",
+      "agriculture and rural economy",
+      "agriculture credit",
+      "allied sectors"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "INDIAN AGRICULTURE / ALLIED SECTORS. Publisher targets NABARD 2026 but the content is relevant to RBI ESI. Supplement with agricultural productivity, credit, pricing, irrigation, land reforms and current schemes."
+  },
+  {
+    "id": "vuzfCqPlhaM",
+    "title": "Industrial Policy in India — Evolution and Impact",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Indian Economy lecture",
+    "duration": "Topic lesson",
+    "description": "Explains the evolution of India's industrial policy from early policy frameworks through later reforms.",
+    "sourceUrl": "https://www.youtube.com/watch?v=vuzfCqPlhaM",
+    "tags": [
+      "ESI",
+      "industrial policy",
+      "economic reforms"
+    ],
+    "topicKeywords": [
+      "industrial development in india",
+      "industrial and labour policy",
+      "economic reforms",
+      "industrial policy"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "INDUSTRIAL POLICY. Covers the evolution of industrial policy; supplement with labour policy, labour codes, disinvestment, privatisation and current industrial incentives."
+  },
+  {
+    "id": "a2mA85pB8GY",
+    "title": "Sectors of Indian Economy — Primary, Secondary and Tertiary",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Sunrise Sectors",
+    "duration": "Topic lesson",
+    "description": "Explains the primary, secondary and tertiary sectors and how each contributes to India's growth and employment.",
+    "sourceUrl": "https://www.youtube.com/watch?v=a2mA85pB8GY",
+    "tags": [
+      "Indian Economy",
+      "primary sector",
+      "secondary sector",
+      "tertiary sector"
+    ],
+    "topicKeywords": [
+      "services sector in india",
+      "sectors of indian economy",
+      "services sector structure",
+      "industrial development in india",
+      "indian agriculture"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "SECTORS OF THE INDIAN ECONOMY. Covers primary, secondary and tertiary sector classification and contributions. Supplement with detailed services subsectors, exports, employment and current sector data."
+  },
+  {
+    "id": "yTsxeX0qvRg",
+    "title": "Economic Growth Versus Development | ESI Lecture 5 | RBI Grade B and NABARD",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Rittika Chawla · ESI Series",
+    "duration": "Topic lesson",
+    "description": "Dedicated ESI concept lesson explaining economic growth versus development.",
+    "sourceUrl": "https://www.youtube.com/watch?v=yTsxeX0qvRg",
+    "tags": [
+      "ESI",
+      "economic growth",
+      "economic development"
+    ],
+    "topicKeywords": [
+      "growth and development",
+      "measurement of growth",
+      "inclusive growth",
+      "economic development"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "GROWTH VS DEVELOPMENT. Covers the distinction between growth and development; supplement with growth measurement, inclusive growth, HDI and sustainable-development indicators."
+  },
+  {
+    "id": "pGjGpLKa3IU",
+    "title": "Political Economy — RBI Free ESI Course Part 17",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Officer · ESI course",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B ESI course lesson on Political Economy, delivered in Hindi.",
+    "sourceUrl": "https://www.youtube.com/watch?v=pGjGpLKa3IU",
+    "tags": [
+      "ESI",
+      "political economy",
+      "public finance"
+    ],
+    "topicKeywords": [
+      "public finance and political economy",
+      "political economy",
+      "policy institutions"
+    ],
+    "language": "Hindi",
+    "videoType": "concept",
+    "coverage": "POLITICAL ECONOMY. Dedicated lesson on political economy; pair with fiscal policy/public finance lessons for budget, taxation, expenditure, public debt and FRBM."
+  },
+  {
+    "id": "4Eay9cpDs9w",
+    "title": "Fiscal Policy Since 1991 — 40 MCQs | RBI Grade B ESI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B ESI question series",
+    "duration": "40 MCQs",
+    "description": "Forty exam-focused MCQs on fiscal policy since 1991 for RBI Grade B Phase II ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=4Eay9cpDs9w",
+    "tags": [
+      "ESI",
+      "fiscal policy since 1991",
+      "MCQs"
+    ],
+    "topicKeywords": [
+      "monetary and fiscal policy since 1991",
+      "fiscal policy since 1991",
+      "fiscal policy"
+    ],
+    "language": "English",
+    "videoType": "exam-practice",
+    "coverage": "FISCAL POLICY SINCE 1991 PRACTICE ONLY. Use after theory lessons; not a substitute for fiscal reforms, FRBM, taxation, expenditure and deficit concepts."
+  },
+  {
+    "id": "flVgw7BUgm0",
+    "title": "Monetary Policy Since 1991 — 40 MCQs | RBI Grade B ESI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B ESI question series",
+    "duration": "40 MCQs",
+    "description": "Forty concept-based and exam-focused MCQs on monetary policy since 1991 for RBI Grade B Phase II ESI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=flVgw7BUgm0",
+    "tags": [
+      "ESI",
+      "monetary policy since 1991",
+      "MCQs"
+    ],
+    "topicKeywords": [
+      "monetary and fiscal policy since 1991",
+      "monetary policy since 1991",
+      "monetary policy"
+    ],
+    "language": "English",
+    "videoType": "exam-practice",
+    "coverage": "MONETARY POLICY SINCE 1991 PRACTICE ONLY. Use after concept lessons; it does not replace the history of reforms, inflation targeting, MPC, policy tools or transmission."
+  },
 ];
 
 
