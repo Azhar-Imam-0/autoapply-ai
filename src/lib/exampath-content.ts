@@ -503,6 +503,83 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Exam practice covering DFI/AIFI roles, RBI AIFI Directions 2025, EXIM/SIDBI, NHB, NaBFID and NABARD's RIDF. This is a question-led revision lesson, not a beginner's full theory lecture."
   },
 
+
+  {
+    id: "wjeq9hf80sU",
+    title: "Bharat Bill Payment System (BBPS): NPCI",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Drishti IAS English",
+    duration: "Focused explainer",
+    description: "Explains what BBPS is, its components and the role of NPCI in India's interoperable bill-payment ecosystem.",
+    sourceUrl: "https://www.youtube.com/watch?v=wjeq9hf80sU",
+    tags: ["BBPS", "Bharat Bill Payment System", "Bharat Connect", "NPCI", "bill payments"],
+    topicKeywords: ["payment systems", "bbps", "bharat bill payment system", "bharat connect"],
+    publishedAt: "2023-07-23",
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated BBPS lesson covering meaning, components and NPCI role. For current branding, product scope and operating rules, supplement with current RBI/NPCI Bharat Connect documentation."
+  },
+  {
+    id: "wQw0qYX63Eo",
+    title: "DICGC Insurance Explained | Bank बंद होने पर कौन देगा पैसा? ₹5 लाख की बैंक गारंटी कैसे मिलती है?",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Money9",
+    duration: "Video explainer",
+    description: "Hindi explainer of DICGC deposit insurance, eligible banks and deposits, the ₹5 lakh limit, multiple accounts, joint accounts and bank failure.",
+    sourceUrl: "https://www.youtube.com/watch?v=wQw0qYX63Eo",
+    tags: ["DICGC", "deposit insurance", "bank deposits", "₹5 lakh insurance"],
+    topicKeywords: ["banking products and services", "dicgc", "deposit insurance", "customer protection"],
+    publishedAt: "2026-07-05",
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Deposit insurance scope, insured deposit types, aggregation of accounts and the statutory ₹5 lakh ceiling. Verify current claim process and legal provisions against DICGC's official guidance."
+  },
+  {
+    id: "Yhnj4hXxUQs",
+    title: "What Are Primary Agriculture Credit Society (PACS)? Objectives and Functions Explained",
+    examSlugs: ["rbi-grade-b", "nabard-grade-a"],
+    publisher: "Ecoholics",
+    duration: "Focused explainer",
+    description: "Explains PACS, their history, objectives and role in providing agricultural credit and services to members.",
+    sourceUrl: "https://www.youtube.com/watch?v=Yhnj4hXxUQs",
+    tags: ["PACS", "primary agricultural credit society", "cooperative credit", "rural banking"],
+    topicKeywords: ["cooperative banks and r r bs", "cooperative banks", "rural cooperative credit", "pacs", "primary agricultural credit societies"],
+    publishedAt: "2023-05-23",
+    language: "English",
+    videoType: "foundation",
+    coverage: "PACS meaning, history, objectives and farmer-facing functions. Does not cover the complete three-tier cooperative credit structure or current digitisation scheme details."
+  },
+  {
+    id: "Rx6SHZ7dLuI",
+    title: "Risk Weighted Assets (RWA) in Banking | RBI Grade B Phase 2 | Basel III",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Ria's Classes",
+    duration: "Concept lesson",
+    description: "Step-by-step explanation of risk-weighted assets, risk weights, calculation and the relationship between RWA and capital adequacy under Basel III.",
+    sourceUrl: "https://www.youtube.com/watch?v=Rx6SHZ7dLuI",
+    tags: ["RWA", "risk weighted assets", "Basel III", "capital adequacy", "CAR"],
+    topicKeywords: ["banking regulation", "bank financial health", "risk weighted assets", "capital adequacy", "basel iii", "crar"],
+    publishedAt: "2026-01-17",
+    language: "English",
+    videoType: "concept",
+    coverage: "RWA logic, risk weights, calculation and CAR relationship. Supplement with current RBI capital adequacy directions for applicable ratios, buffers and regulatory treatment."
+  },
+  {
+    id: "fE-mxNGAqq4",
+    title: "Financial Inclusion, NBFC's and DFI's | Banking | UGC NET/JRF",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "PanaceaTutor",
+    duration: "Topic lecture",
+    description: "A structured lesson with chapters on financial inclusion, government initiatives, development finance institutions and NBFCs.",
+    sourceUrl: "https://www.youtube.com/watch?v=fE-mxNGAqq4",
+    tags: ["financial inclusion", "DFI", "development finance institutions", "NBFC"],
+    topicKeywords: ["financial inclusion", "development financial institutions", "nbfcs and specialised institutions", "nbfc", "dfi"],
+    publishedAt: "2019-08-09",
+    language: "English",
+    videoType: "foundation",
+    coverage: "Foundational concepts for financial inclusion, government initiatives, DFI classification and NBFCs. Older lesson; update scheme names, institutional mandates and regulatory rules from current official sources."
+  },
+
 ];
 
 export function getExam(slug: string) {
