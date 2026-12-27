@@ -46,7 +46,10 @@ type LessonSection = { id: string; lesson_id: string; section_order: number; sec
 type Question = { id: string; lesson_id: string; question: string; options: string[]; correct_option: number; explanation: string; why_others_wrong: string | null; answer_status: string };
 
 function VideoEmbed({ id, title }: { id: string; title: string }) {
-  return <div className="ep-video-frame"><iframe src={`https://www.youtube-nocookie.com/embed/${id}?rel=0`} title={title} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div>;
+  const src = id.startsWith("PL")
+    ? `https://www.youtube-nocookie.com/embed/videoseries?list=${id}&rel=0`
+    : `https://www.youtube-nocookie.com/embed/${id}?rel=0`;
+  return <div className="ep-video-frame"><iframe src={src} title={title} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div>;
 }
 
 function PageShell({ children, examSlug, current }: { children: React.ReactNode; examSlug: string; current: string }) {
