@@ -2709,6 +2709,144 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "concept",
     "coverage": "DEMOGRAPHIC TRENDS. Check population growth, age structure, demographic dividend, dependency ratio, fertility, ageing and migration trends in the full lesson."
   },
+  {
+    "id": "A5YGERjoLbo",
+    "title": "Education, Health and Poverty — ESI Concept Building Series | RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Dinkar Sir · ESI Concept Building Series",
+    "duration": "Topic lesson",
+    "description": "ESI lecture covering the development and social-sector theme of education, health and poverty for RBI Grade B.",
+    "sourceUrl": "https://www.youtube.com/watch?v=A5YGERjoLbo",
+    "tags": [
+      "ESI",
+      "health",
+      "education",
+      "poverty",
+      "social sectors"
+    ],
+    "topicKeywords": [
+      "health and education",
+      "public health",
+      "education",
+      "nutrition",
+      "sanitation",
+      "social-sector programmes",
+      "social sectors in india"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "HEALTH / EDUCATION / POVERTY LESSON. Covers the named social-sector themes; supplement with current health and education indicators, flagship programmes, nutrition and sanitation data."
+  },
+  {
+    "id": "-zMFfzRAPtk",
+    "title": "Financial Institutions for RBI Grade B — Lecture 1",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Officer",
+    "duration": "Topic lesson",
+    "description": "Dedicated Finance lesson on financial institutions for RBI Grade B.",
+    "sourceUrl": "https://www.youtube.com/watch?v=-zMFfzRAPtk",
+    "tags": [
+      "Finance",
+      "financial institutions",
+      "AIFI",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "financial institutions and rbi",
+      "financial system and institutions",
+      "structure and functions of financial institutions",
+      "banking system and aifis",
+      "financial institutions"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FINANCIAL INSTITUTIONS OVERVIEW. Pair with the dedicated SIDBI/EXIM session and topic-specific lessons on NABARD, NHB and NaBFID; verify current mandates and RBI regulation."
+  },
+  {
+    "id": "kURDM0QaVz4",
+    "title": "Financial Institutions — SIDBI and EXIM Bank | RBI Grade B 2027",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WishWise Classes",
+    "duration": "Topic lesson",
+    "description": "Part of the Complete Finance for RBI Grade B 2027 series, focused on SIDBI and EXIM Bank.",
+    "sourceUrl": "https://www.youtube.com/watch?v=kURDM0QaVz4",
+    "tags": [
+      "Finance",
+      "SIDBI",
+      "EXIM Bank",
+      "AIFI"
+    ],
+    "topicKeywords": [
+      "financial institutions and rbi",
+      "financial system and institutions",
+      "sidbi",
+      "exim bank",
+      "banking system and aifis"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "SIDBI + EXIM BANK. Covers two AIFIs by title; add dedicated NABARD, NHB and NaBFID lessons and compare mandates, products and target sectors."
+  },
+  {
+    "id": "Sn-q5v6TaQc",
+    "title": "Process of Performance Appraisal | Human Resource Management",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Dr Amit Lal",
+    "duration": "9-minute lesson",
+    "description": "Focused HRM lesson explaining the performance-appraisal process with simple examples.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Sn-q5v6TaQc",
+    "tags": [
+      "Management",
+      "HRM",
+      "performance appraisal"
+    ],
+    "topicKeywords": [
+      "human resource management",
+      "performance appraisal",
+      "staffing",
+      "compensation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "PERFORMANCE APPRAISAL PROCESS. Supplement with appraisal methods (BARS, 360-degree, MBO), HR planning, recruitment, selection, training, development and compensation."
+  },
+  {
+    "id": "JzDdCgwWDFM",
+    "title": "Corporate Governance Theories — Agency, Stakeholder and Stewardship",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Management lecture",
+    "duration": "Topic lesson",
+    "description": "Explains major corporate-governance theories including Agency, Stakeholder and Stewardship theories.",
+    "sourceUrl": "https://www.youtube.com/watch?v=JzDdCgwWDFM",
+    "tags": [
+      "Management",
+      "ethics",
+      "corporate governance",
+      "agency theory"
+    ],
+    "topicKeywords": [
+      "governance and ethics",
+      "ethics and corporate governance",
+      "corporate governance",
+      "ethical principles and corporate governance",
+      "agency theory",
+      "stakeholder theory",
+      "stewardship theory"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "CORPORATE GOVERNANCE THEORIES. Covers Agency, Stakeholder and Stewardship theories; supplement with board structure, governance mechanisms, ethics programmes, code of conduct, CSR and banking-sector governance."
+  },
 ];
 
 
