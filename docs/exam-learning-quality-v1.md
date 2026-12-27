@@ -6,7 +6,7 @@ Build a source-grounded, exam-specific learning system for RBI Grade B, SEBI Gra
 ## Exam-specific pattern snapshots
 - RBI Grade B 2026: Phase I objective; Phase II ESI and General Finance & Management each combine objective and typed descriptive sections; English is descriptive. Always re-check the live notification and information handout for the target cycle.
 - SEBI Grade A: use the latest detailed notification as authority. The December 2026 advance intimation confirms the streams and two-paper phases but explicitly defers exact marks, timings and syllabus details to the detailed advertisement. Until that detailed 2026 advertisement is published, label the 2025 pattern as a reference, not as the 2026 confirmed pattern.
-- NABARD Grade A 2026: RDBS/Rajbhasha prelims has qualifying aptitude tests and merit tests in GA, ESI and ARD; Generalist mains includes descriptive English and ESI/ARD objective plus descriptive components. Validate stream-specific differences against the detailed notification.
+- NABARD Grade A 2025 is the latest detailed recruitment advertisement I verified directly on NABARD's official website in this research pass. Its RDBS prelims separates qualifying aptitude tests from merit tests in GA, ESI and ARD; Generalist mains includes descriptive English and ESI/ARD objective plus descriptive components. Do not label an unverified 2026 pattern as official until the detailed 2026 notification is found.
 
 ## Question style taxonomy
 Canonical question_style codes: single_correct, multiple_statement, assertion_reason, match_following, chronology, incorrect_pair, application_caselet, data_interpretation, numerical, descriptive_short, descriptive_long, essay, precis, comprehension.
