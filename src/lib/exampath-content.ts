@@ -429,6 +429,80 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Cash credit and overdraft facilities only. This is a supporting concept lesson, not a complete coverage of retail, priority-sector, MSME and other bank loans.",
   },
+
+  {
+    id: "I7v3LHBYZn8",
+    title: "NPCI — National Payments Corporation of India and Its Payment Systems",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "NaRvi Academy",
+    duration: "Video lesson · chapter-based",
+    description: "Explains NPCI's formation, objectives, services and major payment rails, with chapters covering NFS, BBPS and NETC.",
+    sourceUrl: "https://www.youtube.com/watch?v=I7v3LHBYZn8",
+    tags: ["NPCI", "BBPS", "NETC", "NFS", "payment systems", "RuPay"],
+    topicKeywords: ["payment systems", "npci", "bbps", "bharat bill payment system", "netc", "national financial switch"],
+    publishedAt: "2023-10-22",
+    language: "English",
+    videoType: "concept",
+    coverage: "NPCI's role, formation, objectives and key services. BBPS and NETC are introduced as parts of the NPCI ecosystem; supplement with current NPCI product documentation for operating details."
+  },
+  {
+    id: "OCMS9cTbLMc",
+    title: "What is NACH? | Financial & Banking Awareness",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Bikki Mahato",
+    duration: "Video lesson",
+    description: "Focused banking-awareness explanation of the National Automated Clearing House and its recurring/bulk payment use cases.",
+    sourceUrl: "https://www.youtube.com/watch?v=OCMS9cTbLMc",
+    tags: ["NACH", "NPCI", "bulk payments", "e-mandate", "payment systems"],
+    topicKeywords: ["payment systems", "nach", "national automated clearing house", "e mandate", "bulk payments"],
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "NACH purpose and use in recurring or bulk debit/credit transactions. Check current NPCI rules and product features separately."
+  },
+  {
+    id: "qesLMj7NwUw",
+    title: "RBI Talks: Understanding Central Bank Digital Currency (CBDC)",
+    examSlugs: ["rbi-grade-a", "rbi-grade-b"],
+    publisher: "Reserve Bank of India",
+    duration: "RBI podcast · 14 minutes",
+    description: "Official RBI explanation of CBDC and its role in India's evolving digital payments ecosystem.",
+    sourceUrl: "https://www.youtube.com/watch?v=qesLMj7NwUw",
+    tags: ["CBDC", "digital rupee", "e₹", "RBI", "payment systems"],
+    topicKeywords: ["payment systems", "cbdc", "central bank digital currency", "digital rupee"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Official RBI introduction to CBDC and its place in the payments ecosystem. Use RBI's CBDC concept note and current pilot updates for detailed features and developments."
+  },
+  {
+    id: "6CbuBelvXM8",
+    title: "Types of Bank Deposits — Demand and Fixed Deposits",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "lets understand stop cramming",
+    duration: "Video lesson",
+    description: "Hindi explanation of bank deposit categories, including demand deposits and fixed/time deposits.",
+    sourceUrl: "https://www.youtube.com/watch?v=6CbuBelvXM8",
+    tags: ["bank deposits", "demand deposits", "time deposits", "fixed deposits", "savings"],
+    topicKeywords: ["banking products and services", "deposits", "demand deposits", "time deposits", "fixed deposits", "savings deposits"],
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Deposit classification with a focus on demand and fixed/time deposits. Pair with the existing bank-account lesson for savings, current and recurring deposit account features."
+  },
+  {
+    id: "qubhTWIGJlQ",
+    title: "Development Financial Institutions MCQs — NABARD, SIDBI, NHB, EXIM and NaBFID",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Bank Promotion Exam Guide",
+    duration: "38-minute MCQ lesson",
+    description: "Ten statement-based questions with explanations on India's major development financial institutions and RBI-regulated All India Financial Institutions.",
+    sourceUrl: "https://www.youtube.com/watch?v=qubhTWIGJlQ",
+    tags: ["NABARD", "SIDBI", "NHB", "EXIM Bank", "NaBFID", "AIFI", "DFI", "MCQ"],
+    topicKeywords: ["nbfcs and specialised institutions", "nabard", "sidbi", "nhb", "exim bank", "nabfid", "development financial institutions", "all india financial institutions"],
+    publishedAt: "2026-10-21",
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Exam practice covering DFI/AIFI roles, RBI AIFI Directions 2025, EXIM/SIDBI, NHB, NaBFID and NABARD's RIDF. This is a question-led revision lesson, not a beginner's full theory lecture."
+  },
+
 ];
 
 export function getExam(slug: string) {
