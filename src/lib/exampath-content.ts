@@ -1159,6 +1159,233 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "concept",
     "coverage": "TRANSACTIONAL ANALYSIS AND JOHARI WINDOW ONLY. Does not cover conflict sources/types/management or the wider organisational behaviour syllabus."
   },
+  {
+    "id": "PLI5Eewv_Olqs",
+    "title": "Complete Finance for RBI Grade B 2027",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WishWise Classes",
+    "duration": "Multi-lesson playlist",
+    "description": "A course playlist explicitly titled Complete Finance for RBI Grade B 2027. Search-visible lesson titles include Money Market, Capital Market, Secondary Market, Derivatives and Financial Inclusion.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLI5Eewv_Olqs",
+    "tags": [
+      "Finance",
+      "RBI Grade B",
+      "financial system",
+      "markets",
+      "derivatives",
+      "financial inclusion"
+    ],
+    "topicKeywords": [
+      "financial system and institutions",
+      "financial markets and instruments",
+      "market structure and instruments",
+      "risk management and derivatives",
+      "financial inclusion and fintech",
+      "primary and secondary markets",
+      "financial risk management",
+      "basics of derivatives"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "FULL FINANCE COURSE PLAYLIST CLAIM. Indexed lesson titles confirm money market, capital market, secondary market, derivatives and financial inclusion. Check every unit against the Finance syllabus; playlist title alone is not evidence that each subtopic is complete."
+  },
+  {
+    "id": "PLiTWLl37st6VUBS0EGJj8DTBv-j9hAMU6",
+    "title": "RBI Grade B Management Classes — Topic Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "YouTube course playlist",
+    "duration": "Multi-lesson playlist",
+    "description": "RBI Grade B-specific Management Classes playlist. Search-visible playlist entries include motivation-theory lessons.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLiTWLl37st6VUBS0EGJj8DTBv-j9hAMU6",
+    "tags": [
+      "Management",
+      "motivation",
+      "leadership",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "management foundations",
+      "management principles",
+      "organisational behaviour",
+      "motivation theories",
+      "leadership and emotional intelligence",
+      "ethics theories and workplace issues",
+      "communication"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "RBI GRADE B MANAGEMENT PLAYLIST. The playlist title is verified and indexed lessons include motivation theories. The full playlist contents were not exposed; confirm all management thought, personality, leadership, interpersonal relations, ethics and communication subtopics individually."
+  },
+  {
+    "id": "PLPOW4yzC55NkG3mS3rtAQzgsAJce8m9il",
+    "title": "RBI Grade B Reasoning Classes — Important Topics, Tricks and Questions",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Testbook · Sachin Sir",
+    "duration": "16 videos",
+    "description": "RBI Grade B reasoning playlist with 16 videos. Search results identify coding-decoding and other important reasoning topics.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLPOW4yzC55NkG3mS3rtAQzgsAJce8m9il",
+    "tags": [
+      "Reasoning",
+      "Phase I",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "reasoning ability",
+      "puzzles",
+      "seating arrangements",
+      "syllogisms",
+      "inequalities",
+      "coding decoding",
+      "input output",
+      "blood relations",
+      "logical reasoning"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "REASONING TOPIC PLAYLIST (16 videos). Useful for Phase I practice and concept learning, but the playlist's full lesson list has not been checked against every reasoning subtopic."
+  },
+  {
+    "id": "PL0oZLcCMn5NOesHtRhMxcw0aLyiXFjoll",
+    "title": "English Phase I & II — RBI Grade B English Lessons",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Anuj Jindal",
+    "duration": "Multi-lesson playlist",
+    "description": "English playlist with indexed RBI Grade B Reading Comprehension lesson. Use for Phase I language preparation and descriptive English only where lesson titles match the syllabus.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PL0oZLcCMn5NOesHtRhMxcw0aLyiXFjoll",
+    "tags": [
+      "English Language",
+      "Reading Comprehension",
+      "Phase I",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "english language skills",
+      "reading comprehension",
+      "vocabulary",
+      "grammar",
+      "sentence correction",
+      "cloze tests",
+      "verbal ability"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "ENGLISH LESSON PLAYLIST. Search-visible lesson includes Reading Comprehension. Verify vocabulary, grammar, sentence correction, cloze tests and verbal ability individually; this playlist is not yet confirmed as a complete Phase I English course."
+  },
+  {
+    "id": "BCpiEzuIX2U",
+    "title": "RBI Grade B Finance — Financial Inclusion | Part 3",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WishWise Classes",
+    "duration": "Topic lesson",
+    "description": "Part 3 of the Financial Inclusion unit in the Complete Finance for RBI Grade B 2027 series.",
+    "sourceUrl": "https://www.youtube.com/watch?v=BCpiEzuIX2U",
+    "tags": [
+      "Finance",
+      "financial inclusion",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "financial inclusion and fintech",
+      "financial inclusion",
+      "priority sector lending",
+      "financial literacy",
+      "consumer protection"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FINANCIAL INCLUSION PART 3. This is one part of a multi-part unit, not the whole financial inclusion topic. Check BC/PACS/SHG/PSL, digital access, fintech, literacy and consumer protection across the full unit."
+  },
+  {
+    "id": "og2hY3U08OY",
+    "title": "RBI Grade B Finance — Non-Banking System",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Anuj Jindal",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B Finance class focused on the non-banking financial system and institutions.",
+    "sourceUrl": "https://www.youtube.com/watch?v=og2hY3U08OY",
+    "tags": [
+      "Finance",
+      "NBFC",
+      "non-banking system",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "non-banking system",
+      "nbfcs and specialised institutions",
+      "nbfc",
+      "housing finance companies",
+      "specialised financial institutions"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "NON-BANKING SYSTEM. Supplement with NBFC classification, HFCs, regulation, scale-based framework, and individual AIFI mandates (SIDBI, NABARD, EXIM, NHB, NaBFID)."
+  },
+  {
+    "id": "fsDsmxmm8P0",
+    "title": "RBI Grade B Finance — Financial Markets",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Anuj Jindal",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B Finance free class on Financial Markets, within the 2027 Finance series.",
+    "sourceUrl": "https://www.youtube.com/watch?v=fsDsmxmm8P0",
+    "tags": [
+      "Finance",
+      "financial markets",
+      "money market",
+      "capital market"
+    ],
+    "topicKeywords": [
+      "financial markets",
+      "financial markets and instruments",
+      "market structure and instruments",
+      "money market",
+      "capital market",
+      "primary and secondary markets",
+      "forex market"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FINANCIAL MARKETS LESSON. The title confirms the subject, but the description does not enumerate all instruments, market segments and recent developments; pair with the playlist's money-market and capital-market units."
+  },
+  {
+    "id": "121a8JjE8KY",
+    "title": "RBI Grade B Management — Personality",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Anuj Jindal",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B Management lesson on personality, with theories and determinants identified in the description.",
+    "sourceUrl": "https://www.youtube.com/watch?v=121a8JjE8KY",
+    "tags": [
+      "Management",
+      "personality",
+      "organisational behaviour"
+    ],
+    "topicKeywords": [
+      "personality, reinforcement and perception",
+      "personality",
+      "big five model",
+      "perception"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "PERSONALITY LESSON. Confirm Big Five, determinants, reinforcement and perceptual errors in the lesson; this does not complete organisational behaviour."
+  },
 ];
 
 
