@@ -3383,6 +3383,61 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "exam-practice",
     "coverage": "MONETARY POLICY SINCE 1991 PRACTICE ONLY. Use after concept lessons; it does not replace the history of reforms, inflation targeting, MPC, policy tools or transmission."
   },
+  {
+    "id": "PLavNoUnETM3Dy60LhdB4Cj-H9ZvtgBpth",
+    "title": "Reserve Bank of India and RBI Initiatives — Official Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Reserve Bank of India · Official YouTube channel",
+    "duration": "Official video playlist",
+    "description": "Official RBI playlist containing videos on the Reserve Bank and RBI initiatives.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLavNoUnETM3Dy60LhdB4Cj-H9ZvtgBpth",
+    "tags": [
+      "RBI",
+      "official videos",
+      "RBI initiatives",
+      "financial inclusion"
+    ],
+    "topicKeywords": [
+      "rbi structure and functions",
+      "role of banks and rbi in development",
+      "developmental role of rbi",
+      "financial inclusion and education",
+      "rural credit",
+      "rbi initiatives"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "OFFICIAL RBI VIDEO COLLECTION. Use for RBI initiatives and developmental-role context. It is a collection rather than a complete syllabus course; check each individual video against the exact subtopic."
+  },
+  {
+    "id": "aWD_8QLSReE",
+    "title": "Banking Crisis in India — RBI's Role Explained",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Banking and financial system explainer",
+    "duration": "Topic lesson",
+    "description": "Explains the RBI's role during banking stress and crises, including financial stability and public confidence.",
+    "sourceUrl": "https://www.youtube.com/watch?v=aWD_8QLSReE",
+    "tags": [
+      "Finance",
+      "RBI",
+      "banking crisis",
+      "financial stability"
+    ],
+    "topicKeywords": [
+      "bank financial health",
+      "banking regulation",
+      "financial stability",
+      "prudential supervision",
+      "rbi structure and functions"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "RBI ROLE IN BANKING CRISES. Relevant to supervision and financial stability; supplement with PCA, prompt corrective action, resolution frameworks, DICGC, provisioning and crisis-management rules."
+  },
 ];
 
 
