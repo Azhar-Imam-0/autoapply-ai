@@ -205,3 +205,9 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:10px;pa
 @media(max-width:760px){.exam-selector{grid-template-columns:1fr}.pattern-grid,.exam-style-grid{grid-template-columns:1fr}.exam-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.exam-section-head{flex-direction:column}.exam-toolbar{flex-direction:column}.exam-toolbar select{padding:11px}.exam-prep-shell{padding:18px 12px 36px}.exam-pattern,.exam-syllabus,.exam-question-styles,.exam-lessons{padding:16px}}
 
 .exam-writing-practice{display:grid;gap:8px;margin-top:12px}.exam-writing-practice label{display:grid;gap:8px;font-size:12px;font-weight:750;color:#46536c}.exam-writing-practice textarea{width:100%;resize:vertical;border:1px solid #dfe5ef;border-radius:10px;padding:12px;font:inherit;font-size:13px;line-height:1.6;color:#26334d;background:white;outline-color:#6878ce}.exam-writing-practice small{font-size:11px;color:#8791a4}
+
+/* Topic and question video resource links */
+.exam-syllabus-row a,.exam-question-video{display:inline-flex;align-items:center;gap:6px;color:#3657b7;font-size:12px;font-weight:750;text-decoration:none;margin-top:5px}
+.exam-syllabus-row a:hover,.exam-question-video:hover{text-decoration:underline}
+.exam-question-video{margin:10px 0 12px}
+.exam-prep-header .exam-back{border:1px solid #dce3f0;background:#fff;border-radius:10px;padding:9px 13px;color:#34476b}
