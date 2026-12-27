@@ -350,6 +350,31 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
     ],
   };
   const sourceList = sourceLibraries[examSlug] || [];
+  const pyqVideos: Record<string, { id: string; title: string; coverage: string; year: string; publisher: string }[]> = {
+    "rbi-grade-b": [
+      { id: "DSM0_V_mfdQ", title: "RBI Grade B Previous Year Question Papers — Phase I & II", coverage: "Introduces the complete solved-paper playlist for Quant, Reasoning, English, FM, ESI and Descriptive English.", year: "Multi-year playlist reference", publisher: "EduTap" },
+      { id: "ibDPvTWEgiw", title: "RBI Grade B Quant PYQs 2021–2025", coverage: "Long-form, 7+ hour solution and analysis of Phase I Quant questions.", year: "2021–2025", publisher: "EduTap" },
+      { id: "k_hKJRaPcpo", title: "RBI Grade B ESI solved PYQs", coverage: "Step-by-step solutions across ESI previous-year papers.", year: "2021–2024", publisher: "EduTap" },
+      { id: "GLsCWgogXQI", title: "RBI Grade B Finance & Management 2021 solved paper", coverage: "Phase II FM paper with worked explanations.", year: "2021", publisher: "EduTap" },
+      { id: "6rkQcHJM9oY", title: "RBI Grade B English solved PYQs", coverage: "English previous-year questions across multiple recent cycles.", year: "2021–2024", publisher: "EduTap" },
+    ],
+    "nabard-grade-a": [
+      { id: "GLYKfVomaQw", title: "NABARD Grade A Phase I complete PYQ solution", coverage: "Complete Phase I previous-paper solution; check the video description for the included paper years.", year: "2023 & 2024", publisher: "EduTap" },
+      { id: "KDUTQp-65RY", title: "NABARD Grade A Phase II complete PYQ solution", coverage: "Phase II previous-paper walkthrough covering the paper and subject sections.", year: "2023 & 2024", publisher: "EduTap" },
+      { id: "TuIluf2a6VI", title: "NABARD Grade A ESI solved previous-year paper", coverage: "ESI Phase I previous-year questions with solutions.", year: "2023", publisher: "EduTap" },
+      { id: "lY2UQAn_COY", title: "NABARD Grade A ARD previous-year paper", coverage: "ARD-specific previous-year question discussion.", year: "2023", publisher: "EduTap" },
+      { id: "ocPJEc8mNj8", title: "NABARD Grade A ARD PYQs — Phase I", coverage: "ARD previous-year questions with trend analysis.", year: "2025", publisher: "EduTap" },
+      { id: "bIhmV8C3b4k", title: "NABARD Grade A Decision Making solved PYQ", coverage: "Decision Making Phase I paper solution.", year: "2024", publisher: "EduTap" },
+    ],
+    "sebi-grade-a": [
+      { id: "iG4fcsomoBA", title: "SEBI Grade A 2022 Phase I Paper 1 & 2 solved", coverage: "Timestamped full session covering Quant, Reasoning, English and Paper 2 subjects including Finance, Company Law, Economics, Management, Commerce, Accounts and Costing.", year: "2022", publisher: "EduTap" },
+      { id: "Kpdx_59CEBQ", title: "SEBI Grade A 2024 Phase I Paper 1 & 2 solved", coverage: "Timestamped full session covering Phase I Paper 1 and Paper 2 subject-wise solutions.", year: "2024", publisher: "EduTap" },
+      { id: "MpGtaphUXac", title: "SEBI Grade A Phase II Paper 1 & 2 solved", coverage: "Previous-year Phase II Paper 1 and Paper 2 solution session.", year: "2022", publisher: "EduTap" },
+      { id: "mzPCW4pSDVI", title: "SEBI Grade A Phase II Paper 1 & 2 solved", coverage: "Previous-year Phase II Paper 1 and Paper 2 solution session.", year: "2024", publisher: "EduTap" },
+      { id: "Fp_712RBd5s", title: "SEBI Grade A Phase II Paper 2 solved", coverage: "Subject paper PYQ solution for the 2022 and 2024 cycles.", year: "2022 & 2024", publisher: "EduTap" },
+    ],
+  };
+  const videoList = pyqVideos[examSlug] || [];
 
   return <PageShell examSlug={examSlug} current="Previous Year Papers">
     <section className="ep-page-heading">
@@ -363,6 +388,14 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       <p>We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions.</p>
       <p><b>Important:</b> Memory-based questions will be clearly labelled. They will not be presented as official papers.</p>
     </article>
+    <section className="ep-pyq-video-section">
+      <div className="ep-section-title"><div><span className="ep-eyebrow">VIDEO SOLUTIONS</span><h2>Previous-year question paper videos</h2><p>Play the solved papers here. Videos are grouped by exam phase, subject and paper year.</p></div></div>
+      <div className="ep-video-grid">{videoList.map((video) => <article className="ep-video-card" key={video.id}>
+        <VideoEmbed id={video.id} title={video.title}/>
+        <div><span className="ep-eyebrow">{video.publisher} · {video.year}</span><h2>{video.title}</h2><p>{video.coverage}</p><a href={`https://www.youtube.com/watch?v=${video.id}`} target="_blank" rel="noreferrer">Open on YouTube <ExternalLink size={13}/></a></div>
+      </article>)}</div>
+      <p className="ep-video-disclaimer">The video archive currently has verified coverage for selected recent years, not every year from 2017 onward. Older years and missing subjects are marked as coverage gaps until a matching solution is found. Some papers are memory-based reconstructions.</p>
+    </section>
     <section className="ep-pyq-sources">
       <div className="ep-section-title"><div><span className="ep-eyebrow">EXTERNAL PAPER COLLECTIONS</span><h2>Available papers and answer resources</h2><p>These are source libraries to help you start practising while the in-app question-by-question solutions are being verified.</p></div></div>
       <div className="ep-subject-list">{sourceList.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noreferrer" className="ep-subject-row"><span className="ep-folder-icon"><FileText size={19}/></span><span><b>{source.name}</b><small>{source.coverage}</small></span><ExternalLink size={15}/></a>)}</div>
