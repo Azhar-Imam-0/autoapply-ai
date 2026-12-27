@@ -2011,6 +2011,131 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "current-update",
     "coverage": "UNION BUDGET 2026–27 ONLY. Covers the current Budget revision, not the full static public-finance syllabus. Recheck all figures and announcements against the official Budget documents."
   },
+  {
+    "id": "PLnEbzYE2oPkVRUA2MLG8OfboJZLh04fES",
+    "title": "Complete Current Affairs 2026 — RBI, SEBI, NABARD, IBPS and SBI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Current Affairs 2026 video series",
+    "duration": "Year-long playlist",
+    "description": "A year-long current-affairs playlist explicitly designed for RBI Grade B, SEBI Grade A, NABARD Grade A/B and banking examinations.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLnEbzYE2oPkVRUA2MLG8OfboJZLh04fES",
+    "tags": [
+      "Current Affairs",
+      "RBI Grade B",
+      "Reports",
+      "Schemes",
+      "Banking",
+      "Economy"
+    ],
+    "topicKeywords": [
+      "current affairs",
+      "rbi and banking updates",
+      "financial sector and regulators",
+      "government schemes and policies",
+      "economy and official data",
+      "reports and indices",
+      "international economy",
+      "agriculture and rural economy",
+      "social sector and human development",
+      "environment and science technology",
+      "awards appointments sports and miscellany",
+      "general awareness and financial sector"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "2026 CURRENT-AFFAIRS ARCHIVE. The playlist title and exam targeting are verified. It is a dynamic year archive, not a single complete static lecture; confirm each month is present and revise the latest updates close to the exam."
+  },
+  {
+    "id": "XkwluDSeEHo",
+    "title": "Current Affairs Today — 25–26 December 2026 Revision",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Adda247 · Ashish Gautam",
+    "duration": "Daily revision session",
+    "description": "Daily current-affairs revision covering the 25–26 December 2026 period.",
+    "sourceUrl": "https://www.youtube.com/watch?v=XkwluDSeEHo",
+    "tags": [
+      "Current Affairs",
+      "RBI Grade B",
+      "December 2026"
+    ],
+    "topicKeywords": [
+      "current affairs",
+      "rbi and banking updates",
+      "financial sector and regulators",
+      "government schemes and policies",
+      "economy and official data",
+      "reports and indices",
+      "international economy",
+      "agriculture and rural economy",
+      "social sector and human development",
+      "environment and science technology",
+      "awards appointments sports and miscellany",
+      "books sports and important days"
+    ],
+    "language": "Hindi",
+    "videoType": "current-update",
+    "coverage": "25–26 DECEMBER 2026 DAILY REVISION ONLY. Use for those dates; not a substitute for the full monthly archive or official source verification."
+  },
+  {
+    "id": "Uj6erO0ZOI0",
+    "title": "RBI Grade B 2026 ESI — Poverty | Theory, MCQs and Descriptive",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Oliveboard · Regulatory Bodies Examinations",
+    "duration": "Topic session",
+    "description": "RBI Grade B Phase II special session on Poverty, combining theory, MCQs and descriptive-answer practice.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Uj6erO0ZOI0",
+    "tags": [
+      "ESI",
+      "poverty",
+      "poverty measurement",
+      "MCQ",
+      "descriptive"
+    ],
+    "topicKeywords": [
+      "poverty and employment",
+      "poverty measurement",
+      "poverty alleviation",
+      "poverty in india",
+      "social protection"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "POVERTY THEORY + PRACTICE. The title confirms a dedicated poverty session with theory, MCQs and descriptive practice. Verify poverty-line methods, multidimensional poverty, current estimates and each major poverty-alleviation programme."
+  },
+  {
+    "id": "savF0AmyjFU",
+    "title": "RBI Guidance on Responsible Adoption of AI in the Financial Sector — 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B / Finance Current Affairs",
+    "duration": "Current-affairs lesson",
+    "description": "Finance current-affairs session discussing RBI's 2026 Guidance on Responsible Adoption of Artificial Intelligence in the Financial Sector.",
+    "sourceUrl": "https://www.youtube.com/watch?v=savF0AmyjFU",
+    "tags": [
+      "Current Affairs",
+      "AI",
+      "RBI",
+      "Financial Sector"
+    ],
+    "topicKeywords": [
+      "environment and science technology",
+      "digital public infrastructure",
+      "artificial intelligence",
+      "technology policy",
+      "financial system developments",
+      "it in banking and finance"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "SPECIFIC RBI AI GUIDANCE UPDATE (2026). Covers the named regulatory development; it does not cover all science/technology, climate, energy or biodiversity current affairs."
+  },
 ];
 
 
