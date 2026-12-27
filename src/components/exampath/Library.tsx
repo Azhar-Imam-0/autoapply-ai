@@ -359,6 +359,9 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       { id: "6rkQcHJM9oY", title: "RBI Grade B English solved PYQs", coverage: "English previous-year questions across multiple recent cycles.", year: "2021–2024", publisher: "EduTap" },
     ],
     "nabard-grade-a": [
+      { id: "FA7MOGIZlX0", title: "NABARD Grade A 2017 solved paper — ARD", coverage: "Agriculture and Rural Development questions from the 2017 examination, with explanations.", year: "2017", publisher: "Agriculture & GK" },
+      { id: "zkxwuynPhGA", title: "NABARD Grade A 2019 solved paper — ARD", coverage: "Agriculture and Rural Development questions from the 2019 examination, with explanations.", year: "2019", publisher: "Agriculture & GK" },
+      { id: "MchH8x_1E6s", title: "NABARD Grade A 2020 Quant previous-year paper", coverage: "Quantitative Aptitude paper-solving session for the 2020 cycle.", year: "2020", publisher: "EduTap" },
       { id: "GLYKfVomaQw", title: "NABARD Grade A Phase I complete PYQ solution", coverage: "Complete Phase I previous-paper solution; check the video description for the included paper years.", year: "2023 & 2024", publisher: "EduTap" },
       { id: "KDUTQp-65RY", title: "NABARD Grade A Phase II complete PYQ solution", coverage: "Phase II previous-paper walkthrough covering the paper and subject sections.", year: "2023 & 2024", publisher: "EduTap" },
       { id: "TuIluf2a6VI", title: "NABARD Grade A ESI solved previous-year paper", coverage: "ESI Phase I previous-year questions with solutions.", year: "2023", publisher: "EduTap" },
@@ -367,6 +370,8 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       { id: "bIhmV8C3b4k", title: "NABARD Grade A Decision Making solved PYQ", coverage: "Decision Making Phase I paper solution.", year: "2024", publisher: "EduTap" },
     ],
     "sebi-grade-a": [
+      { id: "gmBpQgn7DG4", title: "SEBI Grade A previous-year paper — full session", coverage: "Previous-year paper walkthrough; confirm phase and stream details from the video before using it as a full-paper solution.", year: "Earlier cycle", publisher: "ixamBee" },
+      { id: "T__CpwTb_f4", title: "SEBI Grade A Phase I Paper 2 — all 50 General questions", coverage: "All 50 memory-based General stream Paper 2 questions with full solutions.", year: "2022", publisher: "ixamBee" },
       { id: "iG4fcsomoBA", title: "SEBI Grade A 2022 Phase I Paper 1 & 2 solved", coverage: "Timestamped full session covering Quant, Reasoning, English and Paper 2 subjects including Finance, Company Law, Economics, Management, Commerce, Accounts and Costing.", year: "2022", publisher: "EduTap" },
       { id: "Kpdx_59CEBQ", title: "SEBI Grade A 2024 Phase I Paper 1 & 2 solved", coverage: "Timestamped full session covering Phase I Paper 1 and Paper 2 subject-wise solutions.", year: "2024", publisher: "EduTap" },
       { id: "MpGtaphUXac", title: "SEBI Grade A Phase II Paper 1 & 2 solved", coverage: "Previous-year Phase II Paper 1 and Paper 2 solution session.", year: "2022", publisher: "EduTap" },
