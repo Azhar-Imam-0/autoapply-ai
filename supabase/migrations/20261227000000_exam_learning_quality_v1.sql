@@ -84,7 +84,10 @@ alter table public.rbi_gk_questions
   add column if not exists difficulty_band text,
   add column if not exists marks numeric(5,2),
   add column if not exists negative_marks numeric(5,2),
-  add column if not exists answer_status text not null default 'verified';
+  add column if not exists answer_status text not null default 'needs_review';
+
+alter table public.rbi_gk_questions alter column provenance set default 'unclassified';
+update public.rbi_gk_questions set provenance='legacy_unverified', answer_status='needs_audit' where provenance='original_practice';
 
 create index if not exists idx_exam_syllabus_exam_phase on public.rbi_gk_syllabus_items(exam_code,phase,subject);
 create index if not exists idx_exam_questions_exam_style on public.rbi_gk_questions using gin(exam_codes);
