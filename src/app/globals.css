@@ -521,3 +521,20 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:10px;pa
 .ep-topic-group{display:grid;gap:12px}.ep-topic-subtopics{display:grid;gap:6px;padding-left:42px}.ep-topic-subtopics a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 11px;background:#f8faf8;border:1px solid #edf1ed;border-radius:7px;color:#2b6f4c;text-decoration:none;font-size:10px}.ep-topic-subtopics a:hover{border-color:#b8d9c3;background:#f1f8f2}.ep-audio-button{display:inline-flex;align-items:center;gap:7px;padding:9px 12px;border:1px solid #cfe3d4;border-radius:8px;background:#eff7f0;color:#176d4b;font-size:10px;font-weight:800;cursor:pointer}
 
 .ep-audio-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.ep-audio-button:disabled{opacity:.42;cursor:not-allowed;filter:grayscale(.35)}.ep-audio-controls .ep-inline-note{flex-basis:100%;margin:4px 0 0}
+
+/* ExamPath topic-first video collections */
+.ep-topic-video-library{max-width:1060px;margin:0 auto;display:grid;gap:9px}
+.ep-topic-video-row{display:flex;align-items:center;gap:13px;padding:14px 16px;background:#fff;border:1px solid #e4ebe5;border-radius:11px;text-decoration:none;transition:border-color .18s,box-shadow .18s}
+.ep-topic-video-row:hover{border-color:#a9cdb6;box-shadow:0 8px 20px #173d2a0b}
+.ep-topic-video-copy{min-width:0;display:grid;gap:4px;flex:1}
+.ep-topic-video-copy b{font-size:12px;color:#26382d}
+.ep-topic-video-copy small{font-size:9px;line-height:1.5;color:#849188}
+.ep-topic-video-copy em{font-size:9px;font-style:normal;font-weight:700;color:#27825a}
+.ep-topic-video-action{display:inline-flex;align-items:center;gap:4px;white-space:nowrap;color:#1d8056;font-size:10px;font-weight:800}
+.ep-topic-video-card>p{margin-bottom:15px}
+.ep-side-video{padding-top:13px;border-top:1px solid #edf1ed}
+.ep-video-order{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.ep-video-order span:first-child{font-size:9px;font-weight:800;color:#1d8056}
+.ep-video-order span:last-child{font-size:8px;font-weight:800;color:#69796f;background:#f0f5f1;border-radius:20px;padding:4px 7px}
+.ep-side-video .ep-official-link{font-size:9px}
+@media(max-width:680px){.ep-topic-video-row{align-items:flex-start}.ep-topic-video-action{font-size:9px}.ep-topic-video-copy small{font-size:9px}}
