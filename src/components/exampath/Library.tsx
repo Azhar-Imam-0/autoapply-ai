@@ -5,7 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, ChevronRight, ExternalLink, FileText, Folder, Video } from "lucide-react";
 import { createSupabaseBrowserClient } from "@/lib/supabase";
 import AudioControls from "@/components/exampath/AudioControls";
-import { getExam, slugify, videosForExam } from "@/lib/exampath-content";
+import { getExam, slugify, videosForExam, videosForTopic } from "@/lib/exampath-content";
 
 type SyllabusItem = {
   id: string;
@@ -207,7 +207,7 @@ export function TopicMaterialPage({ examSlug, topicId }: { examSlug: string; top
     })();
     return () => { alive = false; };
   }, [supabase, exam, topicId]);
-  const videos = videosForExam(examSlug);
+  const videos = topic ? videosForTopic(examSlug, topic) : [];
   if (!exam) return <PageShell examSlug={examSlug} current="Topic"><h1>Exam not found</h1></PageShell>;
   return <PageShell examSlug={examSlug} current={topic?.topic || "Topic"}>
     <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · {topic?.subject || "SYLLABUS"}</span><h1>{topic?.topic || (loading ? "Loading topic…" : "Topic not found")}</h1>{topic?.subtopic && <p>{topic.subtopic}</p>}</section>
