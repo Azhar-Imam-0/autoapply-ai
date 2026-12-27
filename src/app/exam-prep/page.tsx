@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { BookOpen, ChevronRight, ExternalLink, GraduationCap, Landmark, ShieldCheck } from "lucide-react";
-import { EXAMS, OFFICIAL_VIDEOS } from "@/lib/exampath-content";
+import { EXAMS, videosForHome } from "@/lib/exampath-content";
 
 function VideoEmbed({ id, title }: { id: string; title: string }) {
   return <div className="ep-video-frame"><iframe src={`https://www.youtube-nocookie.com/embed/${id}?rel=0`} title={title} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div>;
@@ -11,7 +11,7 @@ function VideoEmbed({ id, title }: { id: string; title: string }) {
 
 export default function ExamPreparationHome() {
   const [filter, setFilter] = useState("all");
-  const videos = OFFICIAL_VIDEOS.filter((video) => filter === "all" || video.examSlugs.some((slug) => slug.startsWith(filter)));
+  const videos = videosForHome().filter((video) => filter === "all" || video.examSlugs.some((slug) => slug.startsWith(filter)));
   return <main className="ep-home">
     <header className="ep-home-top"><Link href="/exam-prep" className="ep-library-brand"><span className="ep-mark">E</span><span>ExamPath<small>FREE EXAM LIBRARY</small></span></Link><a href="https://www.rbi.org.in/" target="_blank" rel="noreferrer" className="ep-official-link">Official exam sources <ExternalLink size={13}/></a></header>
     <section className="ep-home-hero"><div><span className="ep-eyebrow"><ShieldCheck size={13}/> FREE STUDY LIBRARY</span><h1>Choose your exam.<br/><em>Study one topic at a time.</em></h1><p>Everything is arranged in simple folders — syllabus, subjects, topics, notes and videos. No crowded dashboard.</p></div><div className="ep-hero-symbol"><GraduationCap size={52}/></div></section>
