@@ -3,18 +3,30 @@ import type { EmailOtpType } from "@supabase/supabase-js";
 import { cookies } from "next/headers";
 import { NextResponse } from "next/server";
 
+function safeReturnPath(value: string | null) {
+  return value && value.startsWith("/") && !value.startsWith("//") ? value : "/";
+}
+
 export async function GET(request: Request) {
   const requestUrl = new URL(request.url);
   const code = requestUrl.searchParams.get("code");
   const tokenHash = requestUrl.searchParams.get("token_hash");
   const type = requestUrl.searchParams.get("type") as EmailOtpType | null;
+  const nextPath = safeReturnPath(requestUrl.searchParams.get("next"));
   const origin = requestUrl.origin;
+
+  const loginWithError = (error: string) => {
+    const loginUrl = new URL("/login", origin);
+    loginUrl.searchParams.set("error", error);
+    loginUrl.searchParams.set("next", nextPath);
+    return NextResponse.redirect(loginUrl);
+  };
 
   const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const supabaseKey = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
 
   if (!supabaseUrl || !supabaseKey) {
-    return NextResponse.redirect(new URL("/login?error=auth_not_configured", origin));
+    return loginWithError("auth_not_configured");
   }
 
   const cookieStore = cookies();
@@ -33,26 +45,13 @@ export async function GET(request: Request) {
 
   if (code) {
     const { error } = await supabase.auth.exchangeCodeForSession(code);
-    if (!error) {
-      return NextResponse.redirect(new URL("/", origin));
-    }
-    return NextResponse.redirect(
-      new URL(`/login?error=${encodeURIComponent(error.message)}`, origin)
-    );
+    return error ? loginWithError(error.message) : NextResponse.redirect(new URL(nextPath, origin));
   }
 
   if (tokenHash && type) {
-    const { error } = await supabase.auth.verifyOtp({
-      token_hash: tokenHash,
-      type,
-    });
-    if (!error) {
-      return NextResponse.redirect(new URL("/", origin));
-    }
-    return NextResponse.redirect(
-      new URL(`/login?error=${encodeURIComponent(error.message)}`, origin)
-    );
+    const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type });
+    return error ? loginWithError(error.message) : NextResponse.redirect(new URL(nextPath, origin));
   }
 
-  return NextResponse.redirect(new URL("/login?error=invalid_callback", origin));
+  return loginWithError("invalid_callback");
 }
