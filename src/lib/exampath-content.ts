@@ -686,7 +686,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "Hindi",
     videoType: "concept",
     coverage: "LONG-FORM OVERVIEW, NOT A GUARANTEE OF FULL DETAIL. The chapters explicitly include PPP (04:07:37), alternative finance (04:18:13), financial inclusion (04:28:59), corporate governance (04:44:36), risk management (04:57:04), IT (05:12:59), Basel (05:29:09), derivatives (05:37:23) and accounting/ratios (05:58:20). Use it as a broad lecture; each chapter still needs subtopic-level checking and supplementary detailed lessons where any concept, calculation, regulation or current update is missing."
-  },\n
+  },
+
   {
     id: "qxhmDlTCbYM",
     title: "NABARD Grade A ARD — 12-Hour Chaptered Complete Revision Course",
