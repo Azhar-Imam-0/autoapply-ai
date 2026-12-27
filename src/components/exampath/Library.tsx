@@ -97,7 +97,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       </Link>
       {(examSlug === "rbi-grade-b" || examSlug === "nabard-grade-a" || examSlug === "sebi-grade-a") && <Link href={`/exam-prep/${examSlug}/pyqs`} className="ep-folder-card">
         <span className="ep-folder-icon"><ClipboardList size={23}/></span>
-        <span className="ep-folder-copy"><b>Previous Year Papers & Solutions</b><small>Year-wise papers, answer keys and detailed explanations</small><em>2016–2026 archive · verification in progress</em></span><ChevronRight size={18}/>
+        <span className="ep-folder-copy"><b>Previous Year Papers & Solutions</b><small>Year-wise papers, answer keys and detailed explanations</small><em>2017–2026 archive · verification in progress</em></span><ChevronRight size={18}/>
       </Link>}
       <Link href={`/exam-prep/${examSlug}/videos`} className="ep-folder-card">
         <span className="ep-folder-icon"><Video size={23}/></span>
@@ -312,7 +312,7 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
     supabase.from("rbi_gk_questions")
       .select("id,question,options,correct_option,explanation,why_others_wrong,source_url,source_reference,exam_year,paper_code,provenance,answer_status")
       .contains("exam_codes", [exam.code])
-      .gte("exam_year", 2016)
+      .gte("exam_year", 2017)
       .order("exam_year", { ascending: false })
       .then(({ data, error }) => {
         if (!alive) return;
@@ -342,7 +342,7 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
     </section>
     <article className="ep-material-card ep-pyq-guidance">
       <span className="ep-eyebrow">ARCHIVE COVERAGE</span>
-      <h2>2016–2026</h2>
+      <h2>2017–2026</h2>
       <p>We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions.</p>
       <p><b>Important:</b> Memory-based questions will be clearly labelled. They will not be presented as official papers.</p>
     </article>
@@ -361,7 +361,7 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
               <p><b>Answer:</b> {item.correct_option === null ? "See explanation" : String.fromCharCode(65 + item.correct_option)}</p>
               {item.explanation && <p>{item.explanation}</p>}
               {item.why_others_wrong && <p>{item.why_others_wrong}</p>}
-              {(item.source_url || item.source_reference) && <a href={item.source_url || item.source_reference || "#"} target="_blank" rel="noreferrer" className="ep-official-link">Paper/source reference <ExternalLink size={13}/></a>}
+              {item.source_url && <a href={item.source_url} target="_blank" rel="noreferrer" className="ep-official-link">Open paper/source <ExternalLink size={13}/></a>}{item.source_reference && <p>Source reference: {item.source_reference}</p>}
             </div>)}
           </details>)}
         </article>;
@@ -369,7 +369,7 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
     </div> : <article className="ep-material-card">
       <span className="ep-eyebrow">PAPER COLLECTION IN PROGRESS</span>
       <h2>No verified previous-year paper solutions published yet</h2>
-      <p>The database currently does not contain authenticated 2016–2026 past-paper records for {exam.name}. I have kept unverified and newly generated practice questions out of this archive so they are not mistaken for actual PYQs.</p>
+      <p>The database currently does not contain authenticated 2017–2026 past-paper records for {exam.name}. I have kept unverified and newly generated practice questions out of this archive so they are not mistaken for actual PYQs.</p>
       <p>When papers are added, they will appear here year-wise with paper/phase, source reference, answer key and detailed solution.</p>
     </article>}
     <p className="ep-video-disclaimer">Only source-attributed, answer-checked questions appear in this archive. Original practice sets remain separate.</p>
