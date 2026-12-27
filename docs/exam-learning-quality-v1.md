@@ -3,10 +3,10 @@
 ## Goal
 Build a source-grounded, exam-specific learning system for RBI Grade B, SEBI Grade A and NABARD Grade A. Never turn an RSS headline into a full lesson without syllabus relevance, context, source verification and assessment.
 
-## Exam-specific pattern snapshots
-- RBI Grade B 2026: Phase I objective; Phase II ESI and General Finance & Management each combine objective and typed descriptive sections; English is descriptive. Always re-check the live notification and information handout for the target cycle.
-- SEBI Grade A: use the latest detailed notification as authority. The December 2026 advance intimation confirms the streams and two-paper phases but explicitly defers exact marks, timings and syllabus details to the detailed advertisement. Until that detailed 2026 advertisement is published, label the 2025 pattern as a reference, not as the 2026 confirmed pattern.
-- NABARD Grade A 2025 is the latest detailed recruitment advertisement I verified directly on NABARD's official website in this research pass. Its RDBS prelims separates qualifying aptitude tests from merit tests in GA, ESI and ARD; Generalist mains includes descriptive English and ESI/ARD objective plus descriptive components. Do not label an unverified 2026 pattern as official until the detailed 2026 notification is found.
+## Exam-specific pattern snapshots (checked 27 December 2026)
+- RBI Grade B 2026: Phase I is objective (GA, English, Quant and Reasoning; 200 marks / 120 minutes). Phase II includes ESI, English writing skills, and General Finance & Management. ESI and Finance & Management each combine objective and typed descriptive components. The official RBI notification and information handout remain controlling.
+- SEBI Grade A 2026: the official advance intimation dated 23 December 2026 confirms the streams but explicitly says the detailed advertisement is due on 29 January 2027. The exact 2026 marks, timings and syllabus are therefore not yet confirmed. The UI labels the 2025 detailed pattern only as a previous-cycle reference.
+- NABARD Grade A 2026-27: the detailed advertisement (Advertisement No. 06/Grade A/2026-27) is available. For RDBS/Rajbhasha, Phase I has 200 questions / 200 marks / 120 minutes, with qualifying aptitude and merit sections (GA, ESI and ARD). Generalist mains has descriptive English and ESI/ARD objective plus descriptive components. The official 2026-27 advertisement is the current authority; specialist streams require separate syllabus mapping.
 
 ## Question style taxonomy
 Canonical question_style codes: single_correct, multiple_statement, assertion_reason, match_following, chronology, incorrect_pair, application_caselet, data_interpretation, numerical, descriptive_short, descriptive_long, essay, precis, comprehension.
@@ -59,10 +59,14 @@ Otherwise keep it in review/draft. Never auto-publish unreviewed feed summaries.
 - exam_lesson_sections: ordered lesson blocks and question checkpoints.
 - Additive exam mapping and provenance fields on existing lessons, questions and syllabus items.
 
-## Initial syllabus coverage seeded
-- SEBI Grade A General stream: securities-market awareness plus Commerce/Accountancy, Management, Finance, Costing, Companies Act and Economics.
-- NABARD Grade A Generalist: GA, ESI and ARD foundations.
-- Existing RBI Grade B ESI and Finance & Management syllabus remains intact and is tagged to RBI Grade B.
+## Syllabus coverage currently mapped
+- RBI Grade B: 78 mapped syllabus entries across the existing foundation topics plus ESI and General Finance & Management additions.
+- SEBI Grade A General stream: 17 mapped entries covering securities-market awareness plus Commerce/Accountancy, Management, Finance, Costing, Companies Act and Economics. The 2026 detailed syllabus remains pending.
+- NABARD Grade A Generalist: 21 mapped entries across GA, ESI and ARD foundations, expanded for the 2026-27 cycle. Specialist disciplines are not yet complete.
 
-## Current limitations / next implementation
-The database schema and initial taxonomy are in place. The frontend still needs to consume exam_code, question_style and ordered lesson sections. The existing RSS refresh function still needs a controlled rewrite to classify before insertion and to keep unreviewed items out of the published feed. Existing legacy questions require a provenance audit before being displayed as PYQs. Full syllabus completion must be checked against each current detailed notification and stream.
+## Implementation status and remaining work
+- The exam-specific /exam-prep interface now reads the exam catalogue, syllabus, question-style taxonomy, lessons, sections and verified questions. It includes phase/paper pattern summaries, syllabus search, lesson checkpoints, audio playback and descriptive answer drafting.
+- Three source-checked foundation lessons have been seeded (RBI, SEBI and NABARD), with two original-practice questions each and ordered lesson sections. These are examples of the content standard, not a claim that the full course is complete.
+- Unreviewed current-affairs briefs are archived from the published feed. The revised RSS pipeline classifies for syllabus relevance, excludes routine administrative/individual orders and stores new briefs as drafts requiring human verification; it no longer auto-publishes them.
+- Legacy question rows are explicitly marked unverified until their provenance and answer keys are audited.
+- Remaining work: finish the full official syllabus mapping (including all SEBI 2026 details after publication and NABARD specialist streams), build out chapter-by-chapter lessons and multi-style question banks, audit old questions, and add a human review workflow for current-affairs drafts. Coaching providers are secondary pedagogical references only; official notifications and primary publications override them.
