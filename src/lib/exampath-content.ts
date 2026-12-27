@@ -3721,6 +3721,256 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "foundation",
     "coverage": "READING COMPREHENSION PLAYLIST. Focused on RC; pair with grammar, sentence correction, vocabulary and cloze-test resources for the full Phase I English syllabus."
   },
+  {
+    "id": "PL2cFluBYj3_YqeIAYrUuiqAQ3K-IZUR8t",
+    "title": "Complete Indian Polity — Topic-wise Course",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Indian Polity video course",
+    "duration": "Multi-lesson playlist",
+    "description": "Complete Indian polity playlist with lessons on constitutional institutions including Governor and Prime Minister/Council of Ministers.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PL2cFluBYj3_YqeIAYrUuiqAQ3K-IZUR8t",
+    "tags": [
+      "Polity",
+      "President",
+      "Parliament",
+      "Prime Minister",
+      "Governor",
+      "state legislature"
+    ],
+    "topicKeywords": [
+      "union and state institutions",
+      "president",
+      "parliament",
+      "prime minister",
+      "council of ministers",
+      "governor",
+      "state legislature",
+      "constitutional framework"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "POLITY COURSE PLAYLIST. Search index confirms lessons on Governor and Prime Minister/Council of Ministers. Use alongside the Preamble and constitutional-bodies lessons; verify Parliament, President, state legislature and constitutional articles lesson by lesson."
+  },
+  {
+    "id": "PLpa6haDcbTK_G7I2rr1Zi5hBuvtr5OC56",
+    "title": "Complete Medieval Indian History — Early Medieval to Mughal Decline",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Medieval History course",
+    "duration": "Multi-lesson playlist",
+    "description": "Playlist description states coverage from the early medieval period through the decline of the Mughal Empire.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLpa6haDcbTK_G7I2rr1Zi5hBuvtr5OC56",
+    "tags": [
+      "History",
+      "Medieval India",
+      "Delhi Sultanate",
+      "Mughal Empire",
+      "culture"
+    ],
+    "topicKeywords": [
+      "ancient and medieval india",
+      "medieval india",
+      "delhi sultanate",
+      "mughal empire",
+      "architecture",
+      "cultural developments",
+      "literature"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "MEDIEVAL HISTORY COURSE. Playlist description claims coverage from early medieval India to Mughal decline. Pair with the ancient-history playlist and verify dynasties, Bhakti/Sufi movements, regional kingdoms, literature and architecture."
+  },
+  {
+    "id": "pyty8xvT0XE",
+    "title": "Seating Arrangement — RBI Grade B 2027 Reasoning Concept and Practice",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B Reasoning free class",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B 2027 reasoning session focused on seating-arrangement concepts and exam practice.",
+    "sourceUrl": "https://www.youtube.com/watch?v=pyty8xvT0XE",
+    "tags": [
+      "Reasoning",
+      "seating arrangement",
+      "puzzles"
+    ],
+    "topicKeywords": [
+      "reasoning ability",
+      "seating arrangements",
+      "puzzles",
+      "logical reasoning"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "SEATING ARRANGEMENT. Dedicated RBI Grade B class. Supplement with circular/linear/floor-based arrangements, multi-variable puzzles, syllogism, inequalities, coding-decoding, input-output and blood relations."
+  },
+  {
+    "id": "P6jWngyL5EA",
+    "title": "Sentence Errors — Detailed English Grammar Analysis for Bank Exams",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Tarun Grover · English Prep",
+    "duration": "Topic lesson",
+    "description": "Detailed analysis of sentence errors and grammar for bank exams including RBI.",
+    "sourceUrl": "https://www.youtube.com/watch?v=P6jWngyL5EA",
+    "tags": [
+      "English",
+      "grammar",
+      "sentence correction",
+      "error spotting"
+    ],
+    "topicKeywords": [
+      "english language skills",
+      "grammar",
+      "sentence correction",
+      "error spotting",
+      "vocabulary"
+    ],
+    "language": "Hindi",
+    "videoType": "concept",
+    "coverage": "SENTENCE ERROR / GRAMMAR CONCEPT LESSON. Use for grammar and error detection; supplement with vocabulary, cloze, para-jumbles and reading comprehension."
+  },
+  {
+    "id": "Xtn1MnXeN6w",
+    "title": "RBI Monetary Policy — Transmission Mechanism with Real Data",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B DEPR lecture",
+    "duration": "Topic lesson",
+    "description": "Explains how RBI policy rates affect credit, inflation and growth, including monetary-policy transmission and reforms.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Xtn1MnXeN6w",
+    "tags": [
+      "ESI",
+      "Finance",
+      "monetary policy",
+      "transmission"
+    ],
+    "topicKeywords": [
+      "monetary and fiscal policy since 1991",
+      "monetary policy",
+      "policy transmission",
+      "repo rate",
+      "inflation targeting",
+      "financial system developments"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "MONETARY POLICY AND TRANSMISSION. Description confirms repo-rate transmission to credit, inflation and growth, with MPC and SDF context. Pair with the 1991-onward policy history and fiscal-policy lessons; this video does not teach fiscal policy."
+  },
+  {
+    "id": "Bqyek4dnycM",
+    "title": "Role and Functions of the Reserve Bank of India",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "NCFE India",
+    "duration": "Topic lesson",
+    "description": "Explains RBI's monetary authority, currency issuance, banker and debt-manager roles, financial stability and developmental functions.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Bqyek4dnycM",
+    "tags": [
+      "ESI",
+      "Finance",
+      "RBI",
+      "developmental role"
+    ],
+    "topicKeywords": [
+      "role of banks and rbi in development",
+      "rbi structure and functions",
+      "developmental role of rbi",
+      "financial inclusion",
+      "rural credit",
+      "banking regulation"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "RBI FUNCTIONS AND DEVELOPMENTAL ROLE. Description confirms monetary authority, currency, banker/debt manager, financial stability and developmental role. Supplement with banks' role in credit creation, priority-sector lending, rural credit and financial inclusion."
+  },
+  {
+    "id": "sFvlFlAICNo",
+    "title": "7 C's of Effective Communication — Business Communication",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Business Communication lesson",
+    "duration": "Topic lesson",
+    "description": "Explains the 7 Cs of effective professional communication.",
+    "sourceUrl": "https://www.youtube.com/watch?v=sFvlFlAICNo",
+    "tags": [
+      "Management",
+      "communication",
+      "7 Cs"
+    ],
+    "topicKeywords": [
+      "communication",
+      "communication process",
+      "barriers to communication",
+      "oral and written communication",
+      "verbal and non verbal communication"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "EFFECTIVE COMMUNICATION PRINCIPLES. Covers the 7 Cs. Supplement with communication process, formal/informal channels, upward/downward/lateral directions, verbal/non-verbal modes, barriers and IT-mediated communication."
+  },
+  {
+    "id": "PLhOV35q-2SSi65WQ9AIULrbAYGU67fm_8",
+    "title": "Government Schemes — RBI Grade B and NABARD Grade A 2026",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Prakash Sir · Regulatory Exams",
+    "duration": "Multi-lesson playlist",
+    "description": "Dedicated government-schemes playlist for RBI Grade B and NABARD Grade A 2026 preparation.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLhOV35q-2SSi65WQ9AIULrbAYGU67fm_8",
+    "tags": [
+      "Current Affairs",
+      "government schemes",
+      "ministries",
+      "beneficiaries"
+    ],
+    "topicKeywords": [
+      "government schemes and policies",
+      "central government schemes",
+      "government schemes",
+      "scheme ministry",
+      "beneficiaries",
+      "funding"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "GOVERNMENT SCHEMES CURRENT-AFFAIRS PLAYLIST. Exam-specific 2026 playlist. Scheme facts change: verify each ministry, eligibility, funding and latest guidelines from official ministry sources."
+  },
+  {
+    "id": "ngbN7C73ZjE",
+    "title": "March 2026 Finance Current Affairs and RBI Notifications",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Grade B finance current-affairs session",
+    "duration": "Monthly current-affairs session",
+    "description": "Monthly finance current affairs and RBI notifications, circulars and press releases for RBI Grade B.",
+    "sourceUrl": "https://www.youtube.com/watch?v=ngbN7C73ZjE",
+    "tags": [
+      "Current Affairs",
+      "RBI notifications",
+      "finance",
+      "monthly revision"
+    ],
+    "topicKeywords": [
+      "financial system developments",
+      "rbi notifications",
+      "reports and indices",
+      "finance current affairs"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "MARCH 2026 FINANCE CURRENT AFFAIRS ONLY. Historical monthly revision. Do not use as current coverage after March 2026; check the latest RBI notifications and monthly archive."
+  },
 ];
 
 
