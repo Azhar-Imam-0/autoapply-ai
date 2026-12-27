@@ -70,3 +70,12 @@ Otherwise keep it in review/draft. Never auto-publish unreviewed feed summaries.
 - Unreviewed current-affairs briefs are archived from the published feed. The revised RSS pipeline classifies for syllabus relevance, excludes routine administrative/individual orders and stores new briefs as drafts requiring human verification; it no longer auto-publishes them.
 - Legacy question rows are explicitly marked unverified until their provenance and answer keys are audited.
 - Remaining work: finish the full official syllabus mapping (including all SEBI 2026 details after publication and NABARD specialist streams), build out chapter-by-chapter lessons and multi-style question banks, audit old questions, and add a human review workflow for current-affairs drafts. Coaching providers are secondary pedagogical references only; official notifications and primary publications override them.
+
+## Exam-first application shell (December 2026)
+- The root route now opens the exam-preparation centre.
+- The previous complete job workspace is preserved at `/jobs`; the exam centre exposes one `Job information` link to that route.
+- The active exam selector now contains NABARD Grade A, SEBI Grade A, RBI Grade A (General, CSG Cadre) and RBI Grade B.
+- RBI Grade A is mapped against RBI's PY 2026 General CSG Cadre notification (Advt. RBISB/DA/03/2026-27). The official notice specifies the broad test areas; the expanded chapter-level list is labelled as a preparation navigation map, not an official verbatim chapter list.
+- Every syllabus row has a topic-specific YouTube search link. Every displayed practice question has a question-specific video-explanation search link. These are targeted search-result links, not claims that a specific video has been editorially reviewed.
+- RBI Grade A PY 2026 syllabus map is stored with six official broad areas plus 22 chapter-level navigation entries. Its CBT Paper I/Paper II timings and marks are shown from official Appendix II; group activities and interview are separately displayed.
+- The job workspace is no longer part of the main navigation. It is accessible only through the single `Job information` entry in the exam-prep header.
