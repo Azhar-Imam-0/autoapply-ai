@@ -129,8 +129,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     topicKeywords: ["rbi structure and functions", "history ownership organisation departments central board local boards"],
     publishedAt: "2025-01-09",
     language: "Hindi",
-    videoType: "foundation",
-    coverage: "RBI's role, functions, currency issuance, government banking, financial supervision and foreign-exchange management.",
+    videoType: "concept",
+    coverage: "RBI FUNCTIONS CONCEPT LESSON. Covers monetary policy, currency issuance, government banking, supervision, forex and developmental roles. Supplement with RBI history, ownership, organisation, central board and local boards.",
   },
   {
     id: "N7qMYdV07u0",
