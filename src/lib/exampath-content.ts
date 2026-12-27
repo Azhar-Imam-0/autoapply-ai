@@ -3015,6 +3015,166 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "concept",
     "coverage": "WORKPLACE ETHICS INTRODUCTION. Supplement with utilitarianism, rights/duties, justice/fairness, care ethics, virtue ethics, egoism, relativism and formal ethics programmes."
   },
+  {
+    "id": "Pff1KGQ5tG8",
+    "title": "Introduction to Financial Derivatives | RBI Grade B, NABARD and SEBI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "EduTap · Regulatory Bodies Examinations",
+    "duration": "Topic lesson",
+    "description": "Dedicated introductory lesson on financial derivatives for regulatory examinations.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Pff1KGQ5tG8",
+    "tags": [
+      "Finance",
+      "derivatives",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "risk management and derivatives",
+      "basics of derivatives",
+      "financial derivatives",
+      "forwards futures options swaps"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "DERIVATIVES INTRODUCTION. Use with the RBI Grade B derivatives lesson covering forwards, futures, options and swaps; check hedging, speculation, pricing and risks."
+  },
+  {
+    "id": "Y8nKxIfig5s",
+    "title": "Basics of Derivatives — Forwards, Futures, Options and Swaps | RBI Grade B Phase II",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Prisha Academy",
+    "duration": "Topic lesson",
+    "description": "Detailed explanation of derivative instruments for non-finance learners, covering forwards, futures, options and swaps.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Y8nKxIfig5s",
+    "tags": [
+      "Finance",
+      "derivatives",
+      "forwards",
+      "futures",
+      "options",
+      "swaps"
+    ],
+    "topicKeywords": [
+      "risk management and derivatives",
+      "basics of derivatives",
+      "forwards futures options swaps",
+      "hedging"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "DERIVATIVES INSTRUMENTS. Covers forwards, futures, options and swaps according to the title and description. Supplement with valuation, use cases, hedging and risk management."
+  },
+  {
+    "id": "kyWUziOQTqk",
+    "title": "Money Market — Lecture 2 | Instruments",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Finance lecture series",
+    "duration": "Topic lesson",
+    "description": "Money-market lecture discussing instruments including commercial paper, commercial bills, treasury bills and call/notice money.",
+    "sourceUrl": "https://www.youtube.com/watch?v=kyWUziOQTqk",
+    "tags": [
+      "Finance",
+      "money market",
+      "T-bills",
+      "commercial paper"
+    ],
+    "topicKeywords": [
+      "money market",
+      "financial markets and instruments",
+      "market structure and instruments",
+      "treasury bills",
+      "commercial paper",
+      "certificate of deposit"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "MONEY MARKET INSTRUMENTS. Indexed transcript references commercial paper, commercial bills, Treasury bills and call/notice money. Add CDs, repo, market participants, maturity and current RBI rules."
+  },
+  {
+    "id": "Lova6ySjnCA",
+    "title": "Accounting 2 — Balance Sheet | Old RBI Grade B Finance",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Turbo Series · RBI Grade B",
+    "duration": "Topic lesson",
+    "description": "RBI Grade B Finance accounting lesson focused on the balance sheet.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Lova6ySjnCA",
+    "tags": [
+      "Finance",
+      "accounting",
+      "balance sheet",
+      "financial statements"
+    ],
+    "topicKeywords": [
+      "accounting and financial statements",
+      "balance sheet",
+      "financial statements",
+      "assets liabilities equity"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "BALANCE SHEET LESSON. Pair with profit-and-loss, cash-flow and financial-ratio lessons; older course material should be checked against the current syllabus and accounting standards."
+  },
+  {
+    "id": "Y5Y6FkzdA4w",
+    "title": "Private and Social Cost-Benefit Analysis | RBI Grade B 2027 Finance",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "WishWise Classes",
+    "duration": "Topic lesson",
+    "description": "Unit 15 of the Complete Finance for RBI Grade B 2027 series, focused on private and social cost-benefit analysis.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Y5Y6FkzdA4w",
+    "tags": [
+      "Finance",
+      "project appraisal",
+      "cost benefit analysis",
+      "PPP"
+    ],
+    "topicKeywords": [
+      "public private partnerships and project appraisal",
+      "private and social cost benefit",
+      "project appraisal",
+      "cost benefit analysis"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "PRIVATE / SOCIAL COST-BENEFIT ANALYSIS. Dedicated unit lesson. Pair with the PPP framework, risk allocation and financing lessons for complete alternative-finance/project-appraisal coverage."
+  },
+  {
+    "id": "mUWKPlBj6QU",
+    "title": "RBI Monetary Policy — December 2026 | Repo Rate, GDP and Inflation",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Oliveboard · Regulatory Bodies Examinations",
+    "duration": "35-minute current-affairs lesson",
+    "description": "Analysis of the December 2026 RBI monetary-policy decision, including repo rate, GDP and inflation announcements.",
+    "sourceUrl": "https://www.youtube.com/watch?v=mUWKPlBj6QU",
+    "tags": [
+      "Finance Current Affairs",
+      "RBI monetary policy",
+      "repo rate",
+      "December 2026"
+    ],
+    "topicKeywords": [
+      "monetary policy",
+      "rbi and banking updates",
+      "repo rate",
+      "inflation targeting",
+      "policy rates"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "DECEMBER 2026 POLICY UPDATE ONLY. Use for current policy announcements; not a substitute for static monetary-policy concepts, instruments, transmission or MPC theory."
+  },
 ];
 
 
