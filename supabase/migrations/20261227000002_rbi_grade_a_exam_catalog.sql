@@ -1,0 +1,16 @@
+-- RBI Grade A (General, Combined Seniority Group Cadre) PY 2026
+-- Source: RBI official recruitment notice and Appendix II.
+insert into public.exam_catalog(exam_code,exam_name,recruiting_body,exam_level,active,current_pattern_year,official_homepage)
+values('RBI_GRADE_A','RBI Grade A Officer (General, CSG Cadre)','Reserve Bank of India','national',true,2026,'https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241')
+on conflict(exam_code) do update set exam_name=excluded.exam_name,recruiting_body=excluded.recruiting_body,active=true,current_pattern_year=excluded.current_pattern_year,official_homepage=excluded.official_homepage;
+insert into public.rbi_gk_syllabus_items(section,paper,subject,topic,subtopic,priority,source_basis,status,sort_order,exam_code,stream,phase,official_source_url)
+select v.section,v.paper,v.subject,v.topic,v.subtopic,v.priority,v.source_basis,'not_started',v.sort_order,'RBI_GRADE_A','General (CSG Cadre)',v.phase,'https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241'
+from (values
+('general_awareness','CBT Paper I','Reasoning','Reasoning ability','Logical reasoning, analytical reasoning, puzzles, seating arrangements, syllogisms, inequalities, coding-decoding, input-output and critical reasoning','core','Official notice specifies Reasoning; detailed topics are a preparation map, not a verbatim chapter list',701,'Phase I · CBT Paper I'),
+('general_awareness','CBT Paper I','Quantitative Aptitude','Quantitative aptitude','Arithmetic, percentages, ratio, averages, profit and loss, time-work, time-distance, number series and approximation','core','Official notice specifies Quantitative Aptitude; detailed topics are a preparation map',702,'Phase I · CBT Paper I'),
+('general_awareness','CBT Paper I','Data Analysis and Interpretation','Data analysis and interpretation','Tables, bar charts, line graphs, pie charts, caselet DI, mixed graphs, data sufficiency and basic statistics','core','Official notice specifies Quantitative Aptitude including Data Analysis and Interpretation',703,'Phase I · CBT Paper I'),
+('general_awareness','CBT Paper I','English Language','English language','Reading comprehension, vocabulary, grammar, sentence correction, para jumbles, cloze tests and verbal ability','core','Official notice specifies English Language; detailed topics are a preparation map',704,'Phase I · CBT Paper I'),
+('general_awareness','CBT Paper I','General Awareness','General awareness','Current affairs, Indian economy, banking and financial sector, RBI and regulatory updates, government policies, reports, indices and national/international developments','core','Official notice specifies General Awareness; detailed topics are a preparation map',705,'Phase I · CBT Paper I'),
+('stream_general','CBT Paper II','English Language (Descriptive)','Essay and précis writing','Two short essays and one précis; comprehension of a topic, structured argument, clarity, grammar, précis condensation and keyboard-based typing','core','Official Appendix II: descriptive English paper with two short essays and one précis',706,'Phase I · CBT Paper II')
+) as v(section,paper,subject,topic,subtopic,priority,source_basis,sort_order,phase)
+where not exists(select 1 from public.rbi_gk_syllabus_items x where x.exam_code='RBI_GRADE_A' and x.paper=v.paper and x.subject=v.subject and x.topic=v.topic);
