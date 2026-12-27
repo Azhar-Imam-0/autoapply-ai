@@ -599,15 +599,15 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     id: "PLBtFp6a9Py-f6PaaFs-nbrDiC6DW2ZePe",
     title: "RBI Grade B Management — Complete Syllabus Playlist",
     examSlugs: ["rbi-grade-b"],
-    publisher: "YouTube course playlist",
-    duration: "Multi-lesson playlist",
-    description: "Topic-wise management lessons covering management foundations, organisational behaviour and workplace themes. Follow the individual lessons in sequence.",
+    publisher: "Dr Amit Lal",
+    duration: "138 lectures · 26h 17m",
+    description: "RBI Grade B Management complete syllabus playlist by Dr Amit Lal. Independent playlist index confirms 138 sequential lectures totalling 26h 17m, including motivation, communication and many further management modules.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLBtFp6a9Py-f6PaaFs-nbrDiC6DW2ZePe",
     tags: ["management", "organisational behaviour", "RBI Grade B"],
     topicKeywords: ["management foundations", "organisational behaviour", "governance and ethics", "human resource management", "management principles", "motivation", "leadership", "communication", "ethics and corporate governance", "management thought and functions", "personality reinforcement and perception", "motivation theories", "leadership and emotional intelligence", "interpersonal relations and conflict", "organisational change and development", "ethics theories and workplace issues", "ethical principles and corporate governance"],
     language: "English",
     videoType: "foundation",
-    coverage: "Complete-syllabus playlist reference. Individual syllabus subtopics such as all motivation theories, leadership models, transactional analysis, Johari Window, change models and ethics frameworks must be checked against the lesson list before completion is claimed."
+    coverage: "138-LECTURE FULL MANAGEMENT COURSE. The indexed lesson list confirms 138 lectures and named units including McClelland motivation theory and Communication Process and its Elements. Use the individual lessons in order; the catalogue still distinguishes this course from topic-specific concept videos and PYQ practice."
   },
 
 
@@ -3170,6 +3170,42 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "language": "English",
     "videoType": "current-update",
     "coverage": "DECEMBER 2026 POLICY UPDATE ONLY. Use for current policy announcements; not a substitute for static monetary-policy concepts, instruments, transmission or MPC theory."
+  },
+  {
+    "id": "PLTwkWM97zyaMrqBSLAs2hBxO3CoI-etTU",
+    "title": "Management Lectures for RBI — Dr Amit Lal",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Dr Amit Lal",
+    "duration": "Multi-lesson playlist",
+    "description": "Management lectures for RBI Grade B. Indexed lesson titles include Communication and its Importance and Communication Process and its Elements.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLTwkWM97zyaMrqBSLAs2hBxO3CoI-etTU",
+    "tags": [
+      "Management",
+      "RBI Grade B",
+      "communication",
+      "corporate governance",
+      "motivation"
+    ],
+    "topicKeywords": [
+      "management foundations",
+      "management principles",
+      "communication",
+      "communication process and its elements",
+      "communication and its importance",
+      "communication channels",
+      "barriers to communication",
+      "human resource management",
+      "staffing",
+      "organisational behaviour",
+      "motivation theories",
+      "corporate governance",
+      "governance and ethics"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "MANAGEMENT COURSE PLAYLIST. Search-visible index confirms communication lessons and corporate-governance/management topics. Check the lesson list for each specific theory before considering any subtopic fully covered."
   },
 ];
 
