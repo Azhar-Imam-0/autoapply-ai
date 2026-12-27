@@ -24,6 +24,14 @@ export type OfficialVideo = {
   description: string;
   sourceUrl: string;
   tags: string[];
+  /** Only explicit syllabus terms belong here. Broad exam tags are not topic mappings. */
+  topicKeywords: string[];
+};
+
+export type TopicVideoTarget = {
+  subject?: string | null;
+  topic?: string | null;
+  subtopic?: string | null;
 };
 
 export const OFFICIAL_VIDEOS: OfficialVideo[] = [
@@ -36,6 +44,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "An RBI explainer on Know Your Customer and why it matters in banking.",
     sourceUrl: "https://www.rbi.org.in/",
     tags: ["rbi", "banking", "kyc", "financial inclusion", "central bank"],
+    topicKeywords: ["kyc", "know your customer"],
   },
   {
     id: "hHeqcl5N2ek",
@@ -46,16 +55,18 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "An official RBI explainer introducing India's central bank digital currency.",
     sourceUrl: "https://www.rbi.org.in/",
     tags: ["rbi", "central bank", "digital currency", "cbdc", "payments", "finance"],
+    topicKeywords: ["cbdc", "central bank digital currency", "digital rupee", "digital currency"],
   },
   {
     id: "vUyTeikO-wM",
     title: "Samajh Se Investing Simple",
-    examSlugs: ["sebi-grade-a", "rbi-grade-a", "rbi-grade-b"],
+    examSlugs: ["sebi-grade-a"],
     publisher: "SEBI Awareness · Verified",
     duration: "Official awareness video",
     description: "SEBI explains the importance of understanding financial products before investing.",
     sourceUrl: "https://investor.sebi.gov.in/",
     tags: ["sebi", "securities", "investment", "capital market", "bonds", "stocks", "finance"],
+    topicKeywords: ["investor awareness", "investment", "securities market", "capital market", "bonds", "stocks"],
   },
   {
     id: "QTDVI99qLoo",
@@ -66,6 +77,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "An introduction to NABARD's work and its role in rural prosperity.",
     sourceUrl: "https://www.nabard.org/",
     tags: ["nabard", "rural", "agriculture", "rural development", "rural credit", "fpo", "shg"],
+    topicKeywords: [],
   },
 ];
 
@@ -79,4 +91,24 @@ export function slugify(value: string) {
 
 export function videosForExam(slug: string) {
   return OFFICIAL_VIDEOS.filter((video) => video.examSlugs.includes(slug));
+}
+
+/** Returns only videos explicitly mapped to words in this syllabus entry. */
+export function videosForTopic(slug: string, topic: TopicVideoTarget) {
+  const topicText = [topic.subject, topic.topic, topic.subtopic]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+
+  if (!topicText) return [];
+
+  return OFFICIAL_VIDEOS.filter((video) =>
+    video.examSlugs.includes(slug) &&
+    video.topicKeywords.some((keyword) => {
+      const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      return normalizedKeyword.length > 0 && topicText.includes(normalizedKeyword);
+    })
+  );
 }
