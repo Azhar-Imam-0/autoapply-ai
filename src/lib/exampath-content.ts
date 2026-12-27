@@ -582,13 +582,13 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
 
 
   {
-    id: "PLbI9ZO9ICK9eN2V9QxGrdhwPOOUSLFkiz",
-    title: "RBI Grade B ESI — Complete Topic-Wise Course Playlist",
+    id: "PLbl9ZO9ICK9efAch_R_D50Mg6QLoQou1i",
+    title: "ESI and Finance for RBI/SEBI/NABARD | Rahul Sir",
     examSlugs: ["rbi-grade-b"],
     publisher: "CGBMentors",
     duration: "Multi-lesson playlist",
-    description: "Structured ESI course playlist. Use each lesson alongside the syllabus checklist; current Economic Survey, Budget, RBI and government data still require separate updates.",
-    sourceUrl: "https://www.youtube.com/playlist?list=PLbI9ZO9ICK9eN2V9QxGrdhwPOOUSLFkiz",
+    description: "CGBMentors multi-lesson ESI and Finance playlist for RBI Grade B, SEBI Grade A and NABARD Grade A. Use the individual lessons alongside the syllabus checklist; current Economic Survey, Budget, RBI and government data still require separate updates.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLbl9ZO9ICK9efAch_R_D50Mg6QLoQou1i",
     tags: ["ESI", "economic and social issues", "RBI Grade B", "full course"],
     topicKeywords: ["growth and development", "poverty and employment", "indian economic reforms", "external sector and globalisation", "demography and social structure", "social justice and human development", "health and education", "sustainable development", "measurement of national income", "fiscal policy and public finance", "globalisation and balance of payments", "international economic institutions", "social structure and inclusion", "measurement of growth", "poverty alleviation", "employment generation", "sustainable development and environment", "economic history of india", "industrial and labour policy", "monetary and fiscal policy since 1991", "economic survey and union budget", "indian money and financial markets", "role of banks and rbi in development", "public finance and political economy", "industrial development in india", "indian agriculture", "services sector in india", "opening up of the indian economy", "balance of payments", "export import policy", "multiculturalism and demographic trends", "urbanisation and migration", "gender issues and social justice"],
     language: "English",
@@ -596,13 +596,13 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Full-course playlist reference for ESI. Lesson-by-lesson subtopic verification is still required; do not treat current-affairs reports, schemes or official data as covered by this static playlist."
   },
   {
-    id: "PLBtFp6a9Pv-f6PaaFs-nbrDiC6DW2ZePe",
+    id: "PLBtFp6a9Py-f6PaaFs-nbrDiC6DW2ZePe",
     title: "RBI Grade B Management — Complete Syllabus Playlist",
     examSlugs: ["rbi-grade-b"],
     publisher: "YouTube course playlist",
     duration: "Multi-lesson playlist",
     description: "Topic-wise management lessons covering management foundations, organisational behaviour and workplace themes. Follow the individual lessons in sequence.",
-    sourceUrl: "https://www.youtube.com/playlist?list=PLBtFp6a9Pv-f6PaaFs-nbrDiC6DW2ZePe",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLBtFp6a9Py-f6PaaFs-nbrDiC6DW2ZePe",
     tags: ["management", "organisational behaviour", "RBI Grade B"],
     topicKeywords: ["management foundations", "organisational behaviour", "governance and ethics", "human resource management", "management principles", "motivation", "leadership", "communication", "ethics and corporate governance", "management thought and functions", "personality reinforcement and perception", "motivation theories", "leadership and emotional intelligence", "interpersonal relations and conflict", "organisational change and development", "ethics theories and workplace issues", "ethical principles and corporate governance"],
     language: "English",
@@ -612,13 +612,13 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
 
 
   {
-    id: "PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bkO3",
-    title: "Banking Awareness — 20-Hour Hindi Course Playlist",
+    id: "PLeer2UdZc4jtHxQ3uu95V-sxQrkEFKIke",
+    title: "Banking Awareness Complete Course for All Bank Exams | Oliveboard",
     examSlugs: ["rbi-grade-b"],
     publisher: "Oliveboard",
-    duration: "20+ hours · 22 lessons",
-    description: "Structured Hindi banking-awareness playlist covering banking history, banks and NBFCs, financial institutions and monetary policy.",
-    sourceUrl: "https://www.youtube.com/playlist?list=PL6Ks3-9S5i3BYGkHmTEWYSbSJHal4bkO3",
+    duration: "Multi-lesson playlist · legacy course",
+    description: "Oliveboard multi-lesson banking-awareness course. The playlist is an older foundation resource; verify all monetary-policy, RBI regulatory, payment-system and institutional details against current official sources.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLeer2UdZc4jtHxQ3uu95V-sxQrkEFKIke",
     tags: ["banking awareness", "RBI", "banking structure", "monetary policy"],
     topicKeywords: ["indian banking structure", "rbi structure and functions", "monetary policy", "banking regulation", "bank financial health", "banking products and services", "payment systems", "financial inclusion", "cooperative banks and rrbs", "nbfcs and specialised institutions", "structure and functions of financial institutions", "functions of rbi", "banking system and aifis", "non banking system", "digital payments", "financial inclusion concepts"],
     language: "Hindi",
