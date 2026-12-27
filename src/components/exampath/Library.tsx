@@ -102,11 +102,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
         <span className="ep-folder-icon"><FileText size={23}/></span>
         <span className="ep-folder-copy"><b>Official notifications</b><small>Recruitment updates and original documents</small><em>Open official source</em></span><ExternalLink size={17}/>
       </a>
-      <div className="ep-folder-card ep-folder-static">
-        <span className="ep-folder-icon"><BookOpen size={23}/></span>
-        <span className="ep-folder-copy"><b>Study materials</b><small>Beginner notes, lesson audio and practice</small><em>{lessonCount === null ? "Checking lessons…" : `${lessonCount} reviewed lessons`}</em></span>
-      </div>
-    </section>
+   </section>
     <section className="ep-next-step"><div><span className="ep-eyebrow">RECOMMENDED START</span><h2>Start with the syllabus</h2><p>Open a subject, choose a topic, then study its notes, audio and related videos.</p></div><Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-primary-link">Browse syllabus <ChevronRight size={16}/></Link></section>
   </PageShell>;
 }
@@ -168,7 +164,7 @@ export function SubjectTopicsPage({ examSlug, subjectSlug }: { examSlug: string;
   return <PageShell examSlug={examSlug} current={subject}>
     <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · SYLLABUS</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
     {error && <p className="ep-inline-note">Could not load topics: {error}</p>}
-    {loading ? <div className="ep-loading">Loading topics…</div> : topicGroups.length ? <div className="ep-topic-list">{topicGroups.map(([topic, rows]) => <article className="ep-topic-row" key={topic}><div className="ep-topic-main"><span className="ep-topic-number">{String(rows[0].sort_order || 1).padStart(2, "0")}</span><div><b>{topic}</b><small>{rows.map((row) => row.subtopic).filter(Boolean).join(" · ")}</small></div></div><div className="ep-topic-meta"><span>{rows[0].priority || "Syllabus topic"}</span><Link href={`/exam-prep/${examSlug}/topic/${rows[0].id}`}>Open topic <ChevronRight size={14}/></Link></div></article>)}</div> : <div className="ep-empty"><h2>Topics are being organised</h2><p>This subject does not have mapped topics yet.</p></div>}
+    {loading ? <div className="ep-loading">Loading topics…</div> : topicGroups.length ? <div className="ep-topic-list">{topicGroups.map(([topic, rows], index) => <article className="ep-topic-row ep-topic-group" key={topic}><div className="ep-topic-main"><span className="ep-topic-number">{String(index + 1).padStart(2, "0")}</span><div><b>{topic}</b><small>{rows.length} subtopic{rows.length === 1 ? "" : "s"}</small></div></div><div className="ep-topic-subtopics">{rows.map((row) => <Link key={row.id} href={`/exam-prep/${examSlug}/topic/${row.id}`}><span>{row.subtopic || "Open topic material"}</span><ChevronRight size={14}/></Link>)}</div></article>)}</div> : <div className="ep-empty"><h2>Topics are being organised</h2><p>This subject does not have mapped topics yet.</p></div>}
   </PageShell>;
 }
 
