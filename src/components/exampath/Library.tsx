@@ -1,0 +1,246 @@
+"use client";
+
+import Link from "next/link";
+import { useEffect, useMemo, useState } from "react";
+import { useRouter } from "next/navigation";
+import { ArrowLeft, BookOpen, ChevronRight, ClipboardList, ExternalLink, FileText, Folder, GraduationCap, PlayCircle, Video } from "lucide-react";
+import { createSupabaseBrowserClient } from "@/lib/supabase";
+import { getExam, slugify, videosForExam } from "@/lib/exampath-content";
+
+type SyllabusItem = {
+  id: string;
+  exam_code: string;
+  section: string;
+  paper: string;
+  subject: string;
+  topic: string;
+  subtopic: string;
+  priority: string;
+  status: string;
+  phase: string | null;
+  stream: string | null;
+  official_source_url: string | null;
+  sort_order: number;
+};
+
+type Lesson = {
+  id: string;
+  title: string;
+  summary: string;
+  section: string;
+  beginner_explanation: string | null;
+  background_context: string | null;
+  exam_relevance: string | null;
+  key_takeaways: string[] | null;
+  audio_script: string | null;
+  transcript: string | null;
+  source_name: string | null;
+  source_url: string | null;
+  estimated_minutes: number | null;
+  quality_status: string | null;
+  exam_codes: string[] | null;
+  syllabus_item_ids: string[] | null;
+};
+
+type LessonSection = { id: string; section_order: number; section_type: string; heading: string; content: string; question_ids: string[] | null };
+type Question = { id: string; question: string; options: string[]; correct_option: number; explanation: string; why_others_wrong: string | null; answer_status: string };
+
+function VideoEmbed({ id, title }: { id: string; title: string }) {
+  return <div className="ep-video-frame"><iframe src={`https://www.youtube-nocookie.com/embed/${id}?rel=0`} title={title} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen /></div>;
+}
+
+function PageShell({ children, examSlug, current }: { children: React.ReactNode; examSlug: string; current: string }) {
+  const exam = getExam(examSlug);
+  return <main className="ep-library">
+    <header className="ep-library-top">
+      <Link href="/exam-prep" className="ep-library-brand"><span className="ep-mark">E</span><span>ExamPath<small>STUDY LIBRARY</small></span></Link>
+      <Link href="/exam-prep" className="ep-back-link"><ArrowLeft size={15}/> All exams</Link>
+    </header>
+    <div className="ep-breadcrumb"><Link href="/exam-prep">Exams</Link><ChevronRight size={13}/><Link href={`/exam-prep/${examSlug}`}>{exam?.name || "Exam"}</Link>{current && <><ChevronRight size={13}/><span>{current}</span></>}</div>
+    {children}
+  </main>;
+}
+
+export function ExamFolderPage({ examSlug }: { examSlug: string }) {
+  const exam = getExam(examSlug);
+  const supabase = useMemo(() => createSupabaseBrowserClient(), []);
+  const [syllabusCount, setSyllabusCount] = useState<number | null>(null);
+  const [lessonCount, setLessonCount] = useState<number | null>(null);
+  const [loadError, setLoadError] = useState("");
+  useEffect(() => {
+    if (!supabase || !exam) return;
+    let alive = true;
+    Promise.all([
+      supabase.from("rbi_gk_syllabus_items").select("id", { count: "exact", head: true }).eq("exam_code", exam.code),
+      supabase.from("rbi_gk_lessons").select("id", { count: "exact", head: true }).eq("status", "published").eq("quality_status", "verified").contains("exam_codes", [exam.code]),
+    ]).then(([syllabus, lessons]) => {
+      if (!alive) return;
+      if (syllabus.error || lessons.error) setLoadError("Some library counts could not be loaded. You can still open the folders.");
+      setSyllabusCount(syllabus.count ?? 0);
+      setLessonCount(lessons.count ?? 0);
+    });
+    return () => { alive = false; };
+  }, [supabase, exam]);
+  if (!exam) return <PageShell examSlug={examSlug} current="Not found"><div className="ep-empty"><h1>Exam not found</h1><Link href="/exam-prep">Return to exams</Link></div></PageShell>;
+  return <PageShell examSlug={examSlug} current="Overview">
+    <section className="ep-exam-intro">
+      <span className="ep-eyebrow">{exam.authority}</span>
+      <h1>{exam.name}</h1>
+      <p>{exam.description} Choose a folder to get started.</p>
+      <a href={exam.officialUrl} target="_blank" rel="noreferrer" className="ep-official-link">Official website <ExternalLink size={14}/></a>
+    </section>
+    {loadError && <p className="ep-inline-note">{loadError}</p>}
+    <section className="ep-folder-grid" aria-label="Study folders">
+      <Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-folder-card">
+        <span className="ep-folder-icon"><Folder size={23}/></span>
+        <span className="ep-folder-copy"><b>Syllabus</b><small>Subjects, topics and subtopics</small><em>{syllabusCount === null ? "Open folder" : `${syllabusCount} syllabus entries`}</em></span><ChevronRight size={18}/>
+      </Link>
+      <Link href={`/exam-prep/${examSlug}/videos`} className="ep-folder-card">
+        <span className="ep-folder-icon"><Video size={23}/></span>
+        <span className="ep-folder-copy"><b>Video library</b><small>Official and selected learning videos</small><em>{videosForExam(examSlug).length} videos available</em></span><ChevronRight size={18}/>
+      </Link>
+      <a href={exam.officialUrl} target="_blank" rel="noreferrer" className="ep-folder-card">
+        <span className="ep-folder-icon"><FileText size={23}/></span>
+        <span className="ep-folder-copy"><b>Official notifications</b><small>Recruitment updates and original documents</small><em>Open official source</em></span><ExternalLink size={17}/>
+      </a>
+      <div className="ep-folder-card ep-folder-static">
+        <span className="ep-folder-icon"><BookOpen size={23}/></span>
+        <span className="ep-folder-copy"><b>Study materials</b><small>Beginner notes, lesson audio and practice</small><em>{lessonCount === null ? "Checking lessons…" : `${lessonCount} reviewed lessons`}</em></span>
+      </div>
+    </section>
+    <section className="ep-next-step"><div><span className="ep-eyebrow">RECOMMENDED START</span><h2>Start with the syllabus</h2><p>Open a subject, choose a topic, then study its notes, audio and related videos.</p></div><Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-primary-link">Browse syllabus <ChevronRight size={16}/></Link></section>
+  </PageShell>;
+}
+
+export function SyllabusFolderPage({ examSlug }: { examSlug: string }) {
+  const exam = getExam(examSlug);
+  const supabase = useMemo(() => createSupabaseBrowserClient(), []);
+  const [items, setItems] = useState<SyllabusItem[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  useEffect(() => {
+    if (!supabase || !exam) { setLoading(false); return; }
+    let alive = true;
+    supabase.from("rbi_gk_syllabus_items").select("id,exam_code,section,paper,subject,topic,subtopic,priority,status,phase,stream,official_source_url,sort_order").eq("exam_code", exam.code).order("sort_order").then(({ data, error }) => {
+      if (!alive) return;
+      if (error) setError(error.message);
+      setItems((data || []) as SyllabusItem[]);
+      setLoading(false);
+    });
+    return () => { alive = false; };
+  }, [supabase, exam]);
+  const groups = useMemo(() => {
+    const map = new Map<string, SyllabusItem[]>();
+    items.forEach((item) => map.set(item.subject || "Other topics", [...(map.get(item.subject || "Other topics") || []), item]));
+    return [...map.entries()];
+  }, [items]);
+  if (!exam) return <PageShell examSlug={examSlug} current="Syllabus"><h1>Exam not found</h1></PageShell>;
+  return <PageShell examSlug={examSlug} current="Syllabus">
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name}</span><h1>Syllabus</h1><p>Choose a subject folder to see its topics.</p></section>
+    {error && <p className="ep-inline-note">Could not load syllabus: {error}</p>}
+    {loading ? <div className="ep-loading">Loading syllabus folders…</div> : groups.length ? <div className="ep-subject-list">{groups.map(([subject, rows]) => <Link key={subject} href={`/exam-prep/${examSlug}/syllabus/${slugify(subject)}`} className="ep-subject-row"><span className="ep-folder-icon"><Folder size={21}/></span><span><b>{subject}</b><small>{[...new Set(rows.map((row) => row.paper).filter(Boolean))].join(" · ") || "Syllabus topics"}</small></span><em>{new Set(rows.map((row) => row.topic)).size} topics</em><ChevronRight size={17}/></Link>)}</div> : <div className="ep-empty"><h2>Syllabus is being organised</h2><p>There are no syllabus entries available for this exam yet.</p></div>}
+  </PageShell>;
+}
+
+export function SubjectTopicsPage({ examSlug, subjectSlug }: { examSlug: string; subjectSlug: string }) {
+  const exam = getExam(examSlug);
+  const supabase = useMemo(() => createSupabaseBrowserClient(), []);
+  const [items, setItems] = useState<SyllabusItem[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  useEffect(() => {
+    if (!supabase || !exam) { setLoading(false); return; }
+    let alive = true;
+    supabase.from("rbi_gk_syllabus_items").select("id,exam_code,section,paper,subject,topic,subtopic,priority,status,phase,stream,official_source_url,sort_order").eq("exam_code", exam.code).order("sort_order").then(({ data, error }) => {
+      if (!alive) return;
+      if (error) setError(error.message);
+      setItems(((data || []) as SyllabusItem[]).filter((item) => slugify(item.subject || "other-topics") === subjectSlug));
+      setLoading(false);
+    });
+    return () => { alive = false; };
+  }, [supabase, exam, subjectSlug]);
+  const subject = items[0]?.subject || subjectSlug.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+  const topicGroups = useMemo(() => {
+    const map = new Map<string, SyllabusItem[]>();
+    items.forEach((item) => map.set(item.topic, [...(map.get(item.topic) || []), item]));
+    return [...map.entries()];
+  }, [items]);
+  if (!exam) return <PageShell examSlug={examSlug} current="Topics"><h1>Exam not found</h1></PageShell>;
+  return <PageShell examSlug={examSlug} current={subject}>
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · SYLLABUS</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
+    {error && <p className="ep-inline-note">Could not load topics: {error}</p>}
+    {loading ? <div className="ep-loading">Loading topics…</div> : topicGroups.length ? <div className="ep-topic-list">{topicGroups.map(([topic, rows]) => <article className="ep-topic-row" key={topic}><div className="ep-topic-main"><span className="ep-topic-number">{String(rows[0].sort_order || 1).padStart(2, "0")}</span><div><b>{topic}</b><small>{rows.map((row) => row.subtopic).filter(Boolean).join(" · ")}</small></div></div><div className="ep-topic-meta"><span>{rows[0].priority || "Syllabus topic"}</span><Link href={`/exam-prep/${examSlug}/topic/${rows[0].id}`}>Open topic <ChevronRight size={14}/></Link></div></article>)}</div> : <div className="ep-empty"><h2>Topics are being organised</h2><p>This subject does not have mapped topics yet.</p></div>}
+  </PageShell>;
+}
+
+export function TopicMaterialPage({ examSlug, topicId }: { examSlug: string; topicId: string }) {
+  const exam = getExam(examSlug);
+  const supabase = useMemo(() => createSupabaseBrowserClient(), []);
+  const [topic, setTopic] = useState<SyllabusItem | null>(null);
+  const [lesson, setLesson] = useState<Lesson | null>(null);
+  const [sections, setSections] = useState<LessonSection[]>([]);
+  const [questions, setQuestions] = useState<Question[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
+  const [answers, setAnswers] = useState<Record<string, number>>({});
+  const [revealed, setRevealed] = useState<Record<string, boolean>>({});
+  useEffect(() => {
+    if (!supabase || !exam) { setLoading(false); return; }
+    let alive = true;
+    (async () => {
+      const { data: topicData, error: topicError } = await supabase.from("rbi_gk_syllabus_items").select("id,exam_code,section,paper,subject,topic,subtopic,priority,status,phase,stream,official_source_url,sort_order").eq("id", topicId).eq("exam_code", exam.code).maybeSingle();
+      if (!alive) return;
+      if (topicError) setError(topicError.message);
+      if (!topicData) { setLoading(false); return; }
+      setTopic(topicData as SyllabusItem);
+      const { data: lessonData, error: lessonError } = await supabase.from("rbi_gk_lessons").select("id,title,summary,section,beginner_explanation,background_context,exam_relevance,key_takeaways,audio_script,transcript,source_name,source_url,estimated_minutes,quality_status,exam_codes,syllabus_item_ids").eq("status", "published").eq("quality_status", "verified").contains("syllabus_item_ids", [topicId]).contains("exam_codes", [exam.code]).maybeSingle();
+      if (!alive) return;
+      if (lessonError) setError(lessonError.message);
+      setLesson(lessonData as Lesson | null);
+      if (lessonData) {
+        const [sectionResult, questionResult] = await Promise.all([
+          supabase.from("exam_lesson_sections").select("id,section_order,section_type,heading,content,question_ids").eq("lesson_id", lessonData.id).order("section_order"),
+          supabase.from("rbi_gk_questions").select("id,question,options,correct_option,explanation,why_others_wrong,answer_status").eq("lesson_id", lessonData.id).eq("answer_status", "verified"),
+        ]);
+        if (!alive) return;
+        if (sectionResult.error || questionResult.error) setError("Some lesson materials could not be loaded.");
+        setSections((sectionResult.data || []) as LessonSection[]);
+        setQuestions((questionResult.data || []) as Question[]);
+      }
+      setLoading(false);
+    })();
+    return () => { alive = false; };
+  }, [supabase, exam, topicId]);
+  const videos = videosForExam(examSlug);
+  if (!exam) return <PageShell examSlug={examSlug} current="Topic"><h1>Exam not found</h1></PageShell>;
+  return <PageShell examSlug={examSlug} current={topic?.topic || "Topic"}>
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · {topic?.subject || "SYLLABUS"}</span><h1>{topic?.topic || (loading ? "Loading topic…" : "Topic not found")}</h1>{topic?.subtopic && <p>{topic.subtopic}</p>}</section>
+    {error && <p className="ep-inline-note">{error}</p>}
+    {loading ? <div className="ep-loading">Loading topic materials…</div> : !topic ? <div className="ep-empty"><h2>Topic not found</h2><Link href={`/exam-prep/${examSlug}/syllabus`}>Return to syllabus</Link></div> : <div className="ep-material-layout">
+      <div className="ep-material-main">
+        {lesson ? <>
+          <article className="ep-material-card"><span className="ep-eyebrow">START FROM ZERO</span><h2>{lesson.title}</h2><p>{lesson.summary}</p>{lesson.beginner_explanation && <div className="ep-reading-copy">{lesson.beginner_explanation}</div>}</article>
+          {lesson.background_context && <article className="ep-material-card"><h3>Background and everyday example</h3><div className="ep-reading-copy">{lesson.background_context}</div></article>}
+          {lesson.exam_relevance && <article className="ep-material-card"><h3>Why this matters in {exam.name}</h3><div className="ep-reading-copy">{lesson.exam_relevance}</div></article>}
+          {sections.map((section) => <article className="ep-material-card" key={section.id}><span className="ep-eyebrow">{section.section_type.replaceAll("_", " ")}</span><h3>{section.heading}</h3><div className="ep-reading-copy">{section.content}</div></article>)}
+          {lesson.key_takeaways?.length ? <article className="ep-material-card"><h3>Key takeaways</h3><ul>{lesson.key_takeaways.map((point, index) => <li key={index}>{point}</li>)}</ul></article> : null}
+          {lesson.audio_script || lesson.transcript ? <article className="ep-material-card"><h3>Listen to this topic</h3><p>Audio script is available in the lesson. Audio playback can be added as a separate player.</p><details><summary>Read audio transcript</summary><div className="ep-reading-copy">{lesson.audio_script || lesson.transcript}</div></details></article> : null}
+          {questions.length > 0 && <article className="ep-material-card"><h3>Check your understanding</h3>{questions.map((question) => <div className="ep-question" key={question.id}><b>{question.question}</b><div className="ep-options">{(question.options || []).map((option, index) => <label key={index}><input type="radio" name={question.id} checked={answers[question.id] === index} onChange={() => setAnswers((current) => ({ ...current, [question.id]: index }))}/>{String.fromCharCode(65 + index)}. {option}</label>)}</div><button className="ep-secondary-button" disabled={answers[question.id] === undefined} onClick={() => setRevealed((current) => ({ ...current, [question.id]: true }))}>Check answer</button>{revealed[question.id] && <p className="ep-answer-note">{answers[question.id] === question.correct_option ? "Correct." : `Correct answer: ${String.fromCharCode(65 + question.correct_option)}.`} {question.explanation} {question.why_others_wrong || ""}</p>}</div>)}</article>}
+          <article className="ep-material-card"><h3>Original source</h3>{lesson.source_name && <p>{lesson.source_name}</p>}{lesson.source_url && <a href={lesson.source_url} target="_blank" rel="noreferrer" className="ep-official-link">Open source <ExternalLink size={14}/></a>}</article>
+        </> : <article className="ep-material-card"><span className="ep-eyebrow">MATERIAL STATUS</span><h2>Study material is being prepared</h2><p>This topic is already mapped in the syllabus. Its beginner notes, source-checked lesson and practice questions will appear here after review. We will not show unverified content as finished material.</p>{topic.official_source_url && <a href={topic.official_source_url} target="_blank" rel="noreferrer" className="ep-official-link">Read official syllabus source <ExternalLink size={14}/></a>}</article>}
+      </div>
+      <aside className="ep-material-side"><div className="ep-material-card"><span className="ep-eyebrow">VIDEO MATERIAL</span><h3>Watch and learn</h3><p>Official videos relevant to this exam are embedded below.</p>{videos.map((video) => <div className="ep-side-video" key={video.id}><VideoEmbed id={video.id} title={video.title}/><b>{video.title}</b><small>{video.publisher}</small></div>)}</div></aside>
+    </div>}
+  </PageShell>;
+}
+
+export function ExamVideosPage({ examSlug }: { examSlug: string }) {
+  const exam = getExam(examSlug);
+  if (!exam) return <PageShell examSlug={examSlug} current="Videos"><h1>Exam not found</h1></PageShell>;
+  const videos = videosForExam(examSlug);
+  return <PageShell examSlug={examSlug} current="Video library">
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name}</span><h1>Video library</h1><p>Official videos embedded here so you can watch without leaving your study page.</p></section>
+    <div className="ep-video-grid">{videos.map((video) => <article className="ep-video-card" key={video.id}><VideoEmbed id={video.id} title={video.title}/><div><span className="ep-eyebrow">{video.publisher}</span><h2>{video.title}</h2><p>{video.description}</p><a href={video.sourceUrl} target="_blank" rel="noreferrer">Publisher website <ExternalLink size={13}/></a></div></article>)}</div>
+    <p className="ep-video-disclaimer">Videos are embedded from their original publishers. Availability and playback controls are provided by YouTube.</p>
+  </PageShell>;
+}
