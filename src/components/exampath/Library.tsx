@@ -266,22 +266,21 @@ export function ExamVideosPage({ examSlug }: { examSlug: string }) {
 
   if (!exam) return <PageShell examSlug={examSlug} current="Videos"><h1>Exam not found</h1></PageShell>;
 
-  const bankingTopics = topics.filter((item) => item.subject === "Banking Awareness" && !topics.some((other) => other.topic === item.topic && other.id !== item.id && other.subtopic === item.subtopic));
-  const topicGroups = [...new Map(bankingTopics.map((item) => [item.topic, item])).values()];
+  const topicGroups = topics;
 
   return <PageShell examSlug={examSlug} current="Video library">
     <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · TOPIC-WISE LEARNING</span><h1>Video library</h1><p>Choose a topic to open its complete learning page. Each page keeps its videos, notes, audio and verified exam questions together.</p></section>
     {error && <p className="ep-inline-note">Some syllabus topics could not be loaded: {error}</p>}
-    {loading ? <div className="ep-loading">Loading topic collections…</div> : examSlug === "rbi-grade-b" ? <div className="ep-topic-video-library">
+    {loading ? <div className="ep-loading">Loading topic collections…</div> : <div className="ep-topic-video-library">
       {topicGroups.map((topic, index) => {
         const matches = videosForTopic(examSlug, topic);
         return <Link key={topic.id} href={`/exam-prep/${examSlug}/topic/${topic.id}`} className="ep-topic-video-row">
           <span className="ep-topic-number">{String(index + 1).padStart(2, "0")}</span>
-          <span className="ep-topic-video-copy"><b>{topic.topic}</b><small>{topic.subtopic}</small><em>{matches.length ? `${matches.length} reviewed video${matches.length === 1 ? "" : "s"}` : "Video collection being reviewed"}</em></span>
+          <span className="ep-topic-video-copy"><b>{topic.subject}: {topic.topic}</b><small>{topic.phase ? `${topic.phase} · ` : ""}{topic.subtopic}</small><em>{matches.length ? `${matches.length} reviewed video${matches.length === 1 ? "" : "s"}` : "Topic-specific video search available"}</em></span>
           <span className="ep-topic-video-action">Open topic <ChevronRight size={15}/></span>
         </Link>;
       })}
-    </div> : <div className="ep-video-grid">{videosForExam(examSlug).map((video) => <article className="ep-video-card" key={video.id}><VideoEmbed id={video.id} title={video.title}/><div><span className="ep-eyebrow">{video.publisher}</span><h2>{video.title}</h2><p>{video.description}</p><a href={video.sourceUrl} target="_blank" rel="noreferrer">Publisher website <ExternalLink size={13}/></a></div></article>)}</div>}
+    </div>}
     <p className="ep-video-disclaimer">Only topic-matched videos are shown inside each topic page. A video is not labelled as a recent update unless its upload date has been checked.</p>
   </PageShell>;
 }
