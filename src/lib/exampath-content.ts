@@ -1386,6 +1386,220 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "concept",
     "coverage": "PERSONALITY LESSON. Confirm Big Five, determinants, reinforcement and perceptual errors in the lesson; this does not complete organisational behaviour."
   },
+  {
+    "id": "PLXLsXwBXH6BnWbHBuUpUok4EhVd8Jkyp1",
+    "title": "Complete Indian Polity — Sambhav Batch Free Series",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Sambhav Batch",
+    "duration": "Multi-lesson playlist",
+    "description": "Free Indian Polity playlist. Search-visible lessons include President, Vice President, Governor and Constitutional Bodies.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLXLsXwBXH6BnWbHBuUpUok4EhVd8Jkyp1",
+    "tags": [
+      "Polity",
+      "Constitution",
+      "Phase I"
+    ],
+    "topicKeywords": [
+      "constitutional framework",
+      "preamble",
+      "features",
+      "schedules",
+      "parts",
+      "amendments",
+      "basic structure",
+      "union and state institutions",
+      "president",
+      "parliament",
+      "prime minister",
+      "governor",
+      "constitutional and statutory bodies",
+      "cag",
+      "election commission",
+      "upsc",
+      "finance commission"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "POLITY COURSE PLAYLIST. Indexed lessons confirm President, Vice President, Governor and Constitutional Bodies. Verify every constitutional article, Parliament, state institutions, statutory bodies and amendments against the topic checklist."
+  },
+  {
+    "id": "PLpuxPG4TUOR5jcdxbxWU13y7uAQz6NVur",
+    "title": "Modern Indian History — Complete Video Lecture Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Aadesh Singh Sir",
+    "duration": "Multi-lesson playlist",
+    "description": "Comprehensive Modern Indian History playlist advertised as covering the full syllabus, including the freedom struggle and modern political developments.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLpuxPG4TUOR5jcdxbxWU13y7uAQz6NVur",
+    "tags": [
+      "History",
+      "Modern Indian History",
+      "Phase I"
+    ],
+    "topicKeywords": [
+      "modern indian history",
+      "revolt of 1857",
+      "reform movements",
+      "freedom struggle",
+      "independence",
+      "indian national movement"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "MODERN HISTORY PLAYLIST. Publisher describes comprehensive coverage of Modern Indian History. Verify 1857, reform movements, major Congress phases, Gandhian movements, revolutionaries and independence/partition."
+  },
+  {
+    "id": "PLYIGtuAVhj4U",
+    "title": "Complete Indian Geography — Topic-wise Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "YouTube course playlist",
+    "duration": "Multi-lesson playlist",
+    "description": "Complete Indian Geography playlist. Search-visible lessons include minerals and energy resources, soils, agriculture and irrigation.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLYIGtuAVhj4U",
+    "tags": [
+      "Geography",
+      "Indian Geography",
+      "Phase I"
+    ],
+    "topicKeywords": [
+      "indian physical geography",
+      "physiography",
+      "rivers",
+      "mountains",
+      "soils",
+      "climate",
+      "monsoon",
+      "economic and human geography",
+      "agriculture",
+      "minerals",
+      "industries",
+      "population",
+      "migration",
+      "urbanisation"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "INDIAN GEOGRAPHY PLAYLIST. Indexed lessons include soils, agriculture, irrigation, minerals and energy. Confirm physiography, rivers, climate/monsoon, population and world geography separately."
+  },
+  {
+    "id": "PLmKwZ83G-3jVA4sHy3HdJBNau0SPlcb5O",
+    "title": "Reports and Indices — RBI Grade B, NABARD and SEBI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Oliveboard · Regulatory Bodies Examinations",
+    "duration": "Multi-lesson playlist",
+    "description": "Reports and Indices playlist explicitly designed for RBI Grade B, NABARD Grade A, SEBI Grade A and other regulatory exams.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLmKwZ83G-3jVA4sHy3HdJBNau0SPlcb5O",
+    "tags": [
+      "Reports",
+      "Indices",
+      "Current Affairs",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "reports and indices",
+      "major reports and indices",
+      "domestic and global reports",
+      "rankings",
+      "indices",
+      "publishers",
+      "india rank",
+      "international institutions"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "REPORTS AND INDICES SERIES. Playlist title is verified; update rankings, values, methodology and latest editions each exam cycle. Do not treat old editions as current."
+  },
+  {
+    "id": "PL5Eyazk6CS3Yr-9mv5cgaS8Slaluc3Ot8",
+    "title": "Government Schemes — RBI Grade B, NABARD and SEBI",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Regulatory exam preparation playlist",
+    "duration": "Multi-lesson playlist",
+    "description": "Government Schemes playlist explicitly targeted at RBI Grade B, NABARD Grade A, SEBI Grade A and other regulatory examinations.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PL5Eyazk6CS3Yr-9mv5cgaS8Slaluc3Ot8",
+    "tags": [
+      "Government Schemes",
+      "Current Affairs",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "government schemes and policies",
+      "central government schemes",
+      "ministry",
+      "launch year",
+      "objective",
+      "beneficiaries",
+      "funding",
+      "features",
+      "schemes and institutions"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "GOVERNMENT SCHEMES SERIES. Verify each scheme's current ministry, eligibility, funding, benefits and latest amendments from official sources; older scheme videos may be outdated."
+  },
+  {
+    "id": "PL8xew4Zu94_BH2CDq15APjR9AysA3sKos",
+    "title": "Indian Economy — Full Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Online Study Point",
+    "duration": "Multi-lesson playlist",
+    "description": "Indian Economy playlist with indexed lessons on economy basics, sectors, national income, GDP, NNP and GNP.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PL8xew4Zu94_BH2CDq15APjR9AysA3sKos",
+    "tags": [
+      "Indian Economy",
+      "GDP",
+      "National Income",
+      "Phase I"
+    ],
+    "topicKeywords": [
+      "national income accounting",
+      "gdp",
+      "gva",
+      "ndp",
+      "nnp",
+      "nominal and real measures",
+      "economic planning and reforms",
+      "inflation and price indices"
+    ],
+    "language": "Hindi",
+    "videoType": "foundation",
+    "coverage": "INDIAN ECONOMY FOUNDATION PLAYLIST. Search-visible titles include economy basics, sectors and national income (GDP/NNP/GNP). Verify base-year changes, methods, inflation indices, fiscal/external sector and current policy separately."
+  },
+  {
+    "id": "yd_vRATTvYc",
+    "title": "Government Schemes — October 2025 Compilation | RBI Grade B",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Oliveboard · Regulatory Bodies Examinations",
+    "duration": "Compilation lesson",
+    "description": "Government schemes compilation for RBI Grade B 2025, NABARD Grade A and SEBI Grade A.",
+    "sourceUrl": "https://www.youtube.com/watch?v=yd_vRATTvYc",
+    "tags": [
+      "Government Schemes",
+      "RBI Grade B",
+      "NABARD",
+      "SEBI"
+    ],
+    "topicKeywords": [
+      "government schemes and policies",
+      "central government schemes"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "OCTOBER 2025 SCHEME COMPILATION ONLY. Historical reference; check subsequent changes and 2026 updates before using scheme facts."
+  },
 ];
 
 
