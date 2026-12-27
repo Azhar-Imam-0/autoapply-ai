@@ -1764,6 +1764,144 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "current-update",
     "coverage": "SINGLE-DATE CURRENT AFFAIRS (22 DECEMBER 2026). Useful for that date's updates only; it does not complete the year or replace daily/monthly archives. Verify facts and dates before exam use."
   },
+  {
+    "id": "PLbl9ZO9ICK9cfT6JGEoYafAYmySU8WbI7",
+    "title": "Finance for RBI Grade B — CGBMentors Course Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "CGBMentors",
+    "duration": "12-hour course playlist",
+    "description": "CGBMentors Finance course playlist for RBI Grade B. Search-visible topics include financial institutions and alternative finance/PPP-related syllabus areas.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLbl9ZO9ICK9cfT6JGEoYafAYmySU8WbI7",
+    "tags": [
+      "Finance",
+      "RBI Grade B",
+      "financial institutions",
+      "PPP",
+      "financial markets"
+    ],
+    "topicKeywords": [
+      "insurance and pensions",
+      "financial system developments",
+      "public private partnerships and project appraisal",
+      "private and social cost benefit",
+      "project appraisal",
+      "international banking",
+      "global financial system developments",
+      "financial regulators"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "RBI GRADE B FINANCE COURSE PLAYLIST. Playlist title and 12-hour course description are verified. Use for financial institutions, global financial developments and alternative finance/PPP, but inspect each lesson for complete topic/subtopic coverage before marking complete."
+  },
+  {
+    "id": "a3bYBEPsTNI",
+    "title": "NPS Explained: How It Works, Step by Step",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "CNBC-TV18",
+    "duration": "Explainer",
+    "description": "Beginner-friendly National Pension System explanation with worked examples and reference to the official NPS Trust website.",
+    "sourceUrl": "https://www.youtube.com/watch?v=a3bYBEPsTNI",
+    "tags": [
+      "Finance",
+      "NPS",
+      "pensions",
+      "PFRDA"
+    ],
+    "topicKeywords": [
+      "insurance and pensions",
+      "nps",
+      "national pension system",
+      "pfrda",
+      "pension funds"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "NPS FOUNDATIONS. Covers how NPS works; supplement with PFRDA structure, pension-fund regulation, NPS architecture, subscriber categories, investment choices, exit/withdrawal rules and UPS comparison."
+  },
+  {
+    "id": "1ukW9mDSd74",
+    "title": "Insurance Industry — Lecture 1",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Civil Services Exam",
+    "duration": "Topic lecture",
+    "description": "Introductory lecture on the insurance industry and the basic concept of insurance.",
+    "sourceUrl": "https://www.youtube.com/watch?v=1ukW9mDSd74",
+    "tags": [
+      "Finance",
+      "insurance",
+      "IRDAI"
+    ],
+    "topicKeywords": [
+      "insurance and pensions",
+      "insurance concepts",
+      "insurance industry",
+      "irdai"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "INSURANCE INTRODUCTION ONLY. Does not complete life/general/health insurance, principles, products, risk pooling, IRDAI functions, solvency or policyholder protection."
+  },
+  {
+    "id": "-kY1KZt1xLU",
+    "title": "Establishing the Public Private Partnership (PPP) Framework",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "PPP knowledge resource",
+    "duration": "Topic explainer",
+    "description": "Explains the framework, rules and institutional responsibilities for selecting, implementing and managing public-private partnership projects.",
+    "sourceUrl": "https://www.youtube.com/watch?v=-kY1KZt1xLU",
+    "tags": [
+      "Finance",
+      "PPP",
+      "infrastructure finance",
+      "project appraisal"
+    ],
+    "topicKeywords": [
+      "public private partnerships and project appraisal",
+      "public private partnership",
+      "ppp framework",
+      "infrastructure financing",
+      "project appraisal"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "PPP FRAMEWORK. Covers institutional framework and project implementation. Supplement with PPP models, risk allocation, VGF, HAM, concession agreements and private/social cost-benefit analysis."
+  },
+  {
+    "id": "9lLHweCLoBU",
+    "title": "RBI Grade B 2027 — Economy & Finance Live Mint Analysis",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Oliveboard · Regulatory Bodies Examinations",
+    "duration": "57-minute daily news analysis",
+    "description": "Economy and Finance current-affairs analysis. The page also links to recent Basel III masterclass and weekly Finance Current Affairs sessions.",
+    "sourceUrl": "https://www.youtube.com/watch?v=9lLHweCLoBU",
+    "tags": [
+      "Finance current affairs",
+      "RBI Grade B",
+      "global financial system",
+      "banking"
+    ],
+    "topicKeywords": [
+      "financial system developments",
+      "recent developments in global financial system",
+      "global financial markets",
+      "international banking",
+      "financial sector and regulators",
+      "economy and official data"
+    ],
+    "language": "English",
+    "videoType": "current-update",
+    "coverage": "DATE-SPECIFIC FINANCE CURRENT AFFAIRS SESSION. Use its linked weekly finance updates and Basel III masterclass for current developments; this one recording does not provide complete static theory or historical global financial-system coverage."
+  },
 ];
 
 
