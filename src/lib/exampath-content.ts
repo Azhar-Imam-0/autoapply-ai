@@ -3438,6 +3438,289 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "concept",
     "coverage": "RBI ROLE IN BANKING CRISES. Relevant to supervision and financial stability; supplement with PCA, prompt corrective action, resolution frameworks, DICGC, provisioning and crisis-management rules."
   },
+  {
+    "id": "xvEI0mbNE88",
+    "title": "Preamble Explained — Meaning, Features and Constitutional Significance",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Drishti IAS English",
+    "duration": "13 minutes",
+    "description": "Chaptered concept lesson on the Preamble, Objectives Resolution, constitutional keywords, 42nd Amendment and Supreme Court interpretation.",
+    "sourceUrl": "https://www.youtube.com/watch?v=xvEI0mbNE88",
+    "tags": [
+      "Polity",
+      "Constitution",
+      "Preamble",
+      "42nd Amendment"
+    ],
+    "topicKeywords": [
+      "constitutional framework",
+      "preamble",
+      "features of constitution",
+      "basic structure",
+      "constitutional amendments"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "PREAMBLE CONCEPT LESSON. Verified chapters cover origin, structure, sovereign/socialist/secular/democratic/republic, justice/liberty/equality/fraternity, Supreme Court interpretation and amendability. It does not cover all schedules, parts or constitutional articles."
+  },
+  {
+    "id": "n1m_XMqWug8",
+    "title": "Constitutional Bodies in India — AG, CAG, ECI, UPSC and Finance Commission",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Drishti UPPCS",
+    "duration": "Topic lesson",
+    "description": "Focused lesson on major constitutional bodies and their functions.",
+    "sourceUrl": "https://www.youtube.com/watch?v=n1m_XMqWug8",
+    "tags": [
+      "Polity",
+      "CAG",
+      "Election Commission",
+      "UPSC",
+      "Finance Commission"
+    ],
+    "topicKeywords": [
+      "constitutional and statutory bodies",
+      "constitutional bodies",
+      "cag",
+      "election commission",
+      "upsc",
+      "finance commission"
+    ],
+    "language": "Hindi",
+    "videoType": "concept",
+    "coverage": "CONSTITUTIONAL BODIES. Title confirms AG, CAG, ECI, UPSC and Finance Commission. Add separate lessons for statutory bodies such as CVC, CIC and Lokpal; verify constitutional articles and current office holders."
+  },
+  {
+    "id": "w4-CplBCpzg",
+    "title": "Modern Indian History — Freedom Struggle from 1857 to 1947",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Dr Vipan Goyal · StudyIQ",
+    "duration": "Topic lesson",
+    "description": "Modern history lecture on the Indian freedom struggle from the Revolt of 1857 to Independence.",
+    "sourceUrl": "https://www.youtube.com/watch?v=w4-CplBCpzg",
+    "tags": [
+      "History",
+      "Modern India",
+      "Freedom struggle"
+    ],
+    "topicKeywords": [
+      "modern indian history",
+      "revolt of 1857",
+      "freedom struggle",
+      "indian national movement",
+      "independence"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "FREEDOM STRUGGLE 1857–1947. Covers the broad national movement timeline. Supplement with detailed reform movements, Governor-Generals, Congress sessions, revolutionary organisations and constitutional developments."
+  },
+  {
+    "id": "PLpuxPG4TUOR554zM5gm0RCZ9-jd4F3RT2",
+    "title": "Ancient Indian History — Complete Topic-wise Lecture Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "StudyIQ IAS · Aadesh Singh",
+    "duration": "Multi-lesson course",
+    "description": "Playlist indexed with prehistoric India, Vedic ages, Jainism, Buddhism, Mahajanapadas, Ashoka, Sangam, Gupta, Harsha, Cholas and other dynasties.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLpuxPG4TUOR554zM5gm0RCZ9-jd4F3RT2",
+    "tags": [
+      "History",
+      "Ancient India",
+      "dynasties",
+      "religions",
+      "culture"
+    ],
+    "topicKeywords": [
+      "ancient and medieval india",
+      "ancient india",
+      "ancient history",
+      "indian empires",
+      "religions",
+      "literature",
+      "architecture",
+      "cultural developments"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "ANCIENT HISTORY COURSE. Indexed lessons confirm prehistoric India, Vedic periods, Jainism, Buddhism, Mahajanapadas, Maurya/Ashoka, Sangam, Gupta, Harsha, Palas, Pratiharas, Rashtrakutas and Cholas. Pair with a separate medieval-history course for Sultanate, Mughal and regional kingdoms."
+  },
+  {
+    "id": "wXme_Q4vko8",
+    "title": "Indian Physical Geography — Drainage and Monsoon",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Civil Services Exam",
+    "duration": "Topic lesson",
+    "description": "English lecture covering Indian physical geography, drainage systems and monsoon, with physiographic context.",
+    "sourceUrl": "https://www.youtube.com/watch?v=wXme_Q4vko8",
+    "tags": [
+      "Geography",
+      "Indian geography",
+      "rivers",
+      "monsoon"
+    ],
+    "topicKeywords": [
+      "indian physical geography",
+      "physiography",
+      "rivers",
+      "drainage",
+      "climate",
+      "monsoon"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "INDIAN PHYSICAL GEOGRAPHY. Title/description confirm physiography, drainage and monsoon. Supplement with soils, mountains, plateaus, coastal plains, islands and detailed climate systems."
+  },
+  {
+    "id": "-Z_SIq0UcAw",
+    "title": "Important Straits of the World — World Geography",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Pamel Ma'am · World Geography",
+    "duration": "Topic lesson",
+    "description": "Focused world geography lesson on important straits and the water bodies they connect.",
+    "sourceUrl": "https://www.youtube.com/watch?v=-Z_SIq0UcAw",
+    "tags": [
+      "Geography",
+      "world geography",
+      "straits",
+      "oceans"
+    ],
+    "topicKeywords": [
+      "world geography",
+      "straits",
+      "continents",
+      "oceans",
+      "important locations"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "WORLD STRAITS. Covers important straits and connected water bodies. Pair with the existing world geography course for continents, oceans, currents and climatic zones; use an atlas for location practice."
+  },
+  {
+    "id": "Din7IYCAikc",
+    "title": "International Institutions — BRICS, G20, ASEAN, SCO, WTO and UN Bodies",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Sleepy Classes IAS",
+    "duration": "3 hours 10 minutes",
+    "description": "Chaptered international organisations lecture covering ASEAN, BRICS, BIMSTEC, SAARC, G20, G7, SCO, QUAD, WTO, ADB, AIIB, NDB, UN bodies and other institutions.",
+    "sourceUrl": "https://www.youtube.com/watch?v=Din7IYCAikc",
+    "tags": [
+      "International Awareness",
+      "G20",
+      "BRICS",
+      "SCO",
+      "ASEAN",
+      "UN"
+    ],
+    "topicKeywords": [
+      "multilateral groupings",
+      "international organisations",
+      "g20",
+      "brics",
+      "sco",
+      "asean",
+      "quad",
+      "un",
+      "regional organisations"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "INTERNATIONAL ORGANISATIONS CONCEPT LECTURE. Verified chapters cover major regional groupings and institutions. Comments flag outdated membership/summit information and map errors; use it for static concepts only and verify every current membership, summit and India position from official sources."
+  },
+  {
+    "id": "PLpuxPG4TUOR6s3utcf3VrvOtxjnA1SUWA",
+    "title": "Quantitative Aptitude for RBI Grade B — Topic-wise Classes",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "StudyIQ IAS · Karan Sardana",
+    "duration": "16-video course",
+    "description": "Indexed RBI Grade B classes cover simplification, series, quadratic equations, percentages, profit and loss, ages, partnership, time and work, time and distance, boats and streams, mixture/alligation and simple/compound interest.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLpuxPG4TUOR6s3utcf3VrvOtxjnA1SUWA",
+    "tags": [
+      "Quantitative Aptitude",
+      "arithmetic",
+      "RBI Grade B"
+    ],
+    "topicKeywords": [
+      "quantitative aptitude",
+      "arithmetic",
+      "percentages",
+      "ratios",
+      "averages",
+      "profit and loss",
+      "time and work",
+      "time and distance",
+      "data interpretation"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "RBI QUANT TOPIC COURSE. Indexed playlist confirms 15 teaching lessons across major arithmetic topics, series and quadratic equations. Add separate DI, probability and any missing syllabus units; do not treat this as the entire quant syllabus."
+  },
+  {
+    "id": "drR6cnVNMns",
+    "title": "Cloze Test — RBI Grade B English 2026 | 200 Questions",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "RBI Exam Prepare",
+    "duration": "Practice session",
+    "description": "RBI Grade B 2026 English session with 200 cloze-test questions.",
+    "sourceUrl": "https://www.youtube.com/watch?v=drR6cnVNMns",
+    "tags": [
+      "English",
+      "cloze test",
+      "practice"
+    ],
+    "topicKeywords": [
+      "english language skills",
+      "cloze test",
+      "grammar",
+      "vocabulary",
+      "verbal ability"
+    ],
+    "language": "English",
+    "videoType": "exam-practice",
+    "coverage": "CLOZE TEST PRACTICE ONLY. Provides 200 exam-style questions, not a full English grammar or vocabulary concept course. Use alongside reading-comprehension and grammar lessons."
+  },
+  {
+    "id": "PLM9OY0jASMM0dTc4diJ_eEQ7Ff2zE3MFd",
+    "title": "Reading Comprehension — Topic-wise English Playlist",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "English With Rani Ma'am",
+    "duration": "Multi-lesson playlist",
+    "description": "Playlist focused on reading comprehension and related English question types.",
+    "sourceUrl": "https://www.youtube.com/playlist?list=PLM9OY0jASMM0dTc4diJ_eEQ7Ff2zE3MFd",
+    "tags": [
+      "English",
+      "reading comprehension",
+      "verbal ability"
+    ],
+    "topicKeywords": [
+      "english language skills",
+      "reading comprehension",
+      "comprehension",
+      "vocabulary",
+      "verbal ability"
+    ],
+    "language": "English",
+    "videoType": "foundation",
+    "coverage": "READING COMPREHENSION PLAYLIST. Focused on RC; pair with grammar, sentence correction, vocabulary and cloze-test resources for the full Phase I English syllabus."
+  },
 ];
 
 
