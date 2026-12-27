@@ -1404,7 +1404,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "topicKeywords": [
       "constitutional framework",
       "preamble",
-      "features",
       "schedules",
       "parts",
       "amendments",
@@ -1536,10 +1535,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
       "central government schemes",
       "ministry",
       "launch year",
-      "objective",
       "beneficiaries",
       "funding",
-      "features",
       "schemes and institutions"
     ],
     "language": "English",
@@ -2135,6 +2132,35 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "language": "English",
     "videoType": "current-update",
     "coverage": "SPECIFIC RBI AI GUIDANCE UPDATE (2026). Covers the named regulatory development; it does not cover all science/technology, climate, energy or biodiversity current affairs."
+  },
+  {
+    "id": "qI16g9vjwI0",
+    "title": "Functions of Management — Planning, Organising, Staffing, Directing and Controlling",
+    "examSlugs": [
+      "rbi-grade-b"
+    ],
+    "publisher": "Management Studies",
+    "duration": "Topic lesson",
+    "description": "Focused explanation of the five core management functions: planning, organising, staffing, directing and controlling.",
+    "sourceUrl": "https://www.youtube.com/watch?v=qI16g9vjwI0",
+    "tags": [
+      "Management",
+      "functions of management",
+      "planning",
+      "organising",
+      "staffing",
+      "directing",
+      "controlling"
+    ],
+    "topicKeywords": [
+      "management foundations",
+      "management principles",
+      "planning organising staffing directing controlling",
+      "management functions"
+    ],
+    "language": "English",
+    "videoType": "concept",
+    "coverage": "CORE MANAGEMENT FUNCTIONS. Covers planning, organising, staffing, directing and controlling. Supplement with decision-making, organisational design, management schools, managerial roles and nudge theory."
   },
 ];
 
