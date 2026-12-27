@@ -333,6 +333,23 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
   }
 
   const yearGroups = [...new Set(papers.map((paper) => paper.exam_year).filter((year): year is number => year !== null))];
+  const sourceLibraries: Record<string, { name: string; url: string; coverage: string }[]> = {
+    "rbi-grade-b": [
+      { name: "Handwritten Notes — RBI Grade B papers with answers", url: "https://www.handwrittennotes.store/previous-year-papers/rbi-grade-b", coverage: "Free online memory-based papers with answer keys; available years vary." },
+      { name: "Career Power — RBI Grade B previous papers", url: "https://www.careerpower.in/rbi-grade-b-previous-year-question-papers.html", coverage: "Phase I papers and selected solution PDFs, including recent cycles." },
+      { name: "Adda247 — RBI Grade B papers and solutions", url: "https://www.adda247.com/jobs/rbi-grade-b-previous-year-question-papers/", coverage: "Year-wise Phase I paper PDFs and selected solutions." },
+    ],
+    "nabard-grade-a": [
+      { name: "Career Power — NABARD Grade A previous papers", url: "https://www.careerpower.in/nabard-grade-a-previous-year-question-papers.html", coverage: "Memory-based papers across recent cycles, with English/Hindi options where available." },
+      { name: "C4S Courses — NABARD Grade A papers 2021–2025", url: "https://c4scourses.in/nabard-grade-a/question-paper-pdf/", coverage: "Phase I and Phase II paper collections; memory-based reconstructions." },
+    ],
+    "sebi-grade-a": [
+      { name: "ixamBee — SEBI Grade A memory-based papers", url: "https://www.ixambee.com/miscellaneous-pdf/sebi_gr_a_2024_phase_1_paper_1_previous_year_paper1722255216.pdf", coverage: "2024 Phase I paper with answers and explanations; PDF." },
+      { name: "Adda247 — SEBI Grade A previous papers", url: "https://www.adda247.com/jobs/sebi-grade-a-previous-year-paper/", coverage: "Available Phase I papers from recent cycles, including memory-based sets." },
+      { name: "Testbook — SEBI Grade A previous papers", url: "https://testbook.com/sebi-grade-a/previous-year-papers", coverage: "Memory-based papers and practice tests; access may vary by paper." },
+    ],
+  };
+  const sourceList = sourceLibraries[examSlug] || [];
 
   return <PageShell examSlug={examSlug} current="Previous Year Papers">
     <section className="ep-page-heading">
@@ -346,6 +363,11 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       <p>We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions.</p>
       <p><b>Important:</b> Memory-based questions will be clearly labelled. They will not be presented as official papers.</p>
     </article>
+    <section className="ep-pyq-sources">
+      <div className="ep-section-title"><div><span className="ep-eyebrow">EXTERNAL PAPER COLLECTIONS</span><h2>Available papers and answer resources</h2><p>These are source libraries to help you start practising while the in-app question-by-question solutions are being verified.</p></div></div>
+      <div className="ep-subject-list">{sourceList.map((source) => <a key={source.url} href={source.url} target="_blank" rel="noreferrer" className="ep-subject-row"><span className="ep-folder-icon"><FileText size={19}/></span><span><b>{source.name}</b><small>{source.coverage}</small></span><ExternalLink size={15}/></a>)}</div>
+      <p className="ep-video-disclaimer">Most publicly circulated regulatory-exam papers are memory-based reconstructions, not official question papers. Check the year, phase, stream and answer explanations before relying on them.</p>
+    </section>
     {error && <p className="ep-inline-note">The paper archive could not be loaded: {error}</p>}
     {loading ? <div className="ep-loading">Checking verified paper records…</div> : yearGroups.length ? <div className="ep-subject-list ep-pyq-years">
       {yearGroups.map((year) => {
