@@ -9149,14 +9149,16 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     "general", "current affairs", "education", "institution", "institutions",
     "government", "schemes", "production", "services"
   ]);
+  const acronymKeywords = new Set(["pacs", "kcc", "rrb", "shg", "jlgs", "fpo", "imf", "wto", "esop", "ipo", "nav", "etf", "mgnrega"]);
   const matched = OFFICIAL_VIDEOS.filter((video) =>
     video.examSlugs.includes(slug) &&
     !broadCourseIds.has(video.id) &&
+    !video.sourceUrl.includes("playlist?list=") &&
     !broadCoursePattern.test(video.title) &&
     video.topicKeywords.some((keyword) => {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       const wordCount = normalizedKeyword.split(" ").filter(Boolean).length;
-      const isAcronym = /^[A-Z0-9]{2,5}$/.test(keyword.trim());
+      const isAcronym = /^[A-Z0-9]{2,5}$/.test(keyword.trim()) || acronymKeywords.has(normalizedKeyword);
       if (!normalizedKeyword) return false;
       const topicTitleText = (topic.topic || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       const paddedTopicTitle = ` ${topicTitleText} `;
