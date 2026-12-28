@@ -50,16 +50,16 @@ type StudyPhase = "phase-1" | "phase-2" | "paper-1" | "paper-2";
 function belongsToStudyPhase(examSlug: string, item: Pick<SyllabusItem, "phase" | "paper">, phase?: StudyPhase) {
   if (!phase) return true;
   const label = `${item.phase || ""} ${item.paper || ""}`.toLowerCase();
-  if (examSlug === "rbi-grade-a") return phase === "paper-1" ? /paper\\s*i(?!i)/.test(label) : phase === "paper-2" && /paper\\s*ii/.test(label);
+  if (examSlug === "rbi-grade-a") return phase === "paper-1" ? /paper\s*i(?!i)/.test(label) : phase === "paper-2" && /paper\s*ii/.test(label);
   if (examSlug === "rbi-grade-b") return phase === "phase-1"
-    ? /phase\\s*i(?!i)/.test(label)
-    : phase === "phase-2" && /phase\\s*ii/.test(label);
+    ? /phase\s*i(?!i)/.test(label)
+    : phase === "phase-2" && /phase\s*ii/.test(label);
   if (examSlug === "sebi-grade-a") return phase === "phase-1"
-    ? /phase\\s*i(?!i)/.test(label)
-    : phase === "phase-2" && /phase\\s*ii|phase\\s*i and phase\\s*ii/.test(label);
+    ? /phase\s*i(?!i)/.test(label)
+    : phase === "phase-2" && /phase\s*ii|phase\s*i and phase\s*ii/.test(label);
   if (examSlug === "nabard-grade-a") return phase === "phase-1"
-    ? /prelim|phase\\s*i/.test(label)
-    : phase === "phase-2" && /mains|phase\\s*ii/.test(label);
+    ? /prelim|phase\s*i/.test(label)
+    : phase === "phase-2" && /mains|phase\s*ii/.test(label);
   return false;
 }
 
@@ -130,7 +130,8 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       <a href={exam.officialUrl} target="_blank" rel="noreferrer" className="ep-official-link">Official website <ExternalLink size={14}/></a>
     </section>
     {loadError && <p className="ep-inline-note">{loadError}</p>}
-    {STUDY_TRACKS[examSlug] && <section className="ep-phase-section">
+    {STUDY_TRACKS[examSlug] && <>
+    <section className="ep-phase-section">
       <div className="ep-section-title"><div><span className="ep-eyebrow">WRITTEN EXAMINATION</span><h2>Study by examination stage</h2><p>Existing syllabus entries are filtered by their saved phase and paper labels; shared topics remain visible in each relevant stage.</p></div></div>
       <div className="ep-folder-grid" aria-label="Examination stages">
         {STUDY_TRACKS[examSlug].map((track) => <Link key={track.key} href={`/exam-prep/${examSlug}/syllabus?phase=${track.key}`} className="ep-folder-card"><span className="ep-folder-icon"><Folder size={23}/></span><span className="ep-folder-copy"><b>{track.title}</b><small>{track.description}</small><em>Open stage syllabus</em></span><ChevronRight size={18}/></Link>)}
@@ -139,7 +140,8 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
     <section className="ep-phase-section">
       <div className="ep-section-title"><div><span className="ep-eyebrow">BEYOND WRITTEN EXAMS</span><h2>Final-stage and assessment preparation</h2><p>Prepare for the actual final stages prescribed for this exam, with topic coverage, practice drills and video demonstrations.</p></div></div>
       <Link href={`/exam-prep/${examSlug}/selection-prep`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>Complete Selection Preparation</b><small>Prepare for every official stage through final interview</small><em>Open complete preparation plan</em></span><ChevronRight size={18}/></Link>
-    </section>}
+    </section>
+    </>}
     <section className="ep-folder-grid" aria-label="Study folders">
       <Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-folder-card">
         <span className="ep-folder-icon"><Folder size={23}/></span>
