@@ -4191,7 +4191,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured ESI course sequence, including introduction to the syllabus, Indian economy and economic/social issues.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLHV4yNWrOkojqUmaRxC5KArbH_1ms8QM2",
     tags: ["NABARD Grade A", "ESI", "Economic and Social Issues", "course"],
-    topicKeywords: [ "economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion", "rural economy and livelihoods", "rural economy", "rural backwardness", "rural workforce", "occupational structure", "rural labour", "handloom", "rural development programmes", "panchayati raj", "mgnrega", "nrlm", "social structure", "demographic trends", "urbanisation", "migration", "population growth", "population policy", "poverty measurement", "poverty alleviation programmes", "employment generation", "industrial policy", "labour policy", "globalisation", "privatisation", "economic reforms", "rural and urban poverty", "social movements", "positive discrimination", "human development index", "health infrastructure", "education policy", "concept and characteristics of rural areas", "farmers", "agricultural labourers", "artisans", "handicrafts", "traders", "forest dwellers", "rural non farm sector", "gender issues", "joint family system", "social infrastructure", "sc st obc issues", "rural livelihoods", "social and demographic features", "structural and institutional features", "economic underdevelopment", "opening up of the economy", "industrial performance", "regional imbalances in industrial development", "public sector enterprises"],
+    topicKeywords: [ "economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion", "rural economy and livelihoods", "rural economy", "rural backwardness", "rural workforce", "occupational structure", "rural labour", "handloom", "rural development programmes", "panchayati raj", "mgnrega", "nrlm", "social structure", "demographic trends", "urbanisation", "migration", "population growth", "population policy", "poverty measurement", "poverty alleviation programmes", "employment generation", "industrial policy", "labour policy", "globalisation", "privatisation", "economic reforms", "rural and urban poverty", "social movements", "positive discrimination", "human development index", "health infrastructure", "education policy", "concept and characteristics of rural areas", "farmers", "agricultural labourers", "artisans", "handicrafts", "traders", "forest dwellers", "rural non farm sector", "gender issues", "joint family system", "social infrastructure", "sc st obc issues", "social and demographic features", "structural and institutional features", "economic underdevelopment", "opening up of the economy", "industrial performance", "regional imbalances in industrial development", "public sector enterprises"],
     language: "English",
     videoType: "concept",
     coverage: "Static ESI course playlist. Supplement with current Budget, Economic Survey, government schemes, reports, indices and current affairs for the exam year."
@@ -5182,7 +5182,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Explains human-resource development and social-sector themes for competitive examinations.",
     sourceUrl: "https://www.youtube.com/watch?v=7CwLeFxo8VA",
     tags: ["NABARD Grade A", "topic-matched video"],
-    topicKeywords: ["social justice and human development","social sector and human development","human development","health","education."],
+    topicKeywords: [ "social justice and human development", "social sector and human development", "human development", "health infrastructure", "education policy"],
     language: "Hindi",
     videoType: "concept",
     coverage: "Older lecture; use it for foundational concepts only and update all schemes, indices and statistics from current official sources."
@@ -5364,7 +5364,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "A discussion of the SEBI Act, statutory powers, adjudication and settlement proceedings with former SEBI leadership and legal experts.",
     sourceUrl: "https://www.youtube.com/watch?v=BpP0tUdv3xA",
     tags: ["SEBI Grade A", "topic-matched video"],
-    topicKeywords: ["sebi act", "regulatory powers", "investor protection", "market development"],
+    topicKeywords: [ "sebi act", "regulatory powers", "investor protection", "market development", "objectives"],
     language: "English",
     videoType: "concept",
     coverage: "Official parliamentary discussion and legal context. Read the current amended SEBI Act and regulations for precise statutory provisions."
