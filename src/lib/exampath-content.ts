@@ -7538,7 +7538,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     "exam-practice": 3,
   };
 
-  const broadCoursePattern = /\\bplaylist\\b|\\bfree course\\b|\\bfull course\\b|\\bmasterclass\\b|\\bmarathon\\b|\\brevision series\\b|\\bexam preparation classes\\b|\\bfull topic classes\\b|\\bfull topic playlist\\b/i;
+  const broadCoursePattern = /\bplaylist\b|\bfree course\b|\bfull course\b|\bmasterclass\b|\bmarathon\b|\brevision series\b|\bexam preparation classes\b|\bfull topic classes\b|\bfull topic playlist\b/i;
   const broadCourseIds = new Set([
     "qxhmDlTCbYM",
     "Nn3lJjCPu3w",
