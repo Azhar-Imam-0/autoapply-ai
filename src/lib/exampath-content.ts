@@ -4456,7 +4456,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "YRhHY876In4",
     title: "NABARD Grade A — Forestry, Ecology and Climate Change",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "NABARD Grade A 2026 Complete ARD Free Classes",
     duration: "Long-form topic lecture",
     description: "Dedicated ARD class on forestry, ecology and climate change.",
@@ -4596,7 +4596,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "jQPJ5wi7db8",
     title: "Primary and Secondary Market for RBI Grade B and SEBI Grade A",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "EPFO & Regulatory Bodies · Testbook",
     duration: "43 minutes",
     description: "A dedicated lecture on primary and secondary securities markets for regulatory-exam preparation.",
@@ -4680,7 +4680,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "PlEWl4nsnWQ",
     title: "Securities Markets — An Investor's Perspective | Level 1",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "NSE India",
     duration: "Chapter-based investor education course",
     description: "A structured introductory course covering investment products, inflation, diversification, risk, compounding, SIPs, mutual funds and investor scams.",
@@ -4848,7 +4848,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "HUcPJFqBIFE",
     title: "Alternate Sources of Finance, Social Cost-Benefit Analysis and PPP",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "RPA Academy",
     duration: "Focused SEBI Finance class",
     description: "Covers alternative finance, infrastructure funding, social versus private cost-benefit, externalities, shadow pricing and PPP models.",
@@ -4876,7 +4876,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "FLQILRlGImc",
     title: "Financial Inclusion — Regulatory Exam Lecture",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "PaperTyari",
     duration: "Focused topic lecture",
     description: "Focused explanation of financial inclusion and its role in access to formal finance.",
@@ -4890,7 +4890,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "qfR07yZNeDY",
     title: "Alternate Sources of Finance",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "PaperTyari",
     duration: "Focused topic lecture",
     description: "Explains alternative sources of finance beyond conventional bank borrowing.",
@@ -4918,7 +4918,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "sweGjOHZxxc",
     title: "Inflation and Its Causes",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "StudyIQ IAS",
     duration: "Focused economics lecture",
     description: "Explains major causes of inflation and the distinction between demand-side and supply-side pressures.",
@@ -5017,7 +5017,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "EMJfPFqKWpI",
     title: "Film on Climate Change & Crop Insurance (Hindi) — PMFBY",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "PMFBY",
     duration: "Official scheme explainer",
     description: "Government scheme-channel film introducing climate change and crop insurance under PMFBY.",
@@ -5132,7 +5132,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "CNOWEopjlUQ",
     title: "Demographic Trends | Social Issues",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "BYJU'S Exam Prep",
     duration: "Focused ESI lecture",
     description: "Explains demographic trends and their implications for social and economic development.",
@@ -5174,7 +5174,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "7CwLeFxo8VA",
     title: "Human Resource Development and Social Sector Issues",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "Mrunal",
     duration: "Focused ESI lecture",
     description: "Explains human-resource development and social-sector themes for competitive examinations.",
@@ -5202,7 +5202,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "NVVZqxU1L3k",
     title: "Foreign Exchange and the Economy: Evolution and Exchange Rates",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Open Dialogue by Axis Bank",
     duration: "Expert discussion",
     description: "Explains how inflation, interest rates, trade and capital flows affect foreign exchange rates and the wider economy.",
@@ -5216,7 +5216,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "oEq9VxPKLqI",
     title: "Balance of Payments and Current Account Deficit",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Mrunal",
     duration: "Focused economics lecture",
     description: "Explains BoP methodology, current account components, trade balance, FDI/FPI and foreign-exchange reserves.",
@@ -5230,7 +5230,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "oRaSH1Zd4qQ",
     title: "Rupee Devaluation and Exchange Rate Regimes",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Mrunal",
     duration: "Focused economics lecture",
     description: "Explains fixed and floating exchange-rate regimes, depreciation, devaluation, appreciation and managed floating.",
@@ -5244,7 +5244,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "xQnQ1AEXovg",
     title: "SEBI Free Economics Course Part 3 — National Income Concepts and Measurement",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Affairs Mind",
     duration: "Focused economics lecture",
     description: "Explains national-income concepts and measurement for SEBI Grade A economics.",
@@ -5423,7 +5423,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "0XUPVmKcMmQ",
     title: "SEBI Grade A English — Grammar, Reading Comprehension and Vocabulary",
-    examSlugs: ["sebi-grade-a","nabard-grade-a"],
+    examSlugs: ["sebi-grade-a","nabard-grade-a", "rbi-grade-b"],
     publisher: "Adda247 Regulatory Bodies & SO",
     duration: "Marathon lesson",
     description: "A second exam-oriented English session covering grammar rules, reading comprehension and vocabulary.",
@@ -5553,7 +5553,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "imNFjHwfuok",
     title: "Profit and Loss — Foundation Class",
-    examSlugs: ["sebi-grade-a","nabard-grade-a"],
+    examSlugs: ["sebi-grade-a","nabard-grade-a", "rbi-grade-b"],
     publisher: "Adda247 Banking Classes",
     duration: "Focused concept lesson",
     description: "Cost price, selling price, profit, loss and percentage calculations.",
@@ -5853,7 +5853,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "E60NWLSnBVI",
     title: "Coding-Decoding — Basic Concepts",
-    examSlugs: ["sebi-grade-a","nabard-grade-a"],
+    examSlugs: ["sebi-grade-a","nabard-grade-a", "rbi-grade-b"],
     publisher: "Adda247 Banking Exams",
     duration: "Focused concept lesson",
     description: "Coding-decoding patterns and logical transformations.",
@@ -5879,7 +5879,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "W74D_q9UQos",
     title: "Coded Blood Relations — Reasoning",
-    examSlugs: ["sebi-grade-a","nabard-grade-a"],
+    examSlugs: ["sebi-grade-a","nabard-grade-a", "rbi-grade-b"],
     publisher: "Adda247 Banking Exams",
     duration: "Focused concept lesson",
     description: "Coded family relationships and decoding techniques.",
@@ -5972,7 +5972,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "X1gb5dZrUko",
     title: "Important Government Schemes for NABARD Grade A 2026",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "EduTap",
     duration: "Focused current-affairs revision",
     description: "Revision session on important government schemes relevant to NABARD Grade A 2026, including agriculture and rural-development initiatives.",
@@ -6410,7 +6410,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "Joh68XsZh4M",
     title: "NABARD ARD Chapter 4 — Agro-Climatic and Agro-Ecological Zones",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "Clarity 4 Sure (C4S)",
     duration: "Chapter lecture",
     description: "Explains agro-climatic and agro-ecological zones with important exam questions.",
@@ -6649,7 +6649,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "tlqIe7MMM2o",
     title: "Master English Writing — Essay, Letter, Precis and Reading Comprehension",
-    examSlugs: ["sebi-grade-a","nabard-grade-a"],
+    examSlugs: ["sebi-grade-a","nabard-grade-a", "rbi-grade-b"],
     publisher: "EduGrade Learning",
     duration: "Descriptive writing lesson",
     description: "A structured lesson covering essay, letter, précis and reading-comprehension writing for regulatory and banking examinations.",
@@ -7160,7 +7160,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "th-0qkOZ9NI",
     title: "SEBI Grade A — Securities Market: Capital Market Part I",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Oliveboard",
     duration: "21:06",
     description: "Capital-market lesson from the Oliveboard SEBI Grade A series.",
@@ -7174,7 +7174,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "moWZ37p2y8Q",
     title: "SEBI Grade A — Securities Market: Capital Market Part II",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Oliveboard",
     duration: "26:51",
     description: "Continuation of Oliveboard's SEBI Grade A capital-market series.",
@@ -7230,7 +7230,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "U1g0G5BDKno",
     title: "Kisan Credit Card (KCC) Scheme | Important Government Schemes & MCQs",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "EduTap",
     duration: "Scheme explainer and MCQ lesson",
     description: "A focused Kisan Credit Card scheme lesson covering the purpose and farmer-credit framework. It is an older lesson, so check eligibility, interest-subvention rules, limits and current guidelines against the latest official notifications.",
@@ -7301,7 +7301,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "4UQgaQz0ZkU",
     title: "Cash Flow and Ratios — Quick Revision",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Target 80/80 Accountancy",
     duration: "Topic lesson",
     description: "A focused revision lesson covering cash-flow statements and financial ratios.",
@@ -7329,7 +7329,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "JgpXhk9FlZY",
     title: "Motivation Theories (Management) for RBI and SEBI",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Anuj Sir",
     duration: "Topic lesson",
     description: "A focused management lecture on motivation theories for regulatory-exam preparation.",
@@ -7469,7 +7469,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "rt-yiuQzRcc",
     title: "Concept of Agro-Climatic Zones — NABARD Grade A",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "NABARD ARD educator",
     duration: "Topic lesson",
     description: "A focused concept lesson on agro-climatic zones for NABARD Grade A ARD.",
@@ -7623,7 +7623,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "sc5Plvg3v-M",
     title: "SEBI Grade A — Indian Financial System",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["sebi-grade-a", "rbi-grade-b"],
     publisher: "Bank Exams Today",
     duration: "Topic lesson",
     description: "A SEBI Grade A lesson on India's financial system.",
@@ -7651,7 +7651,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "FlIhUpdiuy0",
     title: "NABARD Grade A 2023 — Opening Up the Indian Economy",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a", "rbi-grade-b"],
     publisher: "NABARD ESI educator",
     duration: "Topic lesson",
     description: "A focused ESI lesson on economic underdevelopment, opening up the Indian economy and economic reforms.",
@@ -7804,8 +7804,14 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
       const topicHasKeyword =
         paddedTopicText.includes(` ${normalizedKeyword} `) ||
         (keywordWords.length === 2 && keywordWords.every((word) => paddedTopicText.includes(` ${word} `)));
-      return topicHasKeyword &&
-        video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").includes(normalizedKeyword);
+      const stopWords = new Set(["the", "and", "for", "with", "from", "into", "its", "how", "what", "why", "are", "was", "were", "this", "that", "part", "grade", "exam", "class", "lesson", "india", "indian"]);
+      const titleWords = video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").split(/\\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
+      const topicWords = topicText.split(/\\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
+      const titleTopicOverlap = new Set(titleWords.filter((word) => topicWords.includes(word)));
+      const hasSpecificTitleOverlap = titleTopicOverlap.size >= 2;
+      return (topicHasKeyword &&
+        video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").includes(normalizedKeyword)) ||
+        hasSpecificTitleOverlap;
     })
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
