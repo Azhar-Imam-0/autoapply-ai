@@ -6907,7 +6907,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Academic foundation in food process engineering. Supplement with India-specific agro-processing value chains, post-harvest handling, processing machinery, food safety and government support schemes."
   },
-,
   {
     id: "P1ObphNAL3A",
     title: "5S Methodology — Workplace Organisation and Lean Basics",
