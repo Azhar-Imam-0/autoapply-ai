@@ -4714,7 +4714,64 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
 
-  if (!topicText) return [];
+  if (!topicText) return [,
+  {
+    id: "ij0_6z0ZT4o",
+    title: "Address Investor Grievances with the SCORES 2.0 System",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "BSE India",
+    duration: "Investor education video",
+    description: "Explains the SCORES 2.0 investor grievance process, including complaint filing, tracking and the review mechanism.",
+    sourceUrl: "https://www.youtube.com/watch?v=ij0_6z0ZT4o",
+    tags: ["SEBI Grade A", "SCORES 2.0", "investor protection", "grievance redressal"],
+    topicKeywords: ["investor protection and grievance redressal", "scores", "grievance redressal"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused SCORES 2.0 process explainer. Use current SEBI instructions for the latest complaint categories, timelines and escalation rules."
+  },
+  {
+    id: "o1Uju5rBtrw",
+    title: "Investing Demystified — Intermediaries",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "NSE India",
+    duration: "Investor education video",
+    description: "Shows how brokers, exchanges, clearing and settlement systems, depositories and DPs fit together in an investor trade.",
+    sourceUrl: "https://www.youtube.com/watch?v=o1Uju5rBtrw",
+    tags: ["SEBI Grade A", "market intermediaries", "brokers", "depositories", "clearing", "settlement"],
+    topicKeywords: ["market intermediaries", "stock brokers", "depositories", "custodians", "investment advisers"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Concise market-infrastructure explainer covering accounts, order execution, clearing/settlement and depositories/DPs. Supplement with full SEBI registration and role-specific rules for merchant bankers, custodians and investment advisers."
+  },
+  {
+    id: "PlEWl4nsnWQ",
+    title: "Securities Markets — An Investor's Perspective | Level 1",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "NSE India",
+    duration: "Chapter-based investor education course",
+    description: "A structured introductory course covering investment products, inflation, diversification, risk, compounding, SIPs, mutual funds and investor scams.",
+    sourceUrl: "https://www.youtube.com/watch?v=PlEWl4nsnWQ",
+    tags: ["SEBI Grade A", "securities markets", "mutual funds", "investment products", "investor awareness"],
+    topicKeywords: ["mutual funds and investment products", "financial sector and markets", "investor protection and grievance redressal"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Beginner investor-awareness course with chapters on investment products, mutual funds and scams. It is not a full SEBI Grade A Paper 2 course and does not replace product regulations or valuation theory."
+  },
+  {
+    id: "PL6UO8P0F6ELXrOcnu-yhsg5zRJsexZaSa",
+    title: "NABARD Grade A — Daily ARD Mains Discussions and PYQ Series",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Clarity 4 Sure",
+    duration: "Multi-video topic discussion playlist",
+    description: "Fourteen days of ARD mains discussions followed by topic-wise previous-question analysis and application-focused discussions.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL6UO8P0F6ELXrOcnu-yhsg5zRJsexZaSa",
+    tags: ["NABARD Grade A", "ARD", "Phase II", "Mains", "PYQ analysis"],
+    topicKeywords: ["agronomy and crop production", "soil and water conservation", "seeds and agricultural meteorology", "ecology and climate change", "agricultural economics and marketing", "agricultural credit and rural institutions", "rural development institutions and programmes"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Mains discussion and PYQ supplement. It is not a substitute for the complete chapter-wise ARD concept playlist; use it after learning the relevant topic."
+  }
+];
   const paddedTopicText = ` ${topicText} `;
 
   const typePriority: Record<NonNullable<OfficialVideo["videoType"]>, number> = {
