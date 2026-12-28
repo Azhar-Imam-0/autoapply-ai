@@ -7800,7 +7800,11 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
       const wordCount = normalizedKeyword.split(" ").filter(Boolean).length;
       const isAcronym = /^[A-Z0-9]{2,5}$/.test(keyword.trim());
       if (!normalizedKeyword || (wordCount === 1 && !isAcronym && genericSingleKeywords.has(normalizedKeyword))) return false;
-      return paddedTopicText.includes(` ${normalizedKeyword} `) &&
+      const keywordWords = normalizedKeyword.split(" ").filter(Boolean);
+      const topicHasKeyword =
+        paddedTopicText.includes(` ${normalizedKeyword} `) ||
+        (keywordWords.length === 2 && keywordWords.every((word) => paddedTopicText.includes(` ${word} `)));
+      return topicHasKeyword &&
         video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").includes(normalizedKeyword);
     })
   ).sort((a, b) =>
