@@ -4291,7 +4291,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Section-wise Companies Act, 2013 lecture sequence identified for SEBI Grade A preparation.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLE9WfizlEQXLap59tChZnMi47rgL9fMx0",
     tags: ["SEBI Grade A", "Companies Act 2013", "company law", "section wise"],
-    topicKeywords: [ "companies act", "companies act 2013", "company law", "corporate governance", "prospectus", "allotment of securities", "share capital and debentures", "dividend", "audit and auditors", "appointment of directors", "board meetings", "meetings of board and its powers", "nclt", "nclat", "disclosure", "enforcement", "investor protection", "objectives of sebi"],
+    topicKeywords: [ "companies act", "companies act 2013", "company law", "corporate governance", "prospectus", "allotment of securities", "share capital and debentures", "dividend", "audit and auditors", "appointment of directors", "board meetings", "meetings of board and its powers", "nclt", "nclat"],
     language: "English",
     videoType: "concept",
     coverage: "Section-wise lecture sequence. Confirm coverage of the exact SEBI-notified chapters—prospectus/allotment, share capital/debentures, dividend, audit, directors, board meetings and NCLT/NCLAT—and use current bare-act amendments."
