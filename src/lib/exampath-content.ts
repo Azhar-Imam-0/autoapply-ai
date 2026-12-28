@@ -4608,6 +4608,64 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Focused formal-letter lesson. Pair with essay, précis and comprehension lessons; check the latest exam format before practice."
   }
 
+  ,
+  {
+    id: "jQPJ5wi7db8",
+    title: "Primary and Secondary Market for RBI Grade B and SEBI Grade A",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EPFO & Regulatory Bodies · Testbook",
+    duration: "43 minutes",
+    description: "A dedicated lecture on primary and secondary securities markets for regulatory-exam preparation.",
+    sourceUrl: "https://www.youtube.com/watch?v=jQPJ5wi7db8",
+    tags: ["SEBI Grade A", "primary market", "secondary market", "securities market"],
+    topicKeywords: ["primary and secondary markets", "ipo book building listing trading settlement", "primary market", "secondary market"],
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "A focused 43-minute lecture on primary and secondary markets. Use the SEBI topic notes for finer distinctions, current issue rules, clearing and settlement updates."
+  },
+  {
+    id: "jIYRZQenjFE",
+    title: "SEBI Grade A — Primary Market: Theory, PYQs and MCQs",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduAastra",
+    duration: "16 minutes",
+    description: "A SEBI Grade A General Awareness course chapter dedicated to the primary market.",
+    sourceUrl: "https://www.youtube.com/watch?v=jIYRZQenjFE",
+    tags: ["SEBI Grade A", "primary market", "IPO", "PYQs", "MCQs"],
+    topicKeywords: ["primary and secondary markets", "primary market", "ipo book building", "ipo"],
+    language: "Hindi",
+    videoType: "exam-practice",
+    coverage: "Short course chapter on the primary market with theory and practice. It is a supplement, not a complete treatment of all issue regulations and settlement procedures."
+  },
+  {
+    id: "XYu08wfWJQ0",
+    title: "SEBI Grade A — Secondary Market and Stock Market Indices",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduAastra",
+    duration: "18 minutes",
+    description: "A SEBI Grade A General Awareness course chapter on the secondary market and stock-market indices.",
+    sourceUrl: "https://www.youtube.com/watch?v=XYu08wfWJQ0",
+    tags: ["SEBI Grade A", "secondary market", "stock market indices"],
+    topicKeywords: ["primary and secondary markets", "secondary market", "trading and settlement", "stock market indices"],
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Focused secondary-market and indices chapter. Pair with detailed notes on order types, clearing corporations, settlement and current market rules."
+  },
+  {
+    id: "ql1OrGREI38",
+    title: "SEBI Guidelines for Book Building Process",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Gulyani Classes",
+    duration: "21 minutes",
+    description: "A focused lecture on the book-building process and its regulatory context.",
+    sourceUrl: "https://www.youtube.com/watch?v=ql1OrGREI38",
+    tags: ["SEBI Grade A", "book building", "IPO", "price discovery"],
+    topicKeywords: ["primary and secondary markets", "book building", "ipo book building"],
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Book-building-focused supplementary lesson. The upload is older; confirm all procedural and regulatory details against current SEBI ICDR regulations."
+  }
+
 ];
 
 
