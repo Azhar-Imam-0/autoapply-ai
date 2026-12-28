@@ -34,7 +34,8 @@ export function QuestionBankMock({ examSlug }: { examSlug: string }) {
     if (!supabase || !exam) { setLoading(false); return; }
     let alive = true;
     (async () => {
-      let questionQuery: any;
+      let data: PracticeQuestion[] | null = null;
+      let questionError: { message: string } | null = null;
       if (examSlug === "rbi-grade-a") {
         const { data: lessons, error: lessonError } = await supabase
           .from("rbi_gk_lessons")
@@ -47,24 +48,28 @@ export function QuestionBankMock({ examSlug }: { examSlug: string }) {
           if (alive) { setQuestions([]); setLoading(false); }
           return;
         }
-        questionQuery = supabase.from("rbi_gk_questions")
+        const result = await supabase.from("rbi_gk_questions")
           .select("id,question,options,correct_option,explanation,negative_marks")
           .in("lesson_id", lessonIds)
           .eq("answer_status", "verified")
           .not("correct_option", "is", null)
           .limit(200);
+        data = (result.data || []) as PracticeQuestion[];
+        questionError = result.error;
       } else {
-        questionQuery = supabase.from("rbi_gk_questions")
+        const result = await supabase.from("rbi_gk_questions")
           .select("id,question,options,correct_option,explanation,negative_marks")
           .contains("exam_codes", [exam.code])
           .eq("answer_status", "verified")
           .not("correct_option", "is", null)
           .limit(200);
+        data = (result.data || []) as PracticeQuestion[];
+        questionError = result.error;
       }
-      const { data, error: questionError } = await questionQuery;
       if (!alive) return;
       if (questionError) setError(questionError.message);
-      const valid = (data || []).filter((q: PracticeQuestion) =>
+      if (questionError) setError(questionError.message);
+      const valid = (data || []).filter((q) =>
         q.question?.trim() && Array.isArray(q.options) && q.options.length >= 2 &&
         Number.isInteger(q.correct_option) && q.correct_option >= 0 && q.correct_option < q.options.length &&
         q.explanation?.trim()
