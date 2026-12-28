@@ -45,12 +45,12 @@ type Lesson = {
 type LessonSection = { id: string; lesson_id: string; section_order: number; section_type: string; heading: string; content: string; question_ids: string[] | null };
 type Question = { id: string; lesson_id: string; question: string; options: string[]; correct_option: number; explanation: string; why_others_wrong: string | null; answer_status: string };
 
-type StudyPhase = "phase-1" | "phase-2" | "online-exam";
+type StudyPhase = "phase-1" | "phase-2" | "paper-1" | "paper-2";
 
 function belongsToStudyPhase(examSlug: string, item: Pick<SyllabusItem, "phase" | "paper">, phase?: StudyPhase) {
   if (!phase) return true;
   const label = `${item.phase || ""} ${item.paper || ""}`.toLowerCase();
-  if (examSlug === "rbi-grade-a") return phase === "online-exam";
+  if (examSlug === "rbi-grade-a") return phase === "paper-1" ? /paper\\s*i(?!i)/.test(label) : phase === "paper-2" && /paper\\s*ii/.test(label);
   if (examSlug === "rbi-grade-b") return phase === "phase-1"
     ? /phase\\s*i(?!i)/.test(label)
     : phase === "phase-2" && /phase\\s*ii/.test(label);
@@ -69,7 +69,7 @@ const STUDY_TRACKS: Record<string, { key: StudyPhase; title: string; description
     { key: "phase-2", title: "Phase II · Mains", description: "ESI, Finance & Management and English Writing Skills" },
   ],
   "rbi-grade-a": [
-    { key: "online-exam", title: "Online / CBT Examination", description: "Paper I and Paper II syllabus as listed in the current RBI Grade A catalogue" },
+    { key: "paper-1", title: "Paper I · Objective", description: "Reasoning, Quantitative Aptitude, English Language and General Awareness" },\n    { key: "paper-2", title: "Paper II · Descriptive English", description: "Short essays and précis writing" },
   ],
   "nabard-grade-a": [
     { key: "phase-1", title: "Phase I · Prelims", description: "Qualifying sections and merit areas including GA, ESI and ARD" },
@@ -217,7 +217,7 @@ export function SubjectTopicsPage({ examSlug, subjectSlug, phase }: { examSlug: 
   }, [items]);
   if (!exam) return <PageShell examSlug={examSlug} current="Topics"><h1>Exam not found</h1></PageShell>;
   return <PageShell examSlug={examSlug} current={subject}>
-    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · {phase === "phase-1" ? "PHASE I" : phase === "phase-2" ? "PHASE II" : phase === "online-exam" ? "ONLINE / CBT" : "SYLLABUS"}</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · {phase === "phase-1" ? "PHASE I" : phase === "phase-2" ? "PHASE II" : phase === "paper-1" ? "PAPER I" : phase === "paper-2" ? "PAPER II" : "SYLLABUS"}</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
     {error && <p className="ep-inline-note">Could not load topics: {error}</p>}
     {loading ? <div className="ep-loading">Loading topics…</div> : topicGroups.length ? <div className="ep-topic-list">{topicGroups.map(([topic, rows], index) => <article className="ep-topic-row ep-topic-group" key={topic}><div className="ep-topic-main"><span className="ep-topic-number">{String(index + 1).padStart(2, "0")}</span><div><b>{topic}</b><small>{rows.length} subtopic{rows.length === 1 ? "" : "s"}</small></div></div><div className="ep-topic-subtopics">{rows.map((row) => <Link key={row.id} href={`/exam-prep/${examSlug}/topic/${row.id}`}><span>{row.subtopic || "Open topic material"}</span><ChevronRight size={14}/></Link>)}</div></article>)}</div> : <div className="ep-empty"><h2>Topics are being organised</h2><p>This subject does not have mapped topics yet.</p></div>}
   </PageShell>;
