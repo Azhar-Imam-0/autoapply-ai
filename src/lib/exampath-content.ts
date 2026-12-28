@@ -26,6 +26,7 @@ export type OfficialVideo = {
   tags: string[];
   /** Only explicit syllabus terms belong here. Broad exam tags are not topic mappings. */
   topicKeywords: string[];
+  topicIds?: string[];
   publishedAt?: string;
   language?: string;
   videoType?: "foundation" | "concept" | "exam-practice" | "current-update";
@@ -33,6 +34,7 @@ export type OfficialVideo = {
 };
 
 export type TopicVideoTarget = {
+  id?: string | null;
   subject?: string | null;
   topic?: string | null;
   subtopic?: string | null;
@@ -9155,7 +9157,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     !broadCourseIds.has(video.id) &&
     !video.sourceUrl.includes("playlist?list=") &&
     !broadCoursePattern.test(video.title) &&
-    video.topicKeywords.some((keyword) => {
+    (Boolean(topic.id && video.topicIds?.includes(topic.id)) || video.topicKeywords.some((keyword) => {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       const wordCount = normalizedKeyword.split(" ").filter(Boolean).length;
       const isAcronym = /^[A-Z0-9]{2,5}$/.test(keyword.trim()) || acronymKeywords.has(normalizedKeyword);
@@ -9186,7 +9188,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
       return topicHasKeyword &&
         titleText.includes(normalizedKeyword) &&
         (keywordInTopicTitle || titleMatchesTopic || keywordTopicOverlap || isAcronym);
-    })
+    }))
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
     (typePriority[b.videoType || "foundation"] ?? 1)
