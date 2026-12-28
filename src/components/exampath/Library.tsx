@@ -51,8 +51,8 @@ function syllabusPhase(item: Pick<SyllabusItem, "phase" | "paper">): PhaseKey | 
   const explicit = (item.phase || "").trim().toLowerCase();
   const paper = (item.paper || "").trim().toLowerCase();
   const value = explicit || paper;
-  if (/^phase\\s*ii(?:\\b|$)/.test(value)) return "phase-2";
-  if (/^phase\\s*i(?:\\b|$)/.test(value)) return "phase-1";
+  if (/^phase\s*ii(?:\b|$)/.test(value)) return "phase-2";
+  if (/^phase\s*i(?:\b|$)/.test(value)) return "phase-1";
   return null;
 }
 
