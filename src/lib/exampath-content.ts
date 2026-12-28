@@ -5015,7 +5015,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     sourceUrl: "https://www.youtube.com/watch?v=pT8v06lmXWo",
     tags: ["NABARD Grade A", "ARD", "PMFBY", "crop insurance", "agricultural risk management"],
     topicKeywords: ["agricultural risk management", "crop insurance", "pmfby", "weather based crop insurance", "climate resilience"],
-    publishedAt: "2026-09-01",
     language: "Hindi",
     videoType: "concept",
     coverage: "Focused PMFBY scheme lesson. Pair with official PMFBY operational guidelines and FAQs for current eligibility, notified crops, risks, exclusions and claim rules; does not cover every agricultural production, price and credit risk."
