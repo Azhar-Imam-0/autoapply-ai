@@ -4664,8 +4664,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "Hindi",
     videoType: "concept",
     coverage: "Book-building-focused supplementary lesson. The upload is older; confirm all procedural and regulatory details against current SEBI ICDR regulations."
-  }
-
+  },
   {
     id: "ij0_6z0ZT4o",
     title: "Address Investor Grievances with the SCORES 2.0 System",
