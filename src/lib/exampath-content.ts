@@ -673,6 +673,21 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   },
 
   {
+    id: "fDIoQY872lc",
+    title: "RBI Grade B ESI — Complete Economic and Social Issues One-Shot",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "ARYAN'S GRADE B",
+    duration: "Approx. 7 hr 45 min",
+    description: "Chaptered ESI lecture covering economics foundations, national income, growth and development, poverty, employment, sustainable development, economic history, 1991 reforms, public finance, monetary and fiscal policy, Budget, FRBM, balance of payments, international institutions, demography, social justice, agriculture and the services sector.",
+    sourceUrl: "https://www.youtube.com/watch?v=fDIoQY872lc",
+    tags: ["RBI Grade B", "ESI", "national income", "poverty", "employment", "economic reforms", "public finance", "globalisation"],
+    topicKeywords: ["growth and development", "measurement of growth", "national income accounting", "poverty and employment", "poverty alleviation", "employment generation", "sustainable development", "environment and climate", "economic history of india", "indian economic reforms", "industrial and labour policy", "industrial development in india", "monetary and fiscal policy since 1991", "fiscal policy and public finance", "union budget", "external sector and globalisation", "balance of payments", "international economic institutions", "demography and social structure", "social justice and human development", "indian agriculture", "services sector in india"],
+    publishedAt: "2025-07-25",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "Broad ESI foundation and revision lecture with chapters covering the listed topics. It is not a substitute for detailed lessons, current Economic Survey/Budget data, updated schemes/reports, or topic-wise answer writing. Check the linked chapters against the current RBI syllabus."
+  },
+  {
     id: "nFUh4bh65DA",
     title: "RBI Grade B Finance — 6-Hour Chaptered One-Shot",
     examSlugs: ["rbi-grade-b"],
