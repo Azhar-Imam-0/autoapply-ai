@@ -137,7 +137,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       </div>
     </section>
     <section className="ep-phase-section">
-      <div className="ep-section-title"><div><span className="ep-eyebrow">BEYOND WRITTEN EXAMS</span><h2>Group activities, assessments and interview</h2><p>Stage-specific preparation, topic coverage, practice drills and video demonstrations.</p></div></div>
+      <div className="ep-section-title"><div><span className="ep-eyebrow">BEYOND WRITTEN EXAMS</span><h2>Final-stage and assessment preparation</h2><p>Prepare for the actual final stages prescribed for this exam, with topic coverage, practice drills and video demonstrations.</p></div></div>
       <Link href={`/exam-prep/${examSlug}/selection-prep`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>Complete Selection Preparation</b><small>Prepare for every official stage through final interview</small><em>Open complete preparation plan</em></span><ChevronRight size={18}/></Link>
     </section>}
     <section className="ep-folder-grid" aria-label="Study folders">
