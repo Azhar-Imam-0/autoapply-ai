@@ -697,7 +697,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "EduTap ARD course for NABARD Grade A 2025. The publisher presents it as a complete ARD course, but the available source extraction did not expose a reliable full chapter list; use it as a broad revision resource, not proof that every syllabus subtopic is taught.",
     sourceUrl: "https://www.youtube.com/watch?v=qxhmDlTCbYM",
     tags: ["NABARD Grade A", "ARD", "agronomy", "soil", "irrigation", "animal husbandry", "fisheries", "forestry"],
-    topicKeywords: [ "agronomy and crop production", "seeds and agricultural meteorology", "soil and water conservation", "irrigation and water resources", "plantation and horticulture", "animal husbandry and livestock", "fisheries and aquaculture", "forestry and forest management", "indian agriculture and farm management", "horticulture and plantation crops", "forestry and natural resources", "agricultural credit and rural institutions", "soil profile", "soil water potential", "soil erosion", "types of irrigation", "crop water requirement", "seed certification", "composite fish culture", "milk production", "poultry and eggs", "weed classification", "dryland agriculture", "cropping pattern", "farming systems", "plant nutrients", "scientific names of crops", "post harvest management of horticulture crops", "agroforestry", "social forestry", "agricultural economics", "cooperative societies", "present scenario of indian agriculture", "recent trends in agriculture", "major agricultural challenges", "viability of agriculture", "factors of production", "farm management concepts", "types of farm management", "present scenario and trends in indian agriculture and allied activities", "major challenges and viability", "farm management concepts and types"],
+    topicKeywords: [ "agronomy and crop production", "seeds and agricultural meteorology", "soil and water conservation", "irrigation and water resources", "plantation and horticulture", "animal husbandry and livestock", "fisheries and aquaculture", "forestry and forest management", "indian agriculture and farm management", "horticulture and plantation crops", "forestry and natural resources", "soil profile", "soil water potential", "soil erosion", "types of irrigation", "crop water requirement", "seed certification", "composite fish culture", "milk production", "poultry and eggs", "weed classification", "dryland agriculture", "cropping pattern", "farming systems", "plant nutrients", "scientific names of crops", "post harvest management of horticulture crops", "agroforestry", "social forestry", "agricultural economics", "cooperative societies", "present scenario of indian agriculture", "recent trends in agriculture", "major agricultural challenges", "viability of agriculture", "factors of production", "farm management concepts", "types of farm management", "present scenario and trends in indian agriculture and allied activities", "major challenges and viability", "farm management concepts and types"],
     publishedAt: "2025-11-17",
     language: "English",
     videoType: "foundation",
@@ -4700,7 +4700,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Fourteen days of ARD mains discussions followed by topic-wise previous-question analysis and application-focused discussions.",
     sourceUrl: "https://www.youtube.com/playlist?list=PL6UO8P0F6ELXrOcnu-yhsg5zRJsexZaSa",
     tags: ["NABARD Grade A", "ARD", "Phase II", "Mains", "PYQ analysis"],
-    topicKeywords: ["agronomy and crop production", "soil and water conservation", "seeds and agricultural meteorology", "ecology and climate change", "agricultural economics and marketing", "agricultural credit and rural institutions", "rural development institutions and programmes"],
+    topicKeywords: ["agronomy and crop production", "soil and water conservation", "seeds and agricultural meteorology", "ecology and climate change", "agricultural economics and marketing",  "rural development institutions and programmes"],
     language: "English",
     videoType: "exam-practice",
     coverage: "Mains discussion and PYQ supplement. It is not a substitute for the complete chapter-wise ARD concept playlist; use it after learning the relevant topic."
@@ -7228,6 +7228,20 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Focused commodity-market lesson. Supplement with futures, options, hedging, exchange mechanisms, contract specifications and current regulations. Embed status not individually confirmed."
   },
   {
+    id: "U1g0G5BDKno",
+    title: "Kisan Credit Card (KCC) Scheme | Important Government Schemes & MCQs",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap",
+    duration: "Scheme explainer and MCQ lesson",
+    description: "A focused Kisan Credit Card scheme lesson covering the purpose and farmer-credit framework. It is an older lesson, so check eligibility, interest-subvention rules, limits and current guidelines against the latest official notifications.",
+    sourceUrl: "https://www.youtube.com/watch?v=U1g0G5BDKno",
+    tags: ["NABARD Grade A", "Kisan Credit Card", "Agricultural Credit", "Government Schemes"],
+    topicKeywords: ["agricultural credit and rural institutions", "agricultural finance and rural credit", "kisan credit card", "kcc", "crop loans"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused KCC scheme lesson. Update all rates, eligibility, limits and interest-subvention details from current government and RBI/NABARD sources."
+  },
+  {
     id: "hYusrBuKV70",
     title: "Farm Loans Available at 4% — NABARD Explains How Farmers Can Access Cheaper Credit",
     examSlugs: ["nabard-grade-a"],
@@ -7328,10 +7342,18 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     "exam-practice": 3,
   };
 
-  const broadCoursePattern = /complete ard free classes|agriculture & rural development classes|full syllabus playlist|complete ard preparation|a to z exam preparation|full-topic classes/i;
+  const broadCoursePattern = /complete\\s+ard|full\\s+syllabus|a\\s+to\\s+z\\s+preparation|complete\\s+agriculture|course\\s+overview\\s+only/i;
+  const broadCourseIds = new Set([
+    "qxhmDlTCbYM",
+    "Nn3lJjCPu3w",
+    "PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
+    "0rcMIcVpdSc",
+  ]);
   const matched = OFFICIAL_VIDEOS.filter((video) =>
     video.examSlugs.includes(slug) &&
+    !broadCourseIds.has(video.id) &&
     !broadCoursePattern.test(video.title) &&
+    !broadCoursePattern.test(video.coverage || "") &&
     video.topicKeywords.some((keyword) => {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       return normalizedKeyword.length > 0 && paddedTopicText.includes(` ${normalizedKeyword} `);
