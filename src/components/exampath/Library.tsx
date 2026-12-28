@@ -179,15 +179,16 @@ export function SyllabusFolderPage({ examSlug, phase }: { examSlug: string; phas
       setLoading(false);
     });
     return () => { alive = false; };
-  }, [supabase, exam]);
+  }, [supabase, exam, examSlug, phase]);
   const groups = useMemo(() => {
     const map = new Map<string, SyllabusItem[]>();
     items.forEach((item) => map.set(item.subject || "Other topics", [...(map.get(item.subject || "Other topics") || []), item]));
     return [...map.entries()];
   }, [items]);
   if (!exam) return <PageShell examSlug={examSlug} current="Syllabus"><h1>Exam not found</h1></PageShell>;
-  return <PageShell examSlug={examSlug} current="Syllabus">
-    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name}</span><h1>Syllabus</h1><p>Choose a subject folder to see its topics.</p></section>
+  const phaseTitle = phase === "phase-1" ? "Phase I Syllabus" : phase === "phase-2" ? "Phase II Syllabus" : phase === "paper-1" ? "Paper I Syllabus" : phase === "paper-2" ? "Paper II Syllabus" : "Syllabus";
+  return <PageShell examSlug={examSlug} current={phaseTitle}>
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name}</span><h1>{phaseTitle}</h1><p>Choose a subject folder to see its topics. Shared syllabus topics remain visible in every applicable paper.</p></section>
     {error && <p className="ep-inline-note">Could not load syllabus: {error}</p>}
     {loading ? <div className="ep-loading">Loading syllabus folders…</div> : groups.length ? <div className="ep-subject-list">{groups.map(([subject, rows]) => <Link key={subject} href={`/exam-prep/${examSlug}/syllabus/${slugify(subject)}${phase ? `?phase=${phase}` : ""}`} className="ep-subject-row"><span className="ep-folder-icon"><Folder size={21}/></span><span><b>{subject}</b><small>{[...new Set(rows.map((row) => row.paper).filter(Boolean))].join(" · ") || "Syllabus topics"}</small></span><em>{new Set(rows.map((row) => row.topic)).size} topics</em><ChevronRight size={17}/></Link>)}</div> : <div className="ep-empty"><h2>Syllabus is being organised</h2><p>There are no syllabus entries available for this exam yet.</p></div>}
   </PageShell>;
