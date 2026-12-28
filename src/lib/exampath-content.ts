@@ -9179,7 +9179,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
       const topicTitleWords = topicTitleText.split(/\s+/).filter((word) => word.length > 3 && !genericSingleKeywords.has(word));
       const titleMatchesTopic = topicTitleWords.some((word) => ` ${titleText} `.includes(` ${word} `));
       const keywordTopicOverlap = normalizedKeyword.split(" ").some((word) =>
-        word.length > 3 && !genericSingleKeywords.has(word) &&
+        word.length > 3 &&
         ` ${topicTitleText} `.includes(` ${word} `) &&
         ` ${titleText} `.includes(` ${word} `)
       );
