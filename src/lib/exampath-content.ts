@@ -9699,7 +9699,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "exam-practice",
     coverage: "Objective-English practice covering cloze, para jumbles and comprehension. Supplement with grammar, error spotting, fillers and vocabulary."
   },
-,
   {
     id: "sAcxqSCrnHY",
     title: "RBI Grade A 2026 · 50 Important Government Schemes",
