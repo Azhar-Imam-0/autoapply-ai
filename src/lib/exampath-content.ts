@@ -3990,6 +3990,63 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     "videoType": "current-update",
     "coverage": "MARCH 2026 FINANCE CURRENT AFFAIRS ONLY. Historical monthly revision. Do not use as current coverage after March 2026; check the latest RBI notifications and monthly archive."
   },
+
+  {
+    id: "9qgMqM1NESY",
+    title: "Full Commerce & Accountancy Course in One Video | SEBI & PFRDA 2026",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "RPA Academy",
+    duration: "Long-form full course",
+    description: "A long-form course covering accounting fundamentals, cash flow, share capital transactions, ESOP, buy-back, accounting standards, depreciation, fund flow, costing, final accounts and ratio analysis.",
+    sourceUrl: "https://www.youtube.com/watch?v=9qgMqM1NESY",
+    tags: ["SEBI Grade A", "Commerce", "Accountancy", "Accounting Standards", "Costing"],
+    topicKeywords: ["commerce and accountancy", "accounting and financial statements", "corporate accounting", "accounting standards", "cash flow", "fund flow", "ratio analysis", "share capital", "costing"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Broad Commerce & Accountancy course with costing coverage. Check the SEBI syllabus checklist alongside it: not every prescribed standard, chapter or subtopic is guaranteed to be covered in equal depth."
+  },
+  {
+    id: "qcu72dMlWrY",
+    title: "Finance Masterclass | Finance for RBI, SEBI, IFSCA and PFRDA",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "RPA Academy",
+    duration: "Long-form masterclass",
+    description: "Covers derivatives, PPP, NBFCs, corporate governance, Basel norms, financial risk management, time value of money, cash flow, fund flow, ratios and digital payments.",
+    sourceUrl: "https://www.youtube.com/watch?v=qcu72dMlWrY",
+    tags: ["SEBI Grade A", "Finance", "Derivatives", "Financial Markets", "PPP", "NBFC"],
+    topicKeywords: ["finance", "financial system", "financial markets", "derivatives", "public private partnership", "financial inclusion", "non banking financial institutions", "cash flow", "fund flow", "ratio analysis", "financial risk"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Broad finance masterclass with timestamps for derivatives, PPP, NBFCs, Basel, risk, TVM, cash flow, fund flow, ratios and digital payments. Supplement with the latest SEBI/RBI regulations, tax and fiscal-policy topics, and the official syllabus."
+  },
+  {
+    id: "qxhmDlTCbYM",
+    title: "Agriculture & Rural Development Classes for NABARD Grade A 2025",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Long-form topic revision",
+    description: "A broad ARD revision session covering soil, irrigation, crop water requirements, seed certification, fisheries, dairy, weeds, dryland agriculture, cropping patterns, farming systems, nutrients, horticulture post-harvest management, agroforestry, social forestry, agricultural economics and cooperatives.",
+    sourceUrl: "https://www.youtube.com/watch?v=qxhmDlTCbYM",
+    tags: ["NABARD Grade A", "ARD", "Agriculture", "Rural Development", "Soil", "Irrigation", "Fisheries"],
+    topicKeywords: ["agriculture and rural development", "agronomy", "crop production", "soil and water", "soil conservation", "irrigation", "seeds", "agricultural meteorology", "animal husbandry", "dairy", "fisheries", "horticulture", "agroforestry", "forestry", "agricultural economics", "cooperative societies"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Broad revision video with topic timestamps. It is not a substitute for separate full lessons on every ARD subtopic, current schemes, rural institutions, agricultural credit and updated policy."
+  },
+  {
+    id: "4S7x5X4Q6pQ",
+    title: "NABARD Grade A Phase II 2025 | Complete ESI in One Shot",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Podcast Prep · Mind Maps",
+    duration: "Long-form ESI revision",
+    description: "Covers Indian economy, inflation, employment, poverty alleviation, population, agriculture, industry, rural banking, globalisation, social structure, education and social justice.",
+    sourceUrl: "https://www.youtube.com/watch?v=4S7x5X4Q6pQ",
+    tags: ["NABARD Grade A", "ESI", "Indian Economy", "Rural Banking", "Social Issues"],
+    topicKeywords: ["economic and social issues", "indian economy", "inflation", "poverty", "employment", "population", "agriculture", "industry", "rural banking", "globalisation", "social structure", "education", "social justice", "human development"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Broad ESI revision session with topic timestamps. Update it with current official statistics, recent government programmes, reports, indices and policy changes before relying on it for the current examination."
+  },
 ];
 
 
