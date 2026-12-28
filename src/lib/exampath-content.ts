@@ -7589,8 +7589,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["farm management","farm planning","farm budgeting","farming systems"],
     language: "English",
-    videoType: "Focused farm-management lesson covering planning and budgeting. Supplement with farm economics, production factors and agricultural marketing.",
-    coverage: "concept"
+    videoType: "concept",
+    coverage: "Focused farm-management lesson covering planning and budgeting. Supplement with farm economics, production factors and agricultural marketing."
   },
   {
     id: "grW5Sad8NkE",
@@ -7603,8 +7603,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["essay writing","descriptive english","writing skills"],
     language: "English",
-    videoType: "Writing-skills lesson for descriptive English. Pair with separate précis, comprehension and report-writing practice.",
-    coverage: "concept"
+    videoType: "concept",
+    coverage: "Writing-skills lesson for descriptive English. Pair with separate précis, comprehension and report-writing practice."
   },
   {
     id: "yX8BOrCvSPk",
@@ -7617,8 +7617,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["SEBI Grade A", "Topic-specific lesson"],
     topicKeywords: ["forex market","foreign exchange","exchange rates"],
     language: "English",
-    videoType: "Focused forex-market concept lesson. Check current exchange-rate regimes and RBI/SEBI regulatory updates separately.",
-    coverage: "concept"
+    videoType: "concept",
+    coverage: "Focused forex-market concept lesson. Check current exchange-rate regimes and RBI/SEBI regulatory updates separately."
   },
   {
     id: "sc5Plvg3v-M",
@@ -7631,8 +7631,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["SEBI Grade A", "Topic-specific lesson"],
     topicKeywords: ["indian financial system","financial system","financial institutions"],
     language: "English",
-    videoType: "Overview of the Indian financial system. Supplement with individual lessons on regulators, money market, bond market, equity market and derivatives.",
-    coverage: "foundation"
+    videoType: "foundation",
+    coverage: "Overview of the Indian financial system. Supplement with individual lessons on regulators, money market, bond market, equity market and derivatives."
   },
   {
     id: "k8QGqfuuWo8",
@@ -7645,8 +7645,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["nature of indian economy","indian economy","structural features"],
     language: "English",
-    videoType: "Topic lesson on the nature and structure of the Indian economy. Supplement with current macroeconomic data and recent policy reforms.",
-    coverage: "concept"
+    videoType: "concept",
+    coverage: "Topic lesson on the nature and structure of the Indian economy. Supplement with current macroeconomic data and recent policy reforms."
   },
   {
     id: "FlIhUpdiuy0",
@@ -7659,8 +7659,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["opening up the indian economy","economic reforms","economic underdevelopment"],
     language: "English",
-    videoType: "Historical and conceptual lesson on liberalisation and economic reforms; update with current policy and macroeconomic context.",
-    coverage: "concept"
+    videoType: "concept",
+    coverage: "Historical and conceptual lesson on liberalisation and economic reforms; update with current policy and macroeconomic context."
   },
   {
     id: "nKZL0s7o1Lc",
@@ -7673,8 +7673,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["rural economy","rural livelihoods","rural development"],
     language: "English",
-    videoType: "Rural-economy current-affairs support; verify each programme and data point against official NABARD/government publications.",
-    coverage: "current-update"
+    videoType: "current-update",
+    coverage: "Rural-economy current-affairs support; verify each programme and data point against official NABARD/government publications."
   },
   {
     id: "J0krO9IufX8",
@@ -7687,8 +7687,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["SEBI Grade A", "Topic-specific lesson"],
     topicKeywords: ["corporate finance","financial decisions","capital budgeting"],
     language: "English",
-    videoType: "Foundational corporate-finance lecture. Supplement with valuation, cost of capital, capital structure and working-capital management.",
-    coverage: "foundation"
+    videoType: "foundation",
+    coverage: "Foundational corporate-finance lecture. Supplement with valuation, cost of capital, capital structure and working-capital management."
   },
   {
     id: "ppnjUicPHV0",
@@ -7701,8 +7701,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["SEBI Grade A", "Topic-specific lesson"],
     topicKeywords: ["capital budgeting","investment appraisal","capital investment"],
     language: "English",
-    videoType: "Concept lesson on capital-budgeting methods and investment appraisal; pair with numerical practice and cost-of-capital topics.",
-    coverage: "concept"
+    videoType: "concept",
+    coverage: "Concept lesson on capital-budgeting methods and investment appraisal; pair with numerical practice and cost-of-capital topics."
   },
   {
     id: "0WKmQGGDnl8",
