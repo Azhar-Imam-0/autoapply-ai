@@ -4983,7 +4983,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     sourceUrl: "https://www.youtube.com/watch?v=60oriCdTA8A",
     tags: ["SEBI Grade A", "General Awareness", "financial awareness", "current affairs", "regulators", "reports and indices"],
     topicKeywords: ["general and financial awareness", "current affairs", "financial awareness", "securities market developments", "reports and indices"],
-    publishedAt: "2026-01-08",
     language: "English",
     videoType: "exam-practice",
     coverage: "SEBI-focused revision resource. Its current-affairs content is dated January 2026 and must be supplemented with later 2026 developments, official SEBI/RBI circulars, Budget, Economic Survey and current reports. Do not treat it as a live current-affairs feed."
@@ -4998,7 +4997,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     sourceUrl: "https://www.youtube.com/watch?v=sSnkDvB8sIA",
     tags: ["SEBI Grade A", "RBI", "SEBI", "August 2026", "monthly current affairs"],
     topicKeywords: ["general and financial awareness", "current affairs", "financial awareness", "securities market developments"],
-    publishedAt: "2026-09-08",
     language: "Hindi",
     videoType: "current-update",
     coverage: "Dated August 2026 update only. Use it as one monthly revision item, not as coverage of the full current-affairs period. Verify all circulars and regulatory changes against official SEBI and RBI releases."
