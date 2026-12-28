@@ -7491,8 +7491,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["SEBI Grade A", "Topic-specific lesson"],
     topicKeywords: ["share capital","bonus shares","right shares","esops","buyback"],
     language: "English",
-    videoType: "Topic lesson on accounting for share capital and corporate actions. Check the current Companies Act and accounting treatment in the syllabus notes.",
-    coverage: ""
+    videoType: "concept",
+    coverage: "Topic lesson on accounting for share capital and corporate actions. Check the current Companies Act and accounting treatment in the syllabus notes."
   },
   {
     id: "V1sKWnQWMB0",
@@ -7505,8 +7505,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["SEBI Grade A", "Topic-specific lesson"],
     topicKeywords: ["derivatives","options","futures","forwards","swaps"],
     language: "English",
-    videoType: "Focused derivatives lesson. Use current market regulations and separate practice for forwards, futures, options and swaps.",
-    coverage: ""
+    videoType: "concept",
+    coverage: "Focused derivatives lesson. Use current market regulations and separate practice for forwards, futures, options and swaps."
   },
   {
     id: "1ogeJTg7we0",
@@ -7519,8 +7519,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["economic development","economic growth","inclusive growth"],
     language: "English",
-    videoType: "Concept lesson on growth, development and inclusive growth; supplement with structural change, reforms and current macroeconomic data.",
-    coverage: ""
+    videoType: "concept",
+    coverage: "Concept lesson on growth, development and inclusive growth; supplement with structural change, reforms and current macroeconomic data."
   },
   {
     id: "yTsxeX0qvRg",
@@ -7533,8 +7533,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["economic growth","economic development","inclusive growth"],
     language: "English",
-    videoType: "Focused ESI lesson on growth versus development; supplement with Indian-economy structure and current indicators.",
-    coverage: ""
+    videoType: "concept",
+    coverage: "Focused ESI lesson on growth versus development; supplement with Indian-economy structure and current indicators."
   },
   {
     id: "wGDcpLVxWHM",
@@ -7547,8 +7547,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["cropping systems","cropping system","crop production"],
     language: "English",
-    videoType: "Part 1 lesson on cropping systems. Check the full sequence for types, intensity, rotations and regional examples.",
-    coverage: ""
+    videoType: "concept",
+    coverage: "Part 1 lesson on cropping systems. Check the full sequence for types, intensity, rotations and regional examples."
   },
   {
     id: "pOjOeGuFyv4",
@@ -7561,8 +7561,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["farming systems","farming system","farm management"],
     language: "English",
-    videoType: "Concept lesson on farming systems and types; supplement with farm planning, production factors and farm-management economics.",
-    coverage: ""
+    videoType: "concept",
+    coverage: "Concept lesson on farming systems and types; supplement with farm planning, production factors and farm-management economics."
   },
   {
     id: "0gHsk182BxE",
@@ -7575,8 +7575,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     tags: ["NABARD Grade A", "Topic-specific lesson"],
     topicKeywords: ["fisheries sector","fisheries development","fisheries","rural livelihoods"],
     language: "English",
-    videoType: "Current-affairs supplement on fisheries-sector developments; pair with static aquaculture, fish health and value-chain lessons.",
-    coverage: ""
+    videoType: "current-update",
+    coverage: "Current-affairs supplement on fisheries-sector developments; pair with static aquaculture, fish health and value-chain lessons."
   },
 ];
 
