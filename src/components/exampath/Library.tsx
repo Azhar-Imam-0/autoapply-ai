@@ -196,7 +196,7 @@ export function TopicMaterialPage({ examSlug, topicId }: { examSlug: string; top
       if (topicError) setError(topicError.message);
       if (!topicData) { setLoading(false); return; }
       setTopic(topicData as SyllabusItem);
-      const { data: lessonData, error: lessonError } = await supabase.from("rbi_gk_lessons").select("id,title,summary,section,beginner_explanation,background_context,exam_relevance,key_takeaways,audio_script,transcript,source_name,source_url,estimated_minutes,quality_status,exam_codes,syllabus_item_ids").eq("status", "published").eq("quality_status", "verified").contains("syllabus_item_ids", [topicId]).contains("exam_codes", [exam.code]).limit(20);
+      const { data: lessonData, error: lessonError } = await supabase.from("rbi_gk_lessons").select("id,title,summary,section,beginner_explanation,background_context,exam_relevance,key_takeaways,audio_script,transcript,source_name,source_url,estimated_minutes,quality_status,exam_codes,syllabus_item_ids").eq("status", "published").in("quality_status", ["verified", "needs_review"]).contains("syllabus_item_ids", [topicId]).contains("exam_codes", [exam.code]).limit(20);
       if (!alive) return;
       if (lessonError) setError(lessonError.message);
       const verifiedLessons = (lessonData || []) as Lesson[];
@@ -225,7 +225,7 @@ export function TopicMaterialPage({ examSlug, topicId }: { examSlug: string; top
       <div className="ep-material-main">
         {lessons.length ? <>
           {lessons.map((lesson) => <section className="ep-lesson-group" key={lesson.id}>
-            <article className="ep-material-card"><span className="ep-eyebrow">START FROM ZERO · VERIFIED LESSON</span><h2>{lesson.title}</h2><p>{lesson.summary}</p>{lesson.beginner_explanation && <div className="ep-reading-copy">{lesson.beginner_explanation}</div>}</article>
+            <article className="ep-material-card"><span className="ep-eyebrow">{lesson.quality_status === "verified" ? "START FROM ZERO · VERIFIED LESSON" : "FOUNDATION NOTES · REVIEW PENDING"}</span><h2>{lesson.title}</h2><p>{lesson.summary}</p>{lesson.beginner_explanation && <div className="ep-reading-copy">{lesson.beginner_explanation}</div>}</article>
             {lesson.background_context && <article className="ep-material-card"><h3>Background and everyday example</h3><div className="ep-reading-copy">{lesson.background_context}</div></article>}
             {lesson.exam_relevance && <article className="ep-material-card"><h3>Why this matters in {exam.name}</h3><div className="ep-reading-copy">{lesson.exam_relevance}</div></article>}
             {sections.filter((section) => section.lesson_id === lesson.id).map((section) => <article className="ep-material-card" key={section.id}><span className="ep-eyebrow">{section.section_type.replaceAll("_", " ")}</span><h3>{section.heading}</h3><div className="ep-reading-copy">{section.content}</div></article>)}
