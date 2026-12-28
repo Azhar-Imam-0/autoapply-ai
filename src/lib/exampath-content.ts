@@ -4592,9 +4592,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused formal-letter lesson. Pair with essay, précis and comprehension lessons; check the latest exam format before practice."
-  }
-
-  ,
+  },
   {
     id: "jQPJ5wi7db8",
     title: "Primary and Secondary Market for RBI Grade B and SEBI Grade A",
@@ -5368,7 +5366,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Official parliamentary discussion and legal context. Read the current amended SEBI Act and regulations for precise statutory provisions."
-  }
+  },
+
   {
     id: "PLArOhflonI-GxRd26o0YHhOb6czgvNN9M",
     title: "Complete Quantitative Aptitude for Bank Exams — Topic-wise Foundation Playlist",
@@ -5995,7 +5994,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English/Hindi",
     videoType: "current-update",
     coverage: "Four-month update for July–October 2026 only. It does not cover the entire current-affairs window; supplement with November–December updates and official RBI/SEBI releases.",
-  }
+  },
+
   {
     id: "-LznItHqeLI",
     title: "Agricultural Extension — Full Theory, KVKs, Methods and PYQs",
@@ -6121,7 +6121,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused price-policy lecture. Use current PIB and CACP releases for the latest crop-wise MSP decisions.",
-  }
+  },
+
   {
     id: "dyNlxZyEHNA",
     title: "NABARD Grade A 2026 — Animal Husbandry and Poultry, Part 1",
@@ -6359,7 +6360,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused water/soil-quality lesson. Supplement with fish disease, breeding, hatchery and post-harvest topics.",
-  }
+  },
+
   {
     id: "lZhvpD2p-dQ",
     title: "NABARD ARD Chapter 1 — Agriculture: Definition, Meaning and Branches",
@@ -6640,7 +6642,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English/Hindi",
     videoType: "current-update",
     coverage: "Dated data session. Check the latest Agriculture Census and official MoA statistics before using figures in answers.",
-  }
+  },
+
   {
     id: "tlqIe7MMM2o",
     title: "Master English Writing — Essay, Letter, Precis and Reading Comprehension",
@@ -6738,7 +6741,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Introductory Six Sigma lesson. Supplement with DMAIC stages, process measurement, control charts, implementation and BPR.",
-  }
+  },
+
   {
     id: "nodzp-cMErw",
     title: "Business Process Reengineering — Concepts, Purpose and Implementation Steps",
@@ -6752,7 +6756,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused BPR introduction with a practical implementation sequence. Supplement with BPR models, process mapping, change management and Indian regulatory-exam examples.",
-  }
+  },
+
   {
     id: "p3P3D_kIrC4",
     title: "NABARD ARD — Farm Mechanisation, Biofuels, Agro-Processing and Storage",
