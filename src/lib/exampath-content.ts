@@ -6949,20 +6949,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Introductory lean-manufacturing overview. Pair with detailed JIT, Kaizen, 5S, TPM, Six Sigma and BPR lessons.",
   },
-  {
-    id: "LORrQZdD3Sk",
-    title: "Gene Transfer Technology — Fisheries and Aquaculture Biotechnology",
-    examSlugs: ["nabard-grade-a"],
-    publisher: "Bihar Animal Sciences University — College of Fisheries",
-    duration: "Focused biotechnology lecture",
-    description: "Lecture on gene-transfer technology from the Introduction to Biotechnology and Bioinformatics course for fisheries and aquaculture students.",
-    sourceUrl: "https://www.youtube.com/watch?v=LORrQZdD3Sk",
-    tags: ["NABARD Grade A","ARD","Fisheries Biotechnology"],
-    topicKeywords: ["fisheries and aquaculture","biotechnology","gene transfer technology","genetic engineering in fisheries","aquaculture biotechnology"],
-    language: "English",
-    videoType: "concept",
-    coverage: "Focused lecture on gene transfer. Supplement with recombinant DNA, transgenic fish, molecular markers, breeding applications and biosafety.",
-  }
 ,
   {
     id: "OAz7oYQVRoQ",
