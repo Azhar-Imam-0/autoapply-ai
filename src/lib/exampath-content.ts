@@ -4191,7 +4191,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured ESI course sequence, including introduction to the syllabus, Indian economy and economic/social issues.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLHV4yNWrOkojqUmaRxC5KArbH_1ms8QM2",
     tags: ["NABARD Grade A", "ESI", "Economic and Social Issues", "course"],
-    topicKeywords: [ "economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion", "rural economy and livelihoods", "rural economy", "rural backwardness", "rural workforce", "occupational structure", "rural labour", "handloom", "rural development programmes", "panchayati raj", "mgnrega", "nrlm", "social structure", "demographic trends", "urbanisation", "migration", "population growth", "population policy", "poverty measurement", "poverty alleviation programmes", "employment generation", "industrial policy", "labour policy", "globalisation", "privatisation", "economic reforms", "rural and urban poverty", "social movements", "positive discrimination", "human development index", "health infrastructure", "education policy"],
+    topicKeywords: [ "economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion", "rural economy and livelihoods", "rural economy", "rural backwardness", "rural workforce", "occupational structure", "rural labour", "handloom", "rural development programmes", "panchayati raj", "mgnrega", "nrlm", "social structure", "demographic trends", "urbanisation", "migration", "population growth", "population policy", "poverty measurement", "poverty alleviation programmes", "employment generation", "industrial policy", "labour policy", "globalisation", "privatisation", "economic reforms", "rural and urban poverty", "social movements", "positive discrimination", "human development index", "health infrastructure", "education policy", "concept and characteristics of rural areas", "farmers", "agricultural labourers", "artisans", "handicrafts", "traders", "forest dwellers", "rural non farm sector", "gender issues", "joint family system", "social infrastructure", "sc st obc issues", "rural livelihoods"],
     language: "English",
     videoType: "concept",
     coverage: "Static ESI course playlist. Supplement with current Budget, Economic Survey, government schemes, reports, indices and current affairs for the exam year."
@@ -4305,7 +4305,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "SEBI General Stream Economics class sequence covering core economics concepts.",
     sourceUrl: "https://www.youtube.com/playlist?list=PL4t_secZTPn4I4x3uWVTYsRK8_Xf2n3j-",
     tags: ["SEBI Grade A", "Economics", "General Stream", "Paper 2"],
-    topicKeywords: [ "microeconomics", "macroeconomics", "national income", "consumption function", "investment function", "multiplier", "accelerator", "monetary policy", "fiscal policy", "production and costs", "cost curves", "foreign exchange", "exchange rates", "balance of payments", "public finance", "direct taxes", "indirect taxes", "gst", "non tax revenue", "consumer price index", "cpi", "wholesale price index", "wpi"],
+    topicKeywords: [ "microeconomics", "macroeconomics", "national income", "consumption function", "investment function", "multiplier", "accelerator", "monetary policy", "fiscal policy", "production and costs", "cost curves", "foreign exchange", "exchange rates", "balance of payments", "public finance", "direct taxes", "indirect taxes", "gst", "non tax revenue", "consumer price index", "cpi", "wholesale price index", "wpi", "direct and indirect taxes", "inflation trends", "inflation consequences and remedies", "union budget", "economic survey"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated Economics class playlist. Verify every micro/macro topic against the syllabus and supplement dated macroeconomic data and policy changes."
@@ -4364,7 +4364,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Dedicated SEBI Grade A Management classes covering leadership, communication, motivation and human-resource development.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLiTWLl37st6Wg7AG80-TGbWEYMg7_6uLD",
     tags: ["SEBI Grade A", "Management", "HRD", "Leadership", "Paper 2"],
-    topicKeywords: [ "management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication", "organisational behaviour", "nature and scope of management", "management processes", "planning", "organising", "staffing", "directing", "controlling", "managerial roles", "leadership styles", "leadership theories", "recruitment", "training", "performance appraisal", "motivation theories", "morale", "incentives", "organisational culture", "concept and goals of human resource development", "channels of communication", "barriers to communication", "information technology in hr", "management and leadership styles", "successful leader versus effective leader", "role of a manager"],
+    topicKeywords: [ "management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication", "organisational behaviour", "nature and scope of management", "management processes", "planning", "organising", "staffing", "directing", "controlling", "managerial roles", "leadership styles", "leadership theories", "recruitment", "training", "performance appraisal", "motivation theories", "morale", "incentives", "organisational culture", "concept and goals of human resource development", "channels of communication", "barriers to communication", "information technology in hr", "management and leadership styles", "successful leader versus effective leader", "role of a manager", "concept and goals of hr development", "role of information technology", "styles and theories"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated subject playlist. Check all listed chapters against the notification, including planning, organising, staffing, directing, controlling, motivation theories, morale, incentives, communication and organisational behaviour."
@@ -4406,7 +4406,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "SEBI-focused Costing lectures, syllabus and revision classes.",
     sourceUrl: "https://www.youtube.com/playlist?list=PL5Eyazk6CS3aSjHp0Dh0TnljalAOlg1Z7",
     tags: ["SEBI Grade A", "Costing", "Cost Accounting", "Paper 2"],
-    topicKeywords: [ "costing", "cost accounting", "cost and management accounting", "cost accounting and decision tools", "standard costing", "marginal costing", "budgets", "budgetary control", "job costing", "batch costing", "contract costing", "cost concepts", "cost classification", "cost behaviour", "cost control", "decision making"],
+    topicKeywords: [ "costing", "cost accounting", "cost and management accounting", "cost accounting and decision tools", "standard costing", "marginal costing", "budgets", "budgetary control", "job costing", "batch costing", "contract costing", "cost concepts", "cost classification", "cost behaviour", "cost control", "decision making", "introduction to cost accounting", "cost decisions"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated SEBI Costing sequence. Verify methods of costing, standard/marginal costing, budgets and budgetary control; add separate lessons for lean systems, JIT, Kaizen, 5S, TPM, Six Sigma and BPR if not present in the playlist."
@@ -4420,7 +4420,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Subject-specific Commerce and Accountancy classes including financial statement analysis and cash-flow topics.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLM8FLds3m9Jmr061NeTG0vsSnJiwNQ86T",
     tags: ["SEBI Grade A", "Commerce", "Accountancy", "Financial Statements"],
-    topicKeywords: [ "commerce and accountancy", "accounting and financial statements", "accounting standards and reporting", "cash flow", "fund flow", "ratio analysis", "corporate accounting", "share capital transactions", "accounting as a financial information system", "accounting principles and concepts", "balance sheet", "statement of profit and loss", "company final accounts", "cash flow statements", "fund flow statements", "liquidity ratios", "solvency ratios", "activity ratios", "profitability ratios", "bonus shares", "rights shares", "employee stock options", "buy-back of securities"],
+    topicKeywords: [ "commerce and accountancy", "accounting and financial statements", "accounting standards and reporting", "cash flow", "fund flow", "ratio analysis", "corporate accounting", "share capital transactions", "accounting as a financial information system", "accounting principles and concepts", "balance sheet", "statement of profit and loss", "company final accounts", "cash flow statements", "fund flow statements", "liquidity ratios", "solvency ratios", "activity ratios", "profitability ratios", "bonus shares", "rights shares", "employee stock options", "buy-back of securities", "financial statement analysis", "issue of bonus and right shares", "right shares"],
     language: "English",
     videoType: "concept",
     coverage: "Topic-wise supplementary sequence. Cross-check all accounting standards, company accounts, share transactions and cash/fund-flow coverage against the complete notification."
@@ -4434,7 +4434,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "NABARD-oriented rural banking and financial-institution lectures, including rural credit and institutional finance.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLwW4X2V1pV_2aaObCahSB6vbDQLA_DFdM",
     tags: ["NABARD Grade A", "ESI", "ARD", "Rural Credit", "Financial Inclusion"],
-    topicKeywords: [ "rural financial inclusion", "agricultural credit", "rural institutions", "rural banking", "financial inclusion", "cooperative credit", "pacs", "nabard refinance", "kisan credit card", "rrbs", "self help groups", "crop loans", "kcc", "regional rural banks", "primary agricultural credit societies", "cooperative credit structure", "fpo finance", "farmer producer organisations", "joint liability groups", "jlgs", "shgs", "microfinance", "financial literacy", "last mile delivery", "institutional rural credit", "non institutional rural credit"],
+    topicKeywords: [ "rural financial inclusion", "agricultural credit", "rural institutions", "rural banking", "financial inclusion", "cooperative credit", "pacs", "nabard refinance", "kisan credit card", "rrbs", "self help groups", "crop loans", "kcc", "regional rural banks", "primary agricultural credit societies", "cooperative credit structure", "fpo finance", "farmer producer organisations", "joint liability groups", "jlgs", "shgs", "microfinance", "financial literacy", "last mile delivery", "institutional rural credit", "non institutional rural credit", "agricultural finance", "banking and financial-sector reforms", "imf", "world bank", "cooperatives"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated rural banking and financial-institutions teaching sequence. Pair with updated NABARD/RBI rules, current schemes and official data."
@@ -4448,7 +4448,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Chapter-wise Agriculture and Rural Development series with classes on ecology, climate change and forestry alongside core ARD topics.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLQJqjSXvpcl2h9B8puzYMgWX3PRYc2sO7",
     tags: ["NABARD Grade A", "ARD", "Forestry", "Ecology", "Climate Change"],
-    topicKeywords: ["agriculture and rural development", "ecology and climate change", "forestry and forest management", "forestry and natural resources", "soil and water conservation", "agronomy and crop production", "animal husbandry and livestock", "fisheries and aquaculture", "plantation and horticulture", "agricultural extension"],
+    topicKeywords: [ "agriculture and rural development", "ecology and climate change", "forestry and forest management", "forestry and natural resources", "soil and water conservation", "agronomy and crop production", "animal husbandry and livestock", "fisheries and aquaculture", "plantation and horticulture", "agricultural extension", "silviculture", "forest mensuration", "forest management", "forest economics", "social forestry", "agroforestry", "joint forest management", "forest policy", "forest legislation", "india state of forest report", "climate change"],
     language: "English",
     videoType: "concept",
     coverage: "Chapter-wise ARD teaching sequence. Verify each chapter and subtopic against the current syllabus; use the separate full-syllabus ARD playlist as the primary course index."
@@ -4462,7 +4462,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Dedicated ARD class on forestry, ecology and climate change.",
     sourceUrl: "https://www.youtube.com/watch?v=YRhHY876In4",
     tags: ["NABARD Grade A", "ARD", "Forestry", "Ecology", "Climate Change"],
-    topicKeywords: ["ecology and climate change", "forestry and forest management", "forestry and natural resources", "agroforestry", "biodiversity", "climate change"],
+    topicKeywords: [ "ecology and climate change", "forestry and forest management", "forestry and natural resources", "agroforestry", "biodiversity", "climate change", "ecology", "natural resources", "sustainable resource management", "greenhouse gases", "climate analysis", "adaptation and mitigation", "climate impacts on agriculture", "carbon credits", "ipcc", "unfccc", "cop meetings", "climate finance", "napcc", "sapcc"],
     language: "English",
     videoType: "concept",
     coverage: "Topic-specific class. Supplement forest policy/legislation, silviculture, social forestry, joint forest management, IPCC/UNFCCC, climate finance and India commitments where not covered."
@@ -4476,7 +4476,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "ARD class in the 2026 free-classes series covering fisheries and agricultural economics.",
     sourceUrl: "https://www.youtube.com/watch?v=Y4NxGiKW10M",
     tags: ["NABARD Grade A", "ARD", "Fisheries", "Agricultural Economics"],
-    topicKeywords: ["fisheries and allied activities", "fisheries and aquaculture", "agricultural economics and marketing", "agricultural marketing", "aquaculture"],
+    topicKeywords: [ "fisheries and allied activities", "fisheries and aquaculture", "agricultural economics and marketing", "agricultural marketing", "aquaculture", "freshwater fisheries", "brackish water fisheries", "marine fisheries", "fisheries resources", "fisheries management", "agricultural finance"],
     language: "English",
     videoType: "concept",
     coverage: "Combined fisheries and agricultural-economics class. Use the separate fish-culture and MSP/marketing lessons for deeper coverage of individual subtopics."
@@ -4490,7 +4490,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "ARD free-class lesson covering agricultural extension and rural development.",
     sourceUrl: "https://www.youtube.com/watch?v=GatjlYasnR0",
     tags: ["NABARD Grade A", "ARD", "Agricultural Extension", "Rural Development"],
-    topicKeywords: ["agricultural extension", "agricultural extension and technology", "rural development", "panchayati raj", "rural programmes", "kvks", "extension methods"],
+    topicKeywords: [ "agricultural extension", "agricultural extension and technology", "rural development", "panchayati raj", "rural programmes", "kvks", "extension methods", "methods and delivery systems", "evaluation of extension programmes", "agricultural research", "mgnrega", "nrlm", "rural drinking water programmes", "swachh bharat", "rural housing"],
     language: "English",
     videoType: "concept",
     coverage: "Topic-specific extension and rural-development class. Check KVK functions, extension methods/evaluation, Panchayati Raj, MGNREGA, NRLM and rural programmes individually."
@@ -4518,7 +4518,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Topic-focused videos on natural-resource management, water-sensitive planning and climate-smart agriculture.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLdY8bBoNgvOwN8BvZA34DT4W9ud-lNV3N",
     tags: ["NABARD Grade A", "ARD", "Natural Resource Management", "Climate Smart Agriculture"],
-    topicKeywords: ["soil and water conservation", "soil and water resources", "ecology and climate change", "climate-resilient and sustainable agriculture", "precision and sustainable farming", "watershed management", "natural resources"],
+    topicKeywords: [ "soil and water conservation", "soil and water resources", "ecology and climate change", "climate-resilient and sustainable agriculture", "precision and sustainable farming", "watershed management", "natural resources", "precision farming", "system of crop intensification", "organic farming", "climate resilient practices", "sustainable agriculture", "adaptation strategies", "disaster resilience"],
     language: "English",
     videoType: "concept",
     coverage: "Supplementary natural-resource series; it is not an exam-specific full ARD course. Use it for relevant concepts and cross-check the remaining syllabus."
@@ -5098,7 +5098,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Explains NABARD's Rural Infrastructure Development Fund and its role in financing rural infrastructure.",
     sourceUrl: "https://www.youtube.com/watch?v=08OIs6_zdVE",
     tags: ["NABARD Grade A", "topic-matched video"],
-    topicKeywords: ["rural infrastructure and development","rural infrastructure finance","ridf","nabard."],
+    topicKeywords: [ "rural infrastructure and development", "rural infrastructure finance", "ridf", "nabard.", "rural infrastructure and public services", "rural roads", "drinking water", "sanitation", "housing", "electrification"],
     language: "Hindi",
     videoType: "concept",
     coverage: "Focused RIDF lesson, not complete coverage of roads, irrigation, water, sanitation, health, education and rural connectivity."
@@ -5196,7 +5196,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Explains balance of payments, foreign exchange, exchange-rate determination and floating exchange rates.",
     sourceUrl: "https://www.youtube.com/watch?v=xx6vNyHEv9U",
     tags: ["SEBI Grade A", "topic-matched video"],
-    topicKeywords: ["external sector and policy","balance of payments","foreign-exchange markets","exchange rates."],
+    topicKeywords: [ "external sector and policy", "balance of payments", "foreign-exchange markets", "exchange rates.", "forex", "foreign exchange markets", "exchange rate regimes", "exchange rate policy"],
     language: "Hindi",
     videoType: "concept",
     coverage: "Foundational macroeconomics lesson; supplement with current Indian exchange-rate arrangements, RBI intervention and FEMA framework."
@@ -5280,7 +5280,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Explains the roles of stockbrokers, exchanges, clearing corporations, banks and SEBI in the securities-market ecosystem.",
     sourceUrl: "https://www.youtube.com/watch?v=C7_JHlsqFlM",
     tags: ["SEBI Grade A", "topic-matched video"],
-    topicKeywords: ["market intermediaries","stock brokers","merchant bankers","depositories","custodians","investment advisers."],
+    topicKeywords: [ "market intermediaries", "stock brokers", "merchant bankers", "depositories", "custodians", "investment advisers.", "financial regulators and their roles", "role and functions of financial-sector regulatory bodies", "market functions", "market instruments", "disclosure and enforcement"],
     language: "English",
     videoType: "concept",
     coverage: "Useful ecosystem overview. Supplement with each intermediary's current SEBI registration and conduct regulations."
@@ -5418,7 +5418,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Exam-focused English lesson covering reading comprehension, vocabulary, grammar, error detection, cloze tests and para jumbles.",
     sourceUrl: "https://www.youtube.com/watch?v=prG3v524vRk",
     tags: ["English","Grammar","Reading comprehension"],
-    topicKeywords: ["english language","reading comprehension","grammar","vocabulary","sentence structure","cloze tests","verbal ability","para jumbles"],
+    topicKeywords: [ "english language", "reading comprehension", "grammar", "vocabulary", "sentence structure", "cloze tests", "verbal ability", "para jumbles", "error spotting", "sentence improvement", "fillers", "grammar rules"],
     language: "English/Hindi",
     videoType: "concept",
     coverage: "Broad English marathon published for the 2025 cycle. Use it as a structured overview, then practise each question type separately.",  },
@@ -5431,7 +5431,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "A second exam-oriented English session covering grammar rules, reading comprehension and vocabulary.",
     sourceUrl: "https://www.youtube.com/watch?v=0XUPVmKcMmQ",
     tags: ["English","Grammar","Vocabulary"],
-    topicKeywords: ["english language","reading comprehension","grammar","vocabulary","error detection"],
+    topicKeywords: [ "english language", "reading comprehension", "grammar", "vocabulary", "error detection", "error spotting", "sentence improvement", "fillers", "grammar rules"],
     language: "English/Hindi",
     videoType: "exam-practice",
     coverage: "Exam-focused revision for the 2025 cycle, not a complete grammar course. Pair with foundational grammar and timed practice.",  },
@@ -5994,7 +5994,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Covers RBI circulars and monetary policy, SEBI notifications, PIB developments, financial-sector news, economic indicators and banking awareness from July to October 2026.",
     sourceUrl: "https://www.youtube.com/watch?v=spyecEuDJXY",
     tags: ["SEBI Grade A","NABARD Grade A","Banking","Finance","Current Affairs"],
-    topicKeywords: ["general and financial awareness","rural and financial current affairs","financial sector and markets","financial system and markets","recent developments in the financial sector","banking and finance current affairs","sebi updates","rbi updates"],
+    topicKeywords: [ "general and financial awareness", "rural and financial current affairs", "financial sector and markets", "financial system and markets", "recent developments in the financial sector", "banking and finance current affairs", "sebi updates", "rbi updates", "current national and international events", "financial and economic news", "union budget", "economic survey", "government schemes", "public finance", "inflation", "fiscal policy", "monetary policy"],
     language: "English/Hindi",
     videoType: "current-update",
     coverage: "Four-month update for July–October 2026 only. It does not cover the entire current-affairs window; supplement with November–December updates and official RBI/SEBI releases.",
@@ -6136,7 +6136,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Part 1 of EduTap's 2026 ARD free-class series on animal husbandry and poultry.",
     sourceUrl: "https://www.youtube.com/watch?v=dyNlxZyEHNA",
     tags: ["NABARD Grade A","ARD","Animal Husbandry","Poultry"],
-    topicKeywords: ["animal husbandry and dairy development","animal husbandry and fisheries","animal husbandry and livestock","livestock","poultry","dairy"],
+    topicKeywords: [ "animal husbandry and dairy development", "animal husbandry and fisheries", "animal husbandry and livestock", "livestock", "poultry", "dairy", "animal husbandry systems and breeds", "animal breeds", "feeds and fodders", "animal nutrition", "disease control", "veterinary services", "mixed farming"],
     language: "English",
     videoType: "concept",
     coverage: "Part 1 of a multi-part series. Complete Part 2 and use the syllabus checklist for breeds, nutrition, feeds/fodders, reproduction, animal health and veterinary services.",
@@ -6150,7 +6150,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Part 2 of EduTap's 2026 ARD free-class series on animal husbandry and poultry.",
     sourceUrl: "https://www.youtube.com/watch?v=m7TAdWSToWM",
     tags: ["NABARD Grade A","ARD","Animal Husbandry","Poultry"],
-    topicKeywords: ["animal husbandry and dairy development","animal husbandry and fisheries","animal husbandry and livestock","livestock","poultry","dairy"],
+    topicKeywords: [ "animal husbandry and dairy development", "animal husbandry and fisheries", "animal husbandry and livestock", "livestock", "poultry", "dairy", "animal husbandry systems and breeds", "animal breeds", "feeds and fodders", "animal nutrition", "disease control", "veterinary services", "mixed farming"],
     language: "English",
     videoType: "concept",
     coverage: "Part 2 of a multi-part series. Together with Part 1, it provides structured topic teaching; verify that all breeds, feeds/fodders, nutrition, reproduction and disease-control subtopics are covered.",
@@ -6516,7 +6516,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Covers the System of Crop Intensification and precision-farming concepts.",
     sourceUrl: "https://www.youtube.com/watch?v=Fwxxzr5v4o4",
     tags: ["NABARD Grade A","ARD","Precision Farming"],
-    topicKeywords: ["climate-resilient and sustainable agriculture","precision farming","system of crop intensification","sri method","sustainable agriculture"],
+    topicKeywords: [ "climate-resilient and sustainable agriculture", "precision farming", "system of crop intensification", "sri method", "sustainable agriculture", "climate resilient agriculture"],
     language: "English/Hindi",
     videoType: "concept",
     coverage: "Focused modern-farming chapter. Supplement with digital agriculture, remote sensing, sensors, drones and current government missions.",
@@ -6745,6 +6745,21 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Introductory Six Sigma lesson. Supplement with DMAIC stages, process measurement, control charts, implementation and BPR.",
+  }
+,
+  {
+    id: "nodzp-cMErw",
+    title: "Business Process Reengineering — Concepts, Purpose and Implementation Steps",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "The Business Coach",
+    duration: "Focused concept lesson",
+    description: "Explains BPR, process mapping, identifying inefficient workflows, planning, analysis, implementation and change management.",
+    sourceUrl: "https://www.youtube.com/watch?v=nodzp-cMErw",
+    tags: ["SEBI Grade A","Costing","BPR","Process Improvement"],
+    topicKeywords: ["lean systems and process improvement","business process reengineering","bpr","process innovation","process redesign","process improvement"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused BPR introduction with a practical implementation sequence. Supplement with BPR models, process mapping, change management and Indian regulatory-exam examples.",
   }
 ];
 
