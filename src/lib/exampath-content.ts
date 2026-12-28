@@ -6621,7 +6621,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "tlqIe7MMM2o",
     title: "Master English Writing — Essay, Letter, Precis and Reading Comprehension",
-    examSlugs: ["sebi-grade-a","nabard-grade-a", "rbi-grade-b"],
+    examSlugs: ["sebi-grade-a","nabard-grade-a", "rbi-grade-b", "rbi-grade-a"],
     publisher: "EduGrade Learning",
     duration: "Descriptive writing lesson",
     description: "A structured lesson covering essay, letter, précis and reading-comprehension writing for regulatory and banking examinations.",
@@ -8232,7 +8232,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "VEYIcYXar5w",
     title: "IMF, World Bank and WTO — General Awareness",
-    examSlugs: ["rbi-grade-b"],
+    examSlugs: ["rbi-grade-b", "rbi-grade-a"],
     publisher: "TalentSprint",
     duration: "Topic lesson",
     description: "IMF, World Bank and WTO — General Awareness",
@@ -9642,7 +9642,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "VNgMZkdzoxk",
     title: "Reasoning Lecture 1 — Syllogism for NABARD, SEBI and RBI",
-    examSlugs: ["nabard-grade-a","sebi-grade-a","rbi-grade-b"],
+    examSlugs: ["nabard-grade-a","sebi-grade-a","rbi-grade-b", "rbi-grade-a"],
     topicIds: ["3dc1408f-29e5-486a-8564-32e618085d7b","2784f78f-b8f0-ffd7-b1fe-43e533a08dda"],
     publisher: "EduTap",
     duration: "Topic lesson",
@@ -9657,7 +9657,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "V_ZtN78j3tI",
     title: "Reasoning Box-Based Puzzles for RBI, NABARD and SEBI Grade A",
-    examSlugs: ["nabard-grade-a","sebi-grade-a","rbi-grade-b"],
+    examSlugs: ["nabard-grade-a","sebi-grade-a","rbi-grade-b", "rbi-grade-a"],
     topicIds: ["3dc1408f-29e5-486a-8564-32e618085d7b","2784f78f-b8f0-ffd7-b1fe-43e533a08dda"],
     publisher: "RBI Grade B Officer",
     duration: "Topic lesson",
@@ -9699,7 +9699,36 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "exam-practice",
     coverage: "Objective-English practice covering cloze, para jumbles and comprehension. Supplement with grammar, error spotting, fillers and vocabulary."
   },
-
+  {
+    id: "sAcxqSCrnHY",
+    title: "RBI Grade A 2026 · 50 Important Government Schemes",
+    examSlugs: ["rbi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Full class",
+    description: "A current-affairs class covering major government schemes, their objectives, key features and exam-relevant details for RBI Grade A preparation.",
+    sourceUrl: "https://www.youtube.com/watch?v=sAcxqSCrnHY",
+    tags: ["RBI Grade A", "government schemes", "general awareness", "current affairs"],
+    topicKeywords: ["government schemes", "general awareness", "current affairs"],
+    publishedAt: "2026-12-08",
+    language: "Hindi / English",
+    videoType: "current-update",
+    coverage: "Government-scheme revision. Verify scheme amounts, dates and eligibility from current official sources before the exam.",
+  },
+  {
+    id: "qEqhR_Td3Ns",
+    title: "RBI Grade A 2026 · General Awareness Last Six Months Current Affairs",
+    examSlugs: ["rbi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Current-affairs class",
+    description: "A topic-led current-affairs class for RBI Grade A aspirants, with conceptual explanations and exam-level question practice.",
+    sourceUrl: "https://www.youtube.com/watch?v=qEqhR_Td3Ns",
+    tags: ["RBI Grade A", "general awareness", "current affairs"],
+    topicKeywords: ["general awareness", "current affairs", "national current affairs", "international current affairs"],
+    publishedAt: "2026-12-11",
+    language: "Hindi / English",
+    videoType: "current-update",
+    coverage: "Current-affairs revision for the stated period. Cross-check time-sensitive facts against official releases.",
+  }
 ];
 
 
@@ -9807,8 +9836,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
         ` ${titleText} `.includes(` ${word} `)
       );
       return topicHasKeyword &&
-        titleText.includes(normalizedKeyword) &&
-        (keywordInTopicTitle || titleMatchesTopic || keywordTopicOverlap || isAcronym);
+        (titleText.includes(normalizedKeyword) || titleMatchesTopic || keywordTopicOverlap || isAcronym);
     }))
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
