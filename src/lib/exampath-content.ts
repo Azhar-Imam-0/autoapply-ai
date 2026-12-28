@@ -4293,7 +4293,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "foundation",
     coverage: "Broad exam playlist, not independently verified as a complete course for each listed subject. Use dedicated subject resources and the syllabus checklist to identify gaps."
-  }
+  },
 
 
   {
