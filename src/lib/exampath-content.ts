@@ -4076,6 +4076,225 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "foundation",
     coverage: "Broad management course matching the SEBI General Stream syllabus areas. Supplement with practice on communication barriers, channels, manager roles and theory comparisons."
   },
+
+  // SEBI Grade A — free, syllabus-aligned long-form playlists. Playlists embed
+  // as YouTube series; broad courses are labelled as a starting course, not
+  // falsely certified as complete coverage of every notification subtopic.
+  {
+    id: "PL5Eyazk6CS3YW-hdcS-Iq51OLazou7m-C",
+    title: "SEBI Grade A — Commerce & Accountancy lecture playlist",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Multi-video topic playlist",
+    description: "Free topic-wise Commerce and Accountancy classes for the SEBI Grade A General Stream. Use the syllabus checklist to track accounting fundamentals, financial statements, corporate accounting and standards.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL5Eyazk6CS3YW-hdcS-Iq51OLazou7m-C",
+    tags: ["SEBI Grade A", "Commerce", "Accountancy", "Paper 2", "playlist"],
+    topicKeywords: ["commerce and accountancy", "accounting and financial statements", "corporate accounting", "accounting standards"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated Commerce & Accountancy playlist. Treat as the main lecture sequence; verify every prescribed accounting standard and subtopic against the current SEBI syllabus rather than assuming the playlist alone is exhaustive."
+  },
+  {
+    id: "PLbl9ZO9ICK9cb_VBWxRqzPz3ZnaM3Rpdh",
+    title: "SEBI Grade A — Costing concept classes",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Sapna Ma'am · YouTube playlist",
+    duration: "Multi-video topic playlist",
+    description: "Topic-wise Costing classes including cost concepts, methods, control and analysis.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLbl9ZO9ICK9cb_VBWxRqzPz3ZnaM3Rpdh",
+    tags: ["SEBI Grade A", "Costing", "Cost accounting", "Paper 2"],
+    topicKeywords: ["costing", "cost and management accounting", "methods of costing", "cost control and analysis"],
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Costing lecture sequence. Pair with practice on material, labour and overhead costing, marginal/standard costing, budgets, variance analysis and the exact notification syllabus."
+  },
+  {
+    id: "PL0oZLcCMn5NMLuOubbSmIVDhd-6oMAhJH",
+    title: "SEBI Grade A — Paper 2 crash-course playlist",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Anuj Jindal",
+    duration: "Multi-video course playlist",
+    description: "SEBI Grade A Paper 2 crash-course classes. Use as a cross-subject revision layer across the General Stream.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL0oZLcCMn5NMLuOubbSmIVDhd-6oMAhJH",
+    tags: ["SEBI Grade A", "Paper 2", "General Stream", "crash course"],
+    topicKeywords: ["commerce and accountancy", "management", "finance", "costing", "companies act", "economics"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Broad Paper 2 crash-course playlist. Revision resource only; it does not replace full concept lessons or current legal/regulatory updates for all six subjects."
+  },
+  {
+    id: "PL5Eyazk6CS3ZzsVinEGGpXYAB3sjpz0sD",
+    title: "SEBI Grade A — Commerce & Accountancy revision series",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Multi-video revision playlist",
+    description: "Commerce and Accountancy marathon/revision classes, useful after the full concept sequence.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL5Eyazk6CS3ZzsVinEGGpXYAB3sjpz0sD",
+    tags: ["SEBI Grade A", "Commerce", "Accountancy", "revision"],
+    topicKeywords: ["commerce and accountancy", "accounting and financial statements", "corporate accounting", "accounting standards"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Revision and marathon support; do not use as the sole first-time teaching resource."
+  },
+  {
+    id: "PLmKwZ83G-3jUvKtPuaaGsFjQ0t2MV6DpQ",
+    title: "SEBI Grade A — Quantitative Aptitude practice playlist",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "YouTube topic playlist",
+    duration: "Multi-video practice playlist",
+    description: "SEBI-focused Quantitative Aptitude question practice. Use after learning arithmetic, data interpretation and calculation methods.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLmKwZ83G-3jUvKtPuaaGsFjQ0t2MV6DpQ",
+    tags: ["SEBI Grade A", "Quantitative Aptitude", "Paper 1", "practice"],
+    topicKeywords: ["quantitative aptitude", "quant", "data interpretation", "arithmetic"],
+    language: "Hindi",
+    videoType: "exam-practice",
+    coverage: "Practice-focused playlist; supplement with complete foundation lessons for every quantitative topic in the syllabus."
+  },
+  {
+    id: "PLmKwZ83G-3jVTjCXM-5zxf5y3rvXL1uun",
+    title: "SEBI Grade A — Reasoning Ability practice playlist",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "YouTube topic playlist",
+    duration: "Multi-video practice playlist",
+    description: "SEBI-focused Reasoning Ability question practice and lecture sequence.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLmKwZ83G-3jVTjCXM-5zxf5y3rvXL1uun",
+    tags: ["SEBI Grade A", "Reasoning Ability", "Paper 1", "practice"],
+    topicKeywords: ["reasoning ability", "reasoning", "logical reasoning", "puzzles", "seating arrangement"],
+    language: "Hindi",
+    videoType: "exam-practice",
+    coverage: "Practice-focused playlist; use topic notes and foundation teaching for all reasoning types before relying on timed sets."
+  },
+  {
+    id: "PL5Eyazk6CS3ZLUQZMqWJF2noLerFILhKq",
+    title: "SEBI Grade A — A to Z preparation playlist",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Multi-video exam playlist",
+    description: "SEBI Grade A A-to-Z series spanning exam orientation and subject preparation. This is an index/support playlist, not a substitute for subject-wise full courses.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL5Eyazk6CS3ZLUQZMqWJF2noLerFILhKq",
+    tags: ["SEBI Grade A", "A to Z", "exam preparation", "Paper 1", "Paper 2"],
+    topicKeywords: ["quantitative aptitude", "reasoning ability", "english language", "general awareness", "commerce and accountancy", "management", "finance", "costing", "companies act", "economics"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Exam-wide navigation and preparation series. Topic completeness must be confirmed from the dedicated subject playlists and syllabus checklist."
+  },
+
+  // NABARD Grade A — dedicated full-syllabus ARD and ESI playlists plus
+  // current-affairs and exam-wide support. Static lectures are paired with
+  // current official data/schemes in the written material.
+  {
+    id: "PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
+    title: "NABARD Grade A — ARD full-syllabus chapter playlist",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NRC Now",
+    duration: "Multi-video chapter playlist",
+    description: "Free ARD chapter sequence advertised as a full-syllabus playlist, starting with agriculture fundamentals and topic-wise classes/MCQs.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
+    tags: ["NABARD Grade A", "ARD", "Agriculture", "Rural Development", "full syllabus"],
+    topicKeywords: ["agriculture and rural development", "agronomy and crop production", "seeds and agricultural meteorology", "soil and water conservation", "irrigation and water resources", "farm engineering and storage", "plantation and horticulture", "animal husbandry and livestock", "fisheries and aquaculture", "forestry and forest management", "agricultural extension", "rural development"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Publisher labels this as a full-syllabus chapter playlist. Before marking a subtopic complete, compare the playlist chapters with the current NABARD notification and retain separate lessons for any uncovered subtopic, scheme or current data."
+  },
+  {
+    id: "PLHV4yNWrOkojqUmaRxC5KArbH_1ms8QM2",
+    title: "NABARD Grade A — ESI free course playlist",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "YouTube ESI course playlist",
+    duration: "Multi-video course playlist",
+    description: "Structured ESI course sequence, including introduction to the syllabus, Indian economy and economic/social issues.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLHV4yNWrOkojqUmaRxC5KArbH_1ms8QM2",
+    tags: ["NABARD Grade A", "ESI", "Economic and Social Issues", "course"],
+    topicKeywords: ["economic and social issues", "indian economy", "economic issues", "social issues", "rural development", "poverty", "employment", "inflation"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Static ESI course playlist. Supplement with current Budget, Economic Survey, government schemes, reports, indices and current affairs for the exam year."
+  },
+  {
+    id: "PL5Eyazk6CS3Y-Q3zjrYZ9EjnZ8i44Fm_e",
+    title: "NABARD Grade A — A to Z exam preparation playlist",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Multi-video exam playlist",
+    description: "Exam-wide A-to-Z preparation series for NABARD Grade A, linking ARD, ESI, General Awareness and preparation guidance.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL5Eyazk6CS3Y-Q3zjrYZ9EjnZ8i44Fm_e",
+    tags: ["NABARD Grade A", "A to Z", "ARD", "ESI", "General Awareness"],
+    topicKeywords: ["agriculture and rural development", "economic and social issues", "general awareness", "current affairs"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Exam-wide index and preparation series. Use the dedicated ARD and ESI playlists for teaching; use current official sources for changing schemes, statistics and reports."
+  },
+  {
+    id: "PLMvWFa1k8weo",
+    title: "NABARD Grade A — General Awareness and current-affairs playlist",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Multi-video current-affairs playlist",
+    description: "NABARD/RBI General Awareness marathon and current-affairs classes.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLMvWFa1k8weo",
+    tags: ["NABARD Grade A", "General Awareness", "current affairs", "monthly revision"],
+    topicKeywords: ["general awareness", "current affairs", "government schemes", "reports and indices", "agriculture current affairs", "rural development current affairs"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Current-affairs support playlist. Organise monthly sessions by exam year and verify every scheme, report, index and statistic against its original official source."
+  },
+  {
+    id: "1CoNjKPDICw",
+    title: "NABARD Grade A — Agriculture & Rural Development full-topic classes",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "YouTube topic lecture",
+    duration: "Long-form lecture",
+    description: "Recent ARD class promoted as covering important Agriculture and Rural Development topics for Phase I and Phase II.",
+    sourceUrl: "https://www.youtube.com/watch?v=1CoNjKPDICw",
+    tags: ["NABARD Grade A", "ARD", "agriculture", "rural development"],
+    topicKeywords: ["agriculture and rural development", "agronomy and crop production", "animal husbandry and livestock", "irrigation and water resources", "rural development"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Broad ARD class, not verified as a complete replacement for the full topic playlist. Use it as supplementary coverage only."
+  },
+  {
+    id: "A1iCZ9mxO40",
+    title: "NABARD Grade A 2026 — ARD 15-session preparation series",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "YouTube topic series",
+    duration: "15-session programme",
+    description: "A 15-session ARD preparation programme designed to cover the majority of important agriculture and rural-development topics.",
+    sourceUrl: "https://www.youtube.com/watch?v=A1iCZ9mxO40",
+    tags: ["NABARD Grade A", "ARD", "15 sessions", "preparation"],
+    topicKeywords: ["agriculture and rural development", "agronomy and crop production", "soil and water conservation", "animal husbandry and livestock", "rural development"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Covers the majority of important ARD topics, not necessarily every syllabus line. Keep the full-syllabus playlist and written checklist as the completion standard."
+  },
+  {
+    id: "PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+    title: "NABARD Grade A — Reasoning Ability classes",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Adda247",
+    duration: "Multi-video playlist",
+    description: "Reasoning topic practice playlist referenced in a NABARD Grade A preparation session.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL4t_secZTPn59VVBODG4IuLzLZ21IRwCZ",
+    tags: ["NABARD Grade A", "Reasoning", "Phase 1"],
+    topicKeywords: ["reasoning ability", "reasoning", "logical reasoning", "puzzles", "seating arrangement"],
+    language: "Hindi",
+    videoType: "exam-practice",
+    coverage: "Practice playlist; verify that every syllabus topic has a concept lesson and sufficient practice before marking complete."
+  },
+  {
+    id: "PL91_aCpmpP5nZ15GB4NlJYS-Wj-Nm-Y34",
+    title: "NABARD Grade A & B — exam preparation classes",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "YouTube exam preparation channel",
+    duration: "Multi-video playlist",
+    description: "NABARD Grade A and B exam-preparation playlist with subject-wise classes and guidance.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL91_aCpmpP5nZ15GB4NlJYS-Wj-Nm-Y34",
+    tags: ["NABARD Grade A", "Phase 1", "Phase 2", "exam preparation"],
+    topicKeywords: ["quantitative aptitude", "reasoning ability", "english language", "computer knowledge", "decision making", "general awareness", "economic and social issues", "agriculture and rural development"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Broad exam playlist, not independently verified as a complete course for each listed subject. Use dedicated subject resources and the syllabus checklist to identify gaps."
+  }
+
 ];
 
 
