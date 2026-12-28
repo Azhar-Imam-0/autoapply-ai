@@ -6875,6 +6875,65 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Focused recombinant-DNA lesson. Supplement with transgenic fish, molecular markers, genetic improvement and biosafety regulations.",
   }
+
+  {
+    id: "BRdXMtlnl30",
+    title: "Lean System, Kaizen and Just-in-Time — SEBI Costing Concepts",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "RPA Academy",
+    duration: "Focused concept lesson",
+    description: "SEBI-focused lesson on lean systems, Kaizen, Just-in-Time and the costing impact of process innovation.",
+    sourceUrl: "https://www.youtube.com/watch?v=BRdXMtlnl30",
+    tags: ["SEBI Grade A", "Costing", "Lean", "Kaizen", "JIT"],
+    topicKeywords: ["lean systems", "lean system", "just in time", "jit", "kaizen costing", "process improvement"],
+    publishedAt: "2025-07-31",
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused coverage of lean principles, Kaizen, JIT and innovation-costing concepts. Pair with the chapter lecture below for TPM, cellular manufacturing, Six Sigma and BPR."
+  },
+  {
+    id: "BQOxTEK6El4",
+    title: "Total Productive Maintenance (TPM) — Cost Accounting",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "GURSUR Education",
+    duration: "Focused concept lesson",
+    description: "A dedicated lesson on Total Productive Maintenance within the Lean System and Innovation syllabus.",
+    sourceUrl: "https://www.youtube.com/watch?v=BQOxTEK6El4",
+    tags: ["SEBI Grade A", "Costing", "TPM", "Total Productive Maintenance"],
+    topicKeywords: ["total productive maintenance", "tpm", "lean systems", "process improvement"],
+    publishedAt: "2024-06-24",
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated TPM concept lesson. Supplement with the complete Lean System chapter for the remaining syllabus items."
+  },
+  {
+    id: "bZInXXsefhQ",
+    title: "Lean System — JIT, Kaizen, 5S, TPM, Cellular Manufacturing, Six Sigma and BPR",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "AIR1CA Career Institute",
+    duration: "Chapter revision lecture",
+    description: "Chapter-level revision covering JIT, Kaizen, 5S, TPM, cellular manufacturing, Six Sigma and Business Process Re-engineering.",
+    sourceUrl: "https://www.youtube.com/watch?v=bZInXXsefhQ",
+    tags: ["SEBI Grade A", "Costing", "Lean System", "JIT", "Six Sigma", "BPR"],
+    topicKeywords: ["lean systems", "lean system", "just in time", "jit", "kaizen costing", "5s", "total productive maintenance", "tpm", "cellular manufacturing", "one piece flow", "six sigma", "process innovation", "business process re engineering", "bpr"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Chapter 3 revision lecture explicitly lists JIT, Kaizen, 5S, TPM, cellular manufacturing, Six Sigma and BPR. Use as a syllabus-wide chapter review, not as a substitute for first-principles lessons on each technique."
+  },
+  {
+    id: "TLZJadGVx4",
+    title: "Fundamentals of Food Process Engineering",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NPTEL · IIT Kharagpur",
+    duration: "University lecture",
+    description: "An academic lecture on food process engineering, relevant to agro-processing and value addition in agricultural produce.",
+    sourceUrl: "https://www.youtube.com/watch?v=TLZJadGVx4",
+    tags: ["NABARD Grade A", "ARD", "Agro-processing", "Food process engineering"],
+    topicKeywords: ["farm engineering and storage", "agro processing", "agro processing and value addition", "food processing", "food process engineering"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Academic foundation in food process engineering. Supplement with India-specific agro-processing value chains, post-harvest handling, processing machinery, food safety and government support schemes."
+  },
 ];
 
 
