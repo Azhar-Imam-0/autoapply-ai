@@ -8513,19 +8513,28 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       const wordCount = normalizedKeyword.split(" ").filter(Boolean).length;
       const isAcronym = /^[A-Z0-9]{2,5}$/.test(keyword.trim());
-      if (!normalizedKeyword || (wordCount === 1 && !isAcronym && genericSingleKeywords.has(normalizedKeyword))) return false;
-      const keywordWords = normalizedKeyword.split(" ").filter(Boolean);
-      const topicHasKeyword =
-        paddedTopicText.includes(` ${normalizedKeyword} `) ||
-        (keywordWords.length === 2 && keywordWords.every((word) => paddedTopicText.includes(` ${word} `)));
-      const stopWords = new Set(["the", "and", "for", "with", "from", "into", "its", "how", "what", "why", "are", "was", "were", "this", "that", "part", "grade", "exam", "class", "lesson", "india", "indian"]);
-      const titleWords = video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").split(/\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
-      const topicWords = topicText.split(/\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
-      const titleTopicOverlap = new Set(titleWords.filter((word) => topicWords.includes(word)));
-      const hasSpecificTitleOverlap = titleTopicOverlap.size >= 2;
-      return (topicHasKeyword &&
-        video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").includes(normalizedKeyword)) ||
-        hasSpecificTitleOverlap;
+      if (!normalizedKeyword) return false;
+      const topicTitleText = (topic.topic || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      const paddedTopicTitle = ` ${topicTitleText} `;
+      const phraseAppears = (text: string, phrase: string) => {
+        if (text.includes(` ${phrase} `)) return true;
+        const words = phrase.split(" ");
+        if (words.length !== 2) return false;
+        const first = text.indexOf(` ${words[0]} `);
+        const second = text.indexOf(` ${words[1]} `, first + words[0].length + 2);
+        if (first < 0 || second < 0) return false;
+        const gap = text.slice(first + words[0].length + 2, second).trim().split(" ").filter(Boolean).length;
+        return gap <= 2;
+      };
+      const keywordInTopicTitle = phraseAppears(paddedTopicTitle, normalizedKeyword);
+      if (wordCount === 1 && !isAcronym && genericSingleKeywords.has(normalizedKeyword) && !keywordInTopicTitle) return false;
+      const topicHasKeyword = phraseAppears(paddedTopicText, normalizedKeyword);
+      const titleText = video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+      const topicTitleWords = topicTitleText.split(/\s+/).filter((word) => word.length > 3 && !genericSingleKeywords.has(word));
+      const titleMatchesTopic = topicTitleWords.some((word) => ` ${titleText} `.includes(` ${word} `));
+      return topicHasKeyword &&
+        titleText.includes(normalizedKeyword) &&
+        (keywordInTopicTitle || titleMatchesTopic || isAcronym);
     })
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
