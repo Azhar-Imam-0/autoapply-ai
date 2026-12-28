@@ -7704,6 +7704,21 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "Concept lesson on capital-budgeting methods and investment appraisal; pair with numerical practice and cost-of-capital topics.",
     coverage: "concept"
   },
+  {
+    id: "0WKmQGGDnl8",
+    title: "SEBI Grade A 2026 — Basics of Cost Accounting, Part 1",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Sapna Ma'am · SEBI Grade A lecture",
+    duration: "Topic lesson",
+    description: "A recent focused lesson introducing the fundamentals of cost accounting for SEBI Grade A.",
+    sourceUrl: "https://www.youtube.com/watch?v=0WKmQGGDnl8",
+    tags: ["SEBI Grade A", "Costing", "Cost Accounting"],
+    topicKeywords: ["cost accounting", "cost concepts", "cost and management accounting"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Part 1 foundational cost-accounting lesson. Continue with methods of costing, cost classification, marginal/standard costing, budgets and decision tools."
+  },
+
 ];
 
 
