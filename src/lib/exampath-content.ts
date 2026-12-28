@@ -4666,55 +4666,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Book-building-focused supplementary lesson. The upload is older; confirm all procedural and regulatory details against current SEBI ICDR regulations."
   }
 
-];
-
-
-/**
- * Homepage is a small editorial shelf, not the full topic-video catalogue.
- * Only videos published by the regulator / institution itself (or its official
- * investor-awareness channel) belong here. Coaching and third-party explainers
- * remain available only inside their mapped syllabus topics.
- */
-export const HOME_FEATURED_VIDEO_IDS = [
-  "umdk_knaKrc",       // RBI official KYC awareness
-  "8-PvJCKhIaw",       // RBI Talks: KYC
-  "qesLMj7NwUw",       // RBI Talks: CBDC
-  "hHeqcl5N2ek",       // RBI CBDC explainer
-  "vUyTeikO-wM",       // SEBI investor awareness
-  "QTDVI99qLoo",       // NABARD corporate film
-] as const;
-
-export function videosForHome() {
-  return HOME_FEATURED_VIDEO_IDS
-    .map((id) => OFFICIAL_VIDEOS.find((video) => video.id === id))
-    .filter((video): video is OfficialVideo => Boolean(video));
-}
-
-export function getExam(slug: string) {
-  return EXAMS.find((exam) => exam.slug === slug);
-}
-
-export function slugify(value: string) {
-  return value.toLowerCase().trim().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-}
-
-export function videosForExam(slug: string) {
-  return OFFICIAL_VIDEOS.filter((video) => video.examSlugs.includes(slug));
-}
-
-/** Returns only videos explicitly mapped to words in this syllabus entry. */
-export function videosForTopic(slug: string, topic: TopicVideoTarget) {
-  // Match against the actual syllabus topic and its subtopic only.
-  // Including the parent subject caused broad subject-level videos (for example,
-  // a generic SEBI awareness clip) to appear on every child topic page.
-  const topicText = [topic.topic, topic.subtopic]
-    .filter(Boolean)
-    .join(" ")
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
-
-  if (!topicText) return [,
   {
     id: "ij0_6z0ZT4o",
     title: "Address Investor Grievances with the SCORES 2.0 System",
@@ -4772,6 +4723,54 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     coverage: "Mains discussion and PYQ supplement. It is not a substitute for the complete chapter-wise ARD concept playlist; use it after learning the relevant topic."
   }
 ];
+
+
+/**
+ * Homepage is a small editorial shelf, not the full topic-video catalogue.
+ * Only videos published by the regulator / institution itself (or its official
+ * investor-awareness channel) belong here. Coaching and third-party explainers
+ * remain available only inside their mapped syllabus topics.
+ */
+export const HOME_FEATURED_VIDEO_IDS = [
+  "umdk_knaKrc",       // RBI official KYC awareness
+  "8-PvJCKhIaw",       // RBI Talks: KYC
+  "qesLMj7NwUw",       // RBI Talks: CBDC
+  "hHeqcl5N2ek",       // RBI CBDC explainer
+  "vUyTeikO-wM",       // SEBI investor awareness
+  "QTDVI99qLoo",       // NABARD corporate film
+] as const;
+
+export function videosForHome() {
+  return HOME_FEATURED_VIDEO_IDS
+    .map((id) => OFFICIAL_VIDEOS.find((video) => video.id === id))
+    .filter((video): video is OfficialVideo => Boolean(video));
+}
+
+export function getExam(slug: string) {
+  return EXAMS.find((exam) => exam.slug === slug);
+}
+
+export function slugify(value: string) {
+  return value.toLowerCase().trim().replace(/&/g, "and").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+}
+
+export function videosForExam(slug: string) {
+  return OFFICIAL_VIDEOS.filter((video) => video.examSlugs.includes(slug));
+}
+
+/** Returns only videos explicitly mapped to words in this syllabus entry. */
+export function videosForTopic(slug: string, topic: TopicVideoTarget) {
+  // Match against the actual syllabus topic and its subtopic only.
+  // Including the parent subject caused broad subject-level videos (for example,
+  // a generic SEBI awareness clip) to appear on every child topic page.
+  const topicText = [topic.topic, topic.subtopic]
+    .filter(Boolean)
+    .join(" ")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+
+  if (!topicText) return [];
   const paddedTopicText = ` ${topicText} `;
 
   const typePriority: Record<NonNullable<OfficialVideo["videoType"]>, number> = {
