@@ -45,6 +45,42 @@ type Lesson = {
 type LessonSection = { id: string; lesson_id: string; section_order: number; section_type: string; heading: string; content: string; question_ids: string[] | null };
 type Question = { id: string; lesson_id: string; question: string; options: string[]; correct_option: number; explanation: string; why_others_wrong: string | null; answer_status: string };
 
+type StudyPhase = "phase-1" | "phase-2" | "online-exam";
+
+function belongsToStudyPhase(examSlug: string, item: Pick<SyllabusItem, "phase" | "paper">, phase?: StudyPhase) {
+  if (!phase) return true;
+  const label = `${item.phase || ""} ${item.paper || ""}`.toLowerCase();
+  if (examSlug === "rbi-grade-a") return phase === "online-exam";
+  if (examSlug === "rbi-grade-b") return phase === "phase-1"
+    ? /phase\\s*i(?!i)/.test(label)
+    : phase === "phase-2" && /phase\\s*ii/.test(label);
+  if (examSlug === "sebi-grade-a") return phase === "phase-1"
+    ? /phase\\s*i(?!i)/.test(label)
+    : phase === "phase-2" && /phase\\s*ii|phase\\s*i and phase\\s*ii/.test(label);
+  if (examSlug === "nabard-grade-a") return phase === "phase-1"
+    ? /prelim|phase\\s*i/.test(label)
+    : phase === "phase-2" && /mains|phase\\s*ii/.test(label);
+  return false;
+}
+
+const STUDY_TRACKS: Record<string, { key: StudyPhase; title: string; description: string }[]> = {
+  "rbi-grade-b": [
+    { key: "phase-1", title: "Phase I · Preliminary", description: "General Awareness, English, Quantitative Aptitude and Reasoning" },
+    { key: "phase-2", title: "Phase II · Mains", description: "ESI, Finance & Management and English Writing Skills" },
+  ],
+  "rbi-grade-a": [
+    { key: "online-exam", title: "Online / CBT Examination", description: "Paper I and Paper II syllabus as listed in the current RBI Grade A catalogue" },
+  ],
+  "nabard-grade-a": [
+    { key: "phase-1", title: "Phase I · Prelims", description: "Qualifying sections and merit areas including GA, ESI and ARD" },
+    { key: "phase-2", title: "Phase II · Mains", description: "Descriptive English and ESI/ARD or notified specialist paper" },
+  ],
+  "sebi-grade-a": [
+    { key: "phase-1", title: "Phase I · Screening", description: "Paper I common aptitude and Paper II stream-specific syllabus" },
+    { key: "phase-2", title: "Phase II · Mains", description: "Descriptive English and stream-specific Paper II syllabus" },
+  ],
+};
+
 function VideoEmbed({ id, title }: { id: string; title: string }) {
   const src = id.startsWith("PL")
     ? `https://www.youtube-nocookie.com/embed/videoseries?list=${id}&rel=0`
@@ -93,6 +129,16 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       <a href={exam.officialUrl} target="_blank" rel="noreferrer" className="ep-official-link">Official website <ExternalLink size={14}/></a>
     </section>
     {loadError && <p className="ep-inline-note">{loadError}</p>}
+    {STUDY_TRACKS[examSlug] && <section className="ep-phase-section">
+      <div className="ep-section-title"><div><span className="ep-eyebrow">WRITTEN EXAMINATION</span><h2>Study by examination stage</h2><p>Existing syllabus entries are filtered by their saved phase and paper labels; shared topics remain visible in each relevant stage.</p></div></div>
+      <div className="ep-folder-grid" aria-label="Examination stages">
+        {STUDY_TRACKS[examSlug].map((track) => <Link key={track.key} href={`/exam-prep/${examSlug}/syllabus?phase=${track.key}`} className="ep-folder-card"><span className="ep-folder-icon"><Folder size={23}/></span><span className="ep-folder-copy"><b>{track.title}</b><small>{track.description}</small><em>Open stage syllabus</em></span><ChevronRight size={18}/></Link>)}
+      </div>
+    </section>
+    <section className="ep-phase-section">
+      <div className="ep-section-title"><div><span className="ep-eyebrow">BEYOND WRITTEN EXAMS</span><h2>Group activities, assessments and interview</h2><p>Stage-specific preparation, topic coverage, practice drills and video demonstrations.</p></div></div>
+      <Link href={`/exam-prep/${examSlug}/selection-prep`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>Complete Selection Preparation</b><small>Prepare for every official stage through final interview</small><em>Open complete preparation plan</em></span><ChevronRight size={18}/></Link>
+    </section>}
     <section className="ep-folder-grid" aria-label="Study folders">
       <Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-folder-card">
         <span className="ep-folder-icon"><Folder size={23}/></span>
@@ -116,7 +162,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
   </PageShell>;
 }
 
-export function SyllabusFolderPage({ examSlug }: { examSlug: string }) {
+export function SyllabusFolderPage({ examSlug, phase }: { examSlug: string; phase?: StudyPhase }) {
   const exam = getExam(examSlug);
   const supabase = useMemo(() => createSupabaseBrowserClient(), []);
   const [items, setItems] = useState<SyllabusItem[]>([]);
@@ -128,7 +174,7 @@ export function SyllabusFolderPage({ examSlug }: { examSlug: string }) {
     supabase.from("rbi_gk_syllabus_items").select("id,exam_code,section,paper,subject,topic,subtopic,priority,status,phase,stream,official_source_url,sort_order").eq("exam_code", exam.code).order("sort_order").then(({ data, error }) => {
       if (!alive) return;
       if (error) setError(error.message);
-      setItems((data || []) as SyllabusItem[]);
+      setItems(((data || []) as SyllabusItem[]).filter((item) => belongsToStudyPhase(examSlug, item, phase)));
       setLoading(false);
     });
     return () => { alive = false; };
@@ -142,11 +188,11 @@ export function SyllabusFolderPage({ examSlug }: { examSlug: string }) {
   return <PageShell examSlug={examSlug} current="Syllabus">
     <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name}</span><h1>Syllabus</h1><p>Choose a subject folder to see its topics.</p></section>
     {error && <p className="ep-inline-note">Could not load syllabus: {error}</p>}
-    {loading ? <div className="ep-loading">Loading syllabus folders…</div> : groups.length ? <div className="ep-subject-list">{groups.map(([subject, rows]) => <Link key={subject} href={`/exam-prep/${examSlug}/syllabus/${slugify(subject)}`} className="ep-subject-row"><span className="ep-folder-icon"><Folder size={21}/></span><span><b>{subject}</b><small>{[...new Set(rows.map((row) => row.paper).filter(Boolean))].join(" · ") || "Syllabus topics"}</small></span><em>{new Set(rows.map((row) => row.topic)).size} topics</em><ChevronRight size={17}/></Link>)}</div> : <div className="ep-empty"><h2>Syllabus is being organised</h2><p>There are no syllabus entries available for this exam yet.</p></div>}
+    {loading ? <div className="ep-loading">Loading syllabus folders…</div> : groups.length ? <div className="ep-subject-list">{groups.map(([subject, rows]) => <Link key={subject} href={`/exam-prep/${examSlug}/syllabus/${slugify(subject)}${phase ? `?phase=${phase}` : ""}`} className="ep-subject-row"><span className="ep-folder-icon"><Folder size={21}/></span><span><b>{subject}</b><small>{[...new Set(rows.map((row) => row.paper).filter(Boolean))].join(" · ") || "Syllabus topics"}</small></span><em>{new Set(rows.map((row) => row.topic)).size} topics</em><ChevronRight size={17}/></Link>)}</div> : <div className="ep-empty"><h2>Syllabus is being organised</h2><p>There are no syllabus entries available for this exam yet.</p></div>}
   </PageShell>;
 }
 
-export function SubjectTopicsPage({ examSlug, subjectSlug }: { examSlug: string; subjectSlug: string }) {
+export function SubjectTopicsPage({ examSlug, subjectSlug, phase }: { examSlug: string; subjectSlug: string; phase?: StudyPhase }) {
   const exam = getExam(examSlug);
   const supabase = useMemo(() => createSupabaseBrowserClient(), []);
   const [items, setItems] = useState<SyllabusItem[]>([]);
@@ -158,11 +204,11 @@ export function SubjectTopicsPage({ examSlug, subjectSlug }: { examSlug: string;
     supabase.from("rbi_gk_syllabus_items").select("id,exam_code,section,paper,subject,topic,subtopic,priority,status,phase,stream,official_source_url,sort_order").eq("exam_code", exam.code).order("sort_order").then(({ data, error }) => {
       if (!alive) return;
       if (error) setError(error.message);
-      setItems(((data || []) as SyllabusItem[]).filter((item) => slugify(item.subject || "other-topics") === subjectSlug));
+      setItems(((data || []) as SyllabusItem[]).filter((item) => slugify(item.subject || "other-topics") === subjectSlug && belongsToStudyPhase(examSlug, item, phase)));
       setLoading(false);
     });
     return () => { alive = false; };
-  }, [supabase, exam, subjectSlug]);
+  }, [supabase, exam, subjectSlug, examSlug, phase]);
   const subject = items[0]?.subject || subjectSlug.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
   const topicGroups = useMemo(() => {
     const map = new Map<string, SyllabusItem[]>();
@@ -171,7 +217,7 @@ export function SubjectTopicsPage({ examSlug, subjectSlug }: { examSlug: string;
   }, [items]);
   if (!exam) return <PageShell examSlug={examSlug} current="Topics"><h1>Exam not found</h1></PageShell>;
   return <PageShell examSlug={examSlug} current={subject}>
-    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · SYLLABUS</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · {phase === "phase-1" ? "PHASE I" : phase === "phase-2" ? "PHASE II" : phase === "online-exam" ? "ONLINE / CBT" : "SYLLABUS"}</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
     {error && <p className="ep-inline-note">Could not load topics: {error}</p>}
     {loading ? <div className="ep-loading">Loading topics…</div> : topicGroups.length ? <div className="ep-topic-list">{topicGroups.map(([topic, rows], index) => <article className="ep-topic-row ep-topic-group" key={topic}><div className="ep-topic-main"><span className="ep-topic-number">{String(index + 1).padStart(2, "0")}</span><div><b>{topic}</b><small>{rows.length} subtopic{rows.length === 1 ? "" : "s"}</small></div></div><div className="ep-topic-subtopics">{rows.map((row) => <Link key={row.id} href={`/exam-prep/${examSlug}/topic/${row.id}`}><span>{row.subtopic || "Open topic material"}</span><ChevronRight size={14}/></Link>)}</div></article>)}</div> : <div className="ep-empty"><h2>Topics are being organised</h2><p>This subject does not have mapped topics yet.</p></div>}
   </PageShell>;
