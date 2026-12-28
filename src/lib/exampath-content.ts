@@ -5953,7 +5953,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     topicKeywords: ["data sufficiency","logical reasoning"],
     language: "Hindi",
     videoType: "concept",
-    coverage: "Focused lesson; supplement with two-statement, three-statement and quantitative data-sufficiency formats.",  }
+    coverage: "Focused lesson; supplement with two-statement, three-statement and quantitative data-sufficiency formats.",
+  },
   {
     id: "R5LyRD-nIZs",
     title: "NABARD ARD June 2026 Current Affairs",
