@@ -7805,8 +7805,8 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
         paddedTopicText.includes(` ${normalizedKeyword} `) ||
         (keywordWords.length === 2 && keywordWords.every((word) => paddedTopicText.includes(` ${word} `)));
       const stopWords = new Set(["the", "and", "for", "with", "from", "into", "its", "how", "what", "why", "are", "was", "were", "this", "that", "part", "grade", "exam", "class", "lesson", "india", "indian"]);
-      const titleWords = video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").split(/\\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
-      const topicWords = topicText.split(/\\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
+      const titleWords = video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").split(/\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
+      const topicWords = topicText.split(/\s+/).filter((word) => word.length > 2 && !stopWords.has(word));
       const titleTopicOverlap = new Set(titleWords.filter((word) => topicWords.includes(word)));
       const hasSpecificTitleOverlap = titleTopicOverlap.size >= 2;
       return (topicHasKeyword &&
