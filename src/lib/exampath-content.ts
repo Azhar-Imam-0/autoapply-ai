@@ -4538,6 +4538,77 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Supplementary natural-resource series; it is not an exam-specific full ARD course. Use it for relevant concepts and cross-check the remaining syllabus."
   }
 
+  {
+    id: "wPkIHDF5bvU",
+    title: "SEBI Grade A — Descriptive English: Precis Writing",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap — Regulatory Bodies Examinations",
+    duration: "Focused lesson",
+    description: "Exam-specific guidance on the SEBI Grade A Phase II descriptive-English précis task.",
+    sourceUrl: "https://www.youtube.com/watch?v=wPkIHDF5bvU",
+    tags: ["SEBI Grade A", "Descriptive English", "Precis Writing", "Phase II"],
+    topicKeywords: ["descriptive english writing", "precis writing", "précis writing", "comprehension"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused précis-writing strategy. Pair with timed practice and separate essay and reading-comprehension lessons; this is not the full descriptive-English course."
+  },
+  {
+    id: "0yQnHDCVGVk",
+    title: "SEBI Grade A — Descriptive English: Essay Writing",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap — Regulatory Bodies Examinations",
+    duration: "Focused lesson",
+    description: "Exam-specific guidance on essay writing for SEBI Grade A Phase II.",
+    sourceUrl: "https://www.youtube.com/watch?v=0yQnHDCVGVk",
+    tags: ["SEBI Grade A", "Descriptive English", "Essay Writing", "Phase II"],
+    topicKeywords: ["descriptive english writing", "essay writing"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused essay-writing strategy. Pair with précis and reading-comprehension lessons plus timed writing practice."
+  },
+  {
+    id: "BO9K6_O1Bs8",
+    title: "SEBI Grade A — Descriptive English full-length practice marathon",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap — Regulatory Bodies Examinations",
+    duration: "Practice marathon",
+    description: "Full-length descriptive-English practice covering essay, précis and reading comprehension.",
+    sourceUrl: "https://www.youtube.com/watch?v=BO9K6_O1Bs8",
+    tags: ["SEBI Grade A", "Descriptive English", "Essay", "Precis", "Reading Comprehension"],
+    topicKeywords: ["descriptive english writing", "essay writing", "precis writing", "reading comprehension", "comprehension"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Integrated exam-pattern practice across essay, précis and reading comprehension. Use after learning each format; not a replacement for foundational instruction."
+  },
+  {
+    id: "YE7DtrKnSFE",
+    title: "NABARD Grade A — Descriptive English: Precis Writing",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap — Regulatory Bodies Examinations",
+    duration: "Focused lesson",
+    description: "NABARD Phase II lesson explaining how to write a précis for the descriptive-English paper.",
+    sourceUrl: "https://www.youtube.com/watch?v=YE7DtrKnSFE",
+    tags: ["NABARD Grade A", "Descriptive English", "Precis Writing", "Phase II"],
+    topicKeywords: ["descriptive english writing", "precis writing", "précis writing", "comprehension"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused NABARD précis-writing lesson. Pair with separate essay and letter-writing lessons and timed practice."
+  },
+  {
+    id: "3_yaBk3_CR4",
+    title: "NABARD Grade A — Descriptive English: Letter Writing",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap — Regulatory Bodies Examinations",
+    duration: "Focused lesson",
+    description: "NABARD Grade A descriptive-English lesson on formal letter writing.",
+    sourceUrl: "https://www.youtube.com/watch?v=3_yaBk3_CR4",
+    tags: ["NABARD Grade A", "Descriptive English", "Letter Writing", "Phase II"],
+    topicKeywords: ["descriptive english writing", "letter writing", "business correspondence", "drafting"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused formal-letter lesson. Pair with essay, précis and comprehension lessons; check the latest exam format before practice."
+  }
+
 ];
 
 
