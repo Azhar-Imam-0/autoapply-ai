@@ -4042,7 +4042,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Covers Indian economy, inflation, employment, poverty alleviation, population, agriculture, industry, rural banking, globalisation, social structure, education and social justice.",
     sourceUrl: "https://www.youtube.com/watch?v=4S7x5X4Q6pQ",
     tags: ["NABARD Grade A", "ESI", "Indian Economy", "Rural Banking", "Social Issues"],
-    topicKeywords: ["economic and social issues", "indian economy", "inflation", "poverty", "employment", "population", "agriculture", "industry", "rural banking", "globalisation", "social structure", "education", "social justice", "human development"],
+    topicKeywords: ["economic and social issues", "indian economy", "inflation", "poverty", "employment", "population", "industry", "rural banking", "globalisation", "social structure", "education", "social justice", "human development"],
     language: "English",
     videoType: "exam-practice",
     coverage: "Broad ESI revision session with topic timestamps. Update it with current official statistics, recent government programmes, reports, indices and policy changes before relying on it for the current examination."
@@ -4071,7 +4071,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Covers management processes, leadership, HRD, motivation, morale, incentives and communication with topic timestamps.",
     sourceUrl: "https://www.youtube.com/watch?v=9YqC4x5lJpo",
     tags: ["SEBI Grade A", "Management", "Leadership", "HRD", "Motivation", "Communication"],
-    topicKeywords: ["management", "management principles", "organisational behaviour", "human resource", "human resource development", "leadership", "motivation", "morale", "incentives", "communication"],
+    topicKeywords: ["management principles", "organisational behaviour", "human resource", "human resource development", "leadership", "motivation", "morale", "incentives", "communication"],
     language: "English",
     videoType: "foundation",
     coverage: "Broad management course matching the SEBI General Stream syllabus areas. Supplement with practice on communication barriers, channels, manager roles and theory comparisons."
@@ -4378,7 +4378,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Dedicated SEBI Grade A Management classes covering leadership, communication, motivation and human-resource development.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLiTWLl37st6Wg7AG80-TGbWEYMg7_6uLD",
     tags: ["SEBI Grade A", "Management", "HRD", "Leadership", "Paper 2"],
-    topicKeywords: ["management", "management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication", "organisational behaviour"],
+    topicKeywords: ["management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication", "organisational behaviour"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated subject playlist. Check all listed chapters against the notification, including planning, organising, staffing, directing, controlling, motivation theories, morale, incentives, communication and organisational behaviour."
@@ -4392,7 +4392,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Management topic lectures and exam-oriented questions, including motivation and communication.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLJBHjotgyAUqdCZ6gSWJdmUCNYdz4PgqX",
     tags: ["SEBI Grade A", "Management", "MCQ", "Paper 2"],
-    topicKeywords: ["management", "management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication"],
+    topicKeywords: ["management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication"],
     language: "English",
     videoType: "exam-practice",
     coverage: "Supplementary topic classes and MCQs; use after the full Management concept sequence."
