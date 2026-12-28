@@ -4935,7 +4935,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     id: "sweGjOHZxxc",
     title: "Inflation and Its Causes",
     examSlugs: ["sebi-grade-a"],
-    publisher: "PaperTyari",
+    publisher: "StudyIQ IAS",
     duration: "Focused economics lecture",
     description: "Explains major causes of inflation and the distinction between demand-side and supply-side pressures.",
     sourceUrl: "https://www.youtube.com/watch?v=sweGjOHZxxc",
