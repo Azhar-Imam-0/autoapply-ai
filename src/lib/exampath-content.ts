@@ -7284,6 +7284,202 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "exam-practice",
     coverage: "Exam-practice session, not a substitute for concept teaching. Check each explanation against the current syllabus and regulations. Embed status not individually confirmed."
   },
+  {
+    id: "BAG_9KON4jQ",
+    title: "Accounting Standard for Depreciation Part 1 — SEBI Grade A",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "CGB Mentors",
+    duration: "Topic lesson",
+    description: "A focused accounting-standards lecture on depreciation for SEBI Grade A preparation.",
+    sourceUrl: "https://www.youtube.com/watch?v=BAG_9KON4jQ",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["accounting standard","depreciation","fixed assets"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Covers depreciation accounting standards, Part 1. Use current notified standards and syllabus notes for the complete unit."
+  },
+  {
+    id: "4UQgaQz0ZkU",
+    title: "Cash Flow and Ratios — Quick Revision",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Target 80/80 Accountancy",
+    duration: "Topic lesson",
+    description: "A focused revision lesson covering cash-flow statements and financial ratios.",
+    sourceUrl: "https://www.youtube.com/watch?v=4UQgaQz0ZkU",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["cash flow","financial statements","ratio analysis"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Revision resource for cash-flow statements and ratio analysis; not a substitute for full concept teaching or practice."
+  },
+  {
+    id: "CbXYNB1Gd7c",
+    title: "Overview of Costing, Objective & Scope — SEBI Grade A",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Oliveboard",
+    duration: "Topic lesson",
+    description: "A SEBI Grade A demo lecture introducing costing, its objectives and scope.",
+    sourceUrl: "https://www.youtube.com/watch?v=CbXYNB1Gd7c",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["costing","cost concepts","cost accounting"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Introductory costing lesson covering objectives and scope. Continue with methods, cost control, marginal/standard costing and decision tools."
+  },
+  {
+    id: "JgpXhk9FlZY",
+    title: "Motivation Theories (Management) for RBI and SEBI",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Anuj Sir",
+    duration: "Topic lesson",
+    description: "A focused management lecture on motivation theories for regulatory-exam preparation.",
+    sourceUrl: "https://www.youtube.com/watch?v=JgpXhk9FlZY",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["motivation theories","motivation","human resource development"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Concept lesson on motivation theories. Pair with lessons on morale, incentives, communication, HRD and organisational culture."
+  },
+  {
+    id: "tKt5J2iOOcQ",
+    title: "Leadership Theories — SEBI Grade A",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Regulatory exam lecture",
+    duration: "Topic lesson",
+    description: "A SEBI Grade A management lesson focused on leadership theories.",
+    sourceUrl: "https://www.youtube.com/watch?v=tKt5J2iOOcQ",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["leadership theories","leadership","management"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused lecture on leadership theories; supplement with leadership styles, managerial roles and effective versus successful leadership."
+  },
+  {
+    id: "SzxMa3SRHB0",
+    title: "Animal Husbandry Terms & Breeding Systems — Day 1",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Exam Grade A",
+    duration: "Topic lesson",
+    description: "A focused ARD lecture on livestock terminology and breeding systems.",
+    sourceUrl: "https://www.youtube.com/watch?v=SzxMa3SRHB0",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["animal husbandry","breeding systems","livestock breeds"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Part 1 of a 35-day animal-husbandry lecture series. Covers terminology and breeding systems; not complete livestock coverage."
+  },
+  {
+    id: "2VbIGKbbaS0",
+    title: "Cattle Breeds, Estrus Cycle & Ruminant Digestion — Day 2",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Exam Grade A",
+    duration: "Topic lesson",
+    description: "A focused ARD lesson on cattle breeds, reproductive cycle and ruminant digestion.",
+    sourceUrl: "https://www.youtube.com/watch?v=2VbIGKbbaS0",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["cattle breeds","animal husbandry","animal reproduction"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Part 2 of a 35-day animal-husbandry lecture series; covers cattle breeds, estrus cycle and ruminant digestion."
+  },
+  {
+    id: "gjsx07RyWdo",
+    title: "National Programme for Dairy Development (NPDD)",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Oliveboard",
+    duration: "Topic lesson",
+    description: "A scheme-focused lesson on the National Programme for Dairy Development.",
+    sourceUrl: "https://www.youtube.com/watch?v=gjsx07RyWdo",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["dairy development","national programme for dairy development","animal husbandry"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Government-scheme explainer for NPDD. This is a current-affairs supplement, not a complete dairy-science lesson."
+  },
+  {
+    id: "1kibGeX35z8",
+    title: "NABARD Grade A 2026 — Complete Forestry in 60 Minutes",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Exam Grade A",
+    duration: "Topic lesson",
+    description: "A focused forestry revision and current-affairs session for NABARD Grade A ARD.",
+    sourceUrl: "https://www.youtube.com/watch?v=1kibGeX35z8",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["forestry","forest management","social forestry","agroforestry"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "60-minute forestry revision with static concepts and current affairs. Supplement with detailed forest policy, legislation, silviculture and joint forest management."
+  },
+  {
+    id: "9-MZ-RPxFh0",
+    title: "Social Forestry — ARD for NABARD Grade A",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Exam Grade A",
+    duration: "Topic lesson",
+    description: "A topic-specific ARD lecture on social forestry.",
+    sourceUrl: "https://www.youtube.com/watch?v=9-MZ-RPxFh0",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["social forestry","forestry","agroforestry"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused lesson on social forestry; supplement with agroforestry, joint forest management and forest economics."
+  },
+  {
+    id: "xtpJqlhr1GM",
+    title: "MGNREGA: India's Lifeline for Rural Employment",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Public policy explainer",
+    duration: "Topic lesson",
+    description: "An explainer on MGNREGA and its role in rural employment.",
+    sourceUrl: "https://www.youtube.com/watch?v=xtpJqlhr1GM",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["mgnrega","rural employment","employment generation"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Focused scheme explainer on MGNREGA and rural employment. Check current wage rates, person-days and implementation data from official sources."
+  },
+  {
+    id: "Q-RnssNhqKq",
+    title: "National Rural Livelihood Mission (DAY-NRLM) — Government Scheme",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Government schemes lecture",
+    duration: "Topic lesson",
+    description: "A NABARD/RBI/SEBI exam-oriented lesson on DAY-NRLM and rural livelihood institutions.",
+    sourceUrl: "https://www.youtube.com/watch?v=Q-RnssNhqKq",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["national rural livelihood mission","day nrlm","rural livelihoods","self help groups"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Scheme-focused lesson on DAY-NRLM and rural livelihoods; pair with SHG-bank linkage, JLGs and current ministry guidelines."
+  },
+  {
+    id: "jrf5ub9vUdc",
+    title: "Natural, Sustainable & Permaculture Farming — NABARD ARD",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Exam Grade A",
+    duration: "Topic lesson",
+    description: "A focused ARD lesson on natural, sustainable and permaculture farming systems.",
+    sourceUrl: "https://www.youtube.com/watch?v=jrf5ub9vUdc",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["sustainable agriculture","natural farming","permaculture farming"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Concept lesson on natural and sustainable farming. Supplement with organic certification, climate-resilient practices and System of Crop Intensification."
+  },
+  {
+    id: "rt-yiuQzRcc",
+    title: "Concept of Agro-Climatic Zones — NABARD Grade A",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD ARD educator",
+    duration: "Topic lesson",
+    description: "A focused concept lesson on agro-climatic zones for NABARD Grade A ARD.",
+    sourceUrl: "https://www.youtube.com/watch?v=rt-yiuQzRcc",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["agro climatic zones","agronomy","crop production"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused lesson on agro-climatic zones; supplement with crop-wise production practices and cropping systems."
+  },
 ];
 
 
@@ -7342,21 +7538,31 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     "exam-practice": 3,
   };
 
-  const broadCoursePattern = /complete\s+ard|full\s+syllabus|a\s+to\s+z\s+preparation|complete\s+agriculture|course\s+overview\s+only/i;
+  const broadCoursePattern = /\\bplaylist\\b|\\bfree course\\b|\\bfull course\\b|\\bmasterclass\\b|\\bmarathon\\b|\\brevision series\\b|\\bexam preparation classes\\b|\\bfull topic classes\\b|\\bfull topic playlist\\b/i;
   const broadCourseIds = new Set([
     "qxhmDlTCbYM",
     "Nn3lJjCPu3w",
     "PL6UO8P0F6ELUTnrcshRSaA8JufD3fsEju",
     "0rcMIcVpdSc",
   ]);
+  const genericSingleKeywords = new Set([
+    "security", "awareness", "finance", "financial", "market", "markets",
+    "banking", "bank", "rural", "social", "economic", "economy",
+    "agriculture", "development", "policy", "income", "credit",
+    "general", "current affairs", "education", "institution", "institutions",
+    "government", "schemes", "production", "services"
+  ]);
   const matched = OFFICIAL_VIDEOS.filter((video) =>
     video.examSlugs.includes(slug) &&
     !broadCourseIds.has(video.id) &&
     !broadCoursePattern.test(video.title) &&
-    !broadCoursePattern.test(video.coverage || "") &&
     video.topicKeywords.some((keyword) => {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-      return normalizedKeyword.length > 0 && paddedTopicText.includes(` ${normalizedKeyword} `);
+      const wordCount = normalizedKeyword.split(" ").filter(Boolean).length;
+      const isAcronym = /^[A-Z0-9]{2,5}$/.test(keyword.trim());
+      if (!normalizedKeyword || (wordCount === 1 && !isAcronym && genericSingleKeywords.has(normalizedKeyword))) return false;
+      return paddedTopicText.includes(` ${normalizedKeyword} `) &&
+        video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").includes(normalizedKeyword);
     })
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
