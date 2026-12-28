@@ -47,13 +47,19 @@ type Question = { id: string; lesson_id: string; question: string; options: stri
 
 type StudyPhase = "phase-1" | "phase-2" | "paper-1" | "paper-2";
 
-function belongsToStudyPhase(examSlug: string, item: Pick<SyllabusItem, "phase" | "paper">, phase?: StudyPhase) {
+function belongsToStudyPhase(examSlug: string, item: Pick<SyllabusItem, "phase" | "paper" | "section">, phase?: StudyPhase) {
   if (!phase) return true;
-  const label = `${item.phase || ""} ${item.paper || ""}`.toLowerCase();
+  const label = `${item.phase || ""} ${item.paper || ""}`.toLowerCase().replace(/[–—-]/g, " ");
   if (examSlug === "rbi-grade-a") return phase === "paper-1" ? /paper\s*i(?!i)/.test(label) : phase === "paper-2" && /paper\s*ii/.test(label);
-  if (examSlug === "rbi-grade-b") return phase === "phase-1"
-    ? /phase\s*i(?!i)/.test(label)
-    : phase === "phase-2" && /phase\s*ii/.test(label);
+  if (examSlug === "rbi-grade-b") {
+    // Older RBI Grade B syllabus rows have no phase label. Infer their official paper
+    // from the saved section so those existing topics are not hidden by stage filters.
+    const legacyPhaseOne = !item.phase && ["general_awareness", "static_gk"].includes(item.section);
+    const legacyPhaseTwo = !item.phase && ["esi", "finance_management"].includes(item.section);
+    return phase === "phase-1"
+      ? /phase\s*i(?!i)/.test(label) || legacyPhaseOne
+      : phase === "phase-2" && (/phase\s*ii/.test(label) || legacyPhaseTwo);
+  }
   if (examSlug === "sebi-grade-a") return phase === "phase-1"
     ? /phase\s*i(?!i)/.test(label)
     : phase === "phase-2" && /phase\s*ii|phase\s*i and phase\s*ii/.test(label);
