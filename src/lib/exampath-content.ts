@@ -4974,6 +4974,83 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Focused standards practice. Supplement with depreciation, fixed assets, foreign exchange, investments and the full applicable accounting-standard framework."
   }
 
+
+  {
+    id: "60oriCdTA8A",
+    title: "General Awareness | Complete Revision for SEBI Grade A 2025 Phase 1",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Oliveboard Regulatory Exams",
+    duration: "Revision session",
+    description: "SEBI-focused General Awareness revision covering banking and financial awareness, regulators, government schemes, reports, indices, national and international current affairs and static GK.",
+    sourceUrl: "https://www.youtube.com/watch?v=60oriCdTA8A",
+    tags: ["SEBI Grade A", "General Awareness", "financial awareness", "current affairs", "regulators", "reports and indices"],
+    topicKeywords: ["general and financial awareness", "current affairs", "financial awareness", "securities market developments", "reports and indices"],
+    publishedAt: "2026-01-08",
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "SEBI-focused revision resource. Its current-affairs content is dated January 2026 and must be supplemented with later 2026 developments, official SEBI/RBI circulars, Budget, Economic Survey and current reports. Do not treat it as a live current-affairs feed."
+  },
+  {
+    id: "sSnkDvB8sIA",
+    title: "August 2026 RBI & SEBI News | Monthly Current Affairs",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "GA with Sheetal Mam",
+    duration: "Monthly current-affairs session",
+    description: "Monthly current-affairs session focused on RBI and SEBI developments for banking and regulatory-exam preparation.",
+    sourceUrl: "https://www.youtube.com/watch?v=sSnkDvB8sIA",
+    tags: ["SEBI Grade A", "RBI", "SEBI", "August 2026", "monthly current affairs"],
+    topicKeywords: ["general and financial awareness", "current affairs", "financial awareness", "securities market developments"],
+    publishedAt: "2026-09-08",
+    language: "Hindi",
+    videoType: "current-update",
+    coverage: "Dated August 2026 update only. Use it as one monthly revision item, not as coverage of the full current-affairs period. Verify all circulars and regulatory changes against official SEBI and RBI releases."
+  },
+  {
+    id: "pT8v06lmXWo",
+    title: "PMFBY 2026 Complete | Pradhan Mantri Fasal Bima Yojana",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Clarity 4 Sure",
+    duration: "Focused scheme lecture",
+    description: "NABARD-oriented explanation of PMFBY, including objectives, risk coverage, premium framework, claims and current scheme points.",
+    sourceUrl: "https://www.youtube.com/watch?v=pT8v06lmXWo",
+    tags: ["NABARD Grade A", "ARD", "PMFBY", "crop insurance", "agricultural risk management"],
+    topicKeywords: ["agricultural risk management", "crop insurance", "pmfby", "weather based crop insurance", "climate resilience"],
+    publishedAt: "2026-09-01",
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Focused PMFBY scheme lesson. Pair with official PMFBY operational guidelines and FAQs for current eligibility, notified crops, risks, exclusions and claim rules; does not cover every agricultural production, price and credit risk."
+  },
+  {
+    id: "UHyFrQ9CSt8",
+    title: "30 Days Scheme Challenge | PMFBY Explained | NABARD Grade A 2026",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "WritED",
+    duration: "Scheme lesson",
+    description: "NABARD-focused PMFBY lesson covering objectives, covered risks, farmer premium rates, claims, technology and exam-style questions.",
+    sourceUrl: "https://www.youtube.com/watch?v=UHyFrQ9CSt8",
+    tags: ["NABARD Grade A", "ARD", "PMFBY", "crop insurance", "government schemes"],
+    topicKeywords: ["agricultural risk management", "crop insurance", "pmfby", "weather based crop insurance"],
+    publishedAt: "2026-10-24",
+    language: "English",
+    videoType: "concept",
+    coverage: "Focused 2026 PMFBY teaching and exam practice. Use official PMFBY sources for current operational details; this is one component of agricultural risk management, not the entire topic."
+  },
+  {
+    id: "EMJfPFqKWpI",
+    title: "Film on Climate Change & Crop Insurance (Hindi) — PMFBY",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "PMFBY",
+    duration: "Official scheme explainer",
+    description: "Government scheme-channel film introducing climate change and crop insurance under PMFBY.",
+    sourceUrl: "https://www.youtube.com/watch?v=EMJfPFqKWpI",
+    tags: ["PMFBY", "crop insurance", "climate change", "agricultural risk"],
+    topicKeywords: ["agricultural risk management", "crop insurance", "pmfby", "climate resilience"],
+    publishedAt: "2024-06-05",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "Official introductory film on climate change and crop insurance. It is not a complete or current guide to PMFBY rules; use the latest official operational guidelines and FAQs."
+  },
+
 ];
 
 
