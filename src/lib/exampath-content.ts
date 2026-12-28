@@ -4972,9 +4972,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "exam-practice",
     coverage: "Focused standards practice. Supplement with depreciation, fixed assets, foreign exchange, investments and the full applicable accounting-standard framework."
-  }
-
-
+  },
   {
     id: "60oriCdTA8A",
     title: "General Awareness | Complete Revision for SEBI Grade A 2025 Phase 1",
