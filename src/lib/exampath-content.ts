@@ -224,7 +224,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "ii_LouIIK2E",
     title: "PM Jan Dhan Yojana and Financial Inclusion",
-    examSlugs: ["rbi-grade-b"],
+    examSlugs: ["rbi-grade-b", "nabard-grade-a"],
     publisher: "Drishti IAS English",
     duration: "Video lecture",
     description: "Beginner-friendly explanation of PMJDY, JAM Trinity, DBT, banking access and the scheme's role in financial inclusion.",
@@ -9178,9 +9178,14 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
       const titleText = video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       const topicTitleWords = topicTitleText.split(/\s+/).filter((word) => word.length > 3 && !genericSingleKeywords.has(word));
       const titleMatchesTopic = topicTitleWords.some((word) => ` ${titleText} `.includes(` ${word} `));
+      const keywordTopicOverlap = normalizedKeyword.split(" ").some((word) =>
+        word.length > 3 && !genericSingleKeywords.has(word) &&
+        ` ${topicTitleText} `.includes(` ${word} `) &&
+        ` ${titleText} `.includes(` ${word} `)
+      );
       return topicHasKeyword &&
         titleText.includes(normalizedKeyword) &&
-        (keywordInTopicTitle || titleMatchesTopic || isAcronym);
+        (keywordInTopicTitle || titleMatchesTopic || keywordTopicOverlap || isAcronym);
     })
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
