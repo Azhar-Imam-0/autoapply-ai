@@ -9063,6 +9063,20 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "current-update",
     coverage: "RBI Grade B-oriented discussion of economic and financial developments."
   },
+  {
+    id: "HKbKHrmZEeE",
+    title: "Current Affairs by Priya Mam — September 2026 Banking and Financial Updates",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Testbook",
+    duration: "Monthly current-affairs lesson",
+    description: "September 2026 current-affairs lesson covering banking, financial awareness, RBI and government-scheme updates.",
+    sourceUrl: "https://www.youtube.com/watch?v=HKbKHrmZEeE",
+    tags: ["RBI Grade B", "General Awareness", "Current affairs"],
+    topicKeywords: ["RBI", "banking current affairs", "government schemes", "financial awareness"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Month-specific current-affairs revision. Use for September 2026 only and supplement with subsequent monthly updates."
+  },
 ];
 
 
