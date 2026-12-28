@@ -69,7 +69,8 @@ const STUDY_TRACKS: Record<string, { key: StudyPhase; title: string; description
     { key: "phase-2", title: "Phase II · Mains", description: "ESI, Finance & Management and English Writing Skills" },
   ],
   "rbi-grade-a": [
-    { key: "paper-1", title: "Paper I · Objective", description: "Reasoning, Quantitative Aptitude, English Language and General Awareness" },\n    { key: "paper-2", title: "Paper II · Descriptive English", description: "Short essays and précis writing" },
+    { key: "paper-1", title: "Paper I · Objective", description: "Reasoning, Quantitative Aptitude, English Language and General Awareness" },
+    { key: "paper-2", title: "Paper II · Descriptive English", description: "Short essays and précis writing" },
   ],
   "nabard-grade-a": [
     { key: "phase-1", title: "Phase I · Prelims", description: "Qualifying sections and merit areas including GA, ESI and ARD" },
