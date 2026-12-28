@@ -6841,7 +6841,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused stored-grain management lesson. Supplement with perishable-food storage and controlled/modified atmosphere.",
-  }
+  },
 ,
 
 
