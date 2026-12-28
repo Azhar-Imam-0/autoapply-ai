@@ -4020,19 +4020,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Broad finance masterclass with timestamps for derivatives, PPP, NBFCs, Basel, risk, TVM, cash flow, fund flow, ratios and digital payments. Supplement with the latest SEBI/RBI regulations, tax and fiscal-policy topics, and the official syllabus."
   },
   {
-    id: "qxhmDlTCbYM",
-    title: "Agriculture & Rural Development Classes for NABARD Grade A 2025",
-    examSlugs: ["nabard-grade-a"],
-    publisher: "EduTap · Regulatory Bodies Examinations",
-    duration: "Long-form topic revision",
-    description: "A broad ARD revision session covering soil, irrigation, crop water requirements, seed certification, fisheries, dairy, weeds, dryland agriculture, cropping patterns, farming systems, nutrients, horticulture post-harvest management, agroforestry, social forestry, agricultural economics and cooperatives.",
-    sourceUrl: "https://www.youtube.com/watch?v=qxhmDlTCbYM",
-    tags: ["NABARD Grade A", "ARD", "Agriculture", "Rural Development", "Soil", "Irrigation", "Fisheries"],
-    topicKeywords: ["agriculture and rural development", "agronomy", "crop production", "soil and water", "soil conservation", "irrigation", "seeds", "agricultural meteorology", "animal husbandry", "dairy", "fisheries", "horticulture", "agroforestry", "forestry", "agricultural economics", "cooperative societies"],
-    language: "English",
-    videoType: "exam-practice",
-    coverage: "Broad revision video with topic timestamps. It is not a substitute for separate full lessons on every ARD subtopic, current schemes, rural institutions, agricultural credit and updated policy."
-  },
+
   {
     id: "4S7x5X4Q6pQ",
     title: "NABARD Grade A Phase II 2025 | Complete ESI in One Shot",
@@ -5970,6 +5958,49 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "Hindi",
     videoType: "concept",
     coverage: "Focused lesson; supplement with two-statement, three-statement and quantitative data-sufficiency formats.",  }
+,
+  {
+    id: "R5LyRD-nIZs",
+    title: "NABARD ARD June 2026 Current Affairs",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Anuj Jindal",
+    duration: "Monthly current-affairs session",
+    description: "June 2026 agriculture and rural development current affairs, schemes, fisheries, exports and NABARD-related updates.",
+    sourceUrl: "https://www.youtube.com/watch?v=R5LyRD-nIZs",
+    tags: ["NABARD Grade A","ARD","Current Affairs","June 2026"],
+    topicKeywords: ["rural and agricultural current affairs","agriculture current affairs","rural credit","government schemes","agriculture schemes","fisheries","rural development"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Month-specific June 2026 update. It is not a full-year current-affairs course; combine with other months and verify figures against official releases.",
+  },
+  {
+    id: "X1gb5dZrUko",
+    title: "Important Government Schemes for NABARD Grade A 2026",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "EduTap",
+    duration: "Focused current-affairs revision",
+    description: "Revision session on important government schemes relevant to NABARD Grade A 2026, including agriculture and rural-development initiatives.",
+    sourceUrl: "https://www.youtube.com/watch?v=X1gb5dZrUko",
+    tags: ["NABARD Grade A","Government Schemes","Current Affairs"],
+    topicKeywords: ["rural and agricultural current affairs","rural and financial current affairs","government schemes","agricultural schemes","rural programmes"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Focused schemes revision. Use official scheme guidelines and the latest ministry updates for eligibility, outlays and implementation status.",
+  },
+  {
+    id: "spyecEuDJXY",
+    title: "Banking and Finance Current Affairs — July to October 2026",
+    examSlugs: ["sebi-grade-a","nabard-grade-a"],
+    publisher: "Adda247 Regulatory Bodies & SO",
+    duration: "Four-month current-affairs revision",
+    description: "Covers RBI circulars and monetary policy, SEBI notifications, PIB developments, financial-sector news, economic indicators and banking awareness from July to October 2026.",
+    sourceUrl: "https://www.youtube.com/watch?v=spyecEuDJXY",
+    tags: ["SEBI Grade A","NABARD Grade A","Banking","Finance","Current Affairs"],
+    topicKeywords: ["general and financial awareness","rural and financial current affairs","financial sector and markets","financial system and markets","recent developments in the financial sector","banking and finance current affairs","sebi updates","rbi updates"],
+    language: "English/Hindi",
+    videoType: "current-update",
+    coverage: "Four-month update for July–October 2026 only. It does not cover the entire current-affairs window; supplement with November–December updates and official RBI/SEBI releases.",
+  }
 ];
 
 
