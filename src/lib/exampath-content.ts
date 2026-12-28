@@ -5046,6 +5046,21 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Official introductory film on climate change and crop insurance. It is not a complete or current guide to PMFBY rules; use the latest official operational guidelines and FAQs."
   },
 
+  {
+    id: "89ju0Dl_3l8",
+    title: "How Futures Markets Work: Why Farmers Need Hedgers and Speculators",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Market to Market",
+    duration: "Focused futures-market lesson",
+    description: "Explains how producers and commercial firms use commodity futures to reduce price risk, including hedging, speculators, liquidity and price discovery.",
+    sourceUrl: "https://www.youtube.com/watch?v=89ju0Dl_3l8",
+    tags: ["NABARD Grade A", "ARD", "agricultural price risk", "commodity futures", "hedging"],
+    topicKeywords: ["agricultural risk management", "price volatility", "price risk", "futures and hedging", "commodity futures"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Useful conceptual introduction to futures, hedgers, speculators, liquidity and price discovery. The examples are not an Indian regulatory tutorial; supplement with Indian commodity-market rules, SEBI/NCDEX material, FPO access constraints and current policy."
+  },
+
 ];
 
 
