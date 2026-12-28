@@ -4367,6 +4367,177 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "One-shot revision and question practice. Pair with concept notes on ethical choices, prioritisation, resource allocation and administrative judgement."
   }
 
+
+  // Additional deep-dive sequences found during the syllabus gap audit.
+  {
+    id: "PLiTWLl37st6Wg7AG80-TGbWEYMg7_6uLD",
+    title: "SEBI Grade A — Management full lecture playlist",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Amanjyot",
+    duration: "Multi-video subject course",
+    description: "Dedicated SEBI Grade A Management classes covering leadership, communication, motivation and human-resource development.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLiTWLl37st6Wg7AG80-TGbWEYMg7_6uLD",
+    tags: ["SEBI Grade A", "Management", "HRD", "Leadership", "Paper 2"],
+    topicKeywords: ["management", "management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication", "organisational behaviour"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated subject playlist. Check all listed chapters against the notification, including planning, organising, staffing, directing, controlling, motivation theories, morale, incentives, communication and organisational behaviour."
+  },
+  {
+    id: "PLJBHjotgyAUqdCZ6gSWJdmUCNYdz4PgqX",
+    title: "SEBI Grade A — Management topic classes and MCQs",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Abhipedia",
+    duration: "Multi-video subject playlist",
+    description: "Management topic lectures and exam-oriented questions, including motivation and communication.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLJBHjotgyAUqdCZ6gSWJdmUCNYdz4PgqX",
+    tags: ["SEBI Grade A", "Management", "MCQ", "Paper 2"],
+    topicKeywords: ["management", "management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Supplementary topic classes and MCQs; use after the full Management concept sequence."
+  },
+  {
+    id: "PLUkh9m2BorqnDenjSLZ2DHIXrdxoN4Bn_",
+    title: "SEBI Grade A — Corporate Finance full course",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Aswath Damodaran · NYU Stern",
+    duration: "37-session course playlist",
+    description: "University-level corporate finance course covering core financial decisions, valuation and cost of capital.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLUkh9m2BorqnDenjSLZ2DHIXrdxoN4Bn_",
+    tags: ["SEBI Grade A", "Finance", "Corporate Finance", "Valuation"],
+    topicKeywords: ["finance", "corporate finance", "corporate finance and valuation", "capital budgeting", "cost of capital", "capital structure", "working capital", "valuation"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Detailed corporate-finance foundation. It is not a SEBI-specific course; supplement financial markets, regulators, public finance, inclusion, derivatives and India-specific syllabus points separately."
+  },
+  {
+    id: "PL5Eyazk6CS3aSjHp0Dh0TnljalAOlg1Z7",
+    title: "SEBI Grade A — Costing full topic playlist",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "EduTap · Regulatory Bodies Examinations",
+    duration: "Multi-video subject playlist",
+    description: "SEBI-focused Costing lectures, syllabus and revision classes.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL5Eyazk6CS3aSjHp0Dh0TnljalAOlg1Z7",
+    tags: ["SEBI Grade A", "Costing", "Cost Accounting", "Paper 2"],
+    topicKeywords: ["costing", "cost accounting", "cost and management accounting", "cost accounting and decision tools", "standard costing", "marginal costing", "budgets", "budgetary control"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated SEBI Costing sequence. Verify methods of costing, standard/marginal costing, budgets and budgetary control; add separate lessons for lean systems, JIT, Kaizen, 5S, TPM, Six Sigma and BPR if not present in the playlist."
+  },
+  {
+    id: "PLM8FLds3m9Jmr061NeTG0vsSnJiwNQ86T",
+    title: "SEBI Grade A — Commerce & Accountancy topic lectures",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "NPS Grade B and SEBI Grade A",
+    duration: "Multi-video topic playlist",
+    description: "Subject-specific Commerce and Accountancy classes including financial statement analysis and cash-flow topics.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLM8FLds3m9Jmr061NeTG0vsSnJiwNQ86T",
+    tags: ["SEBI Grade A", "Commerce", "Accountancy", "Financial Statements"],
+    topicKeywords: ["commerce and accountancy", "accounting and financial statements", "accounting standards and reporting", "cash flow", "fund flow", "ratio analysis", "corporate accounting", "share capital transactions"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Topic-wise supplementary sequence. Cross-check all accounting standards, company accounts, share transactions and cash/fund-flow coverage against the complete notification."
+  },
+  {
+    id: "PLwW4X2V1pV_2aaObCahSB6vbDQLA_DFdM",
+    title: "NABARD Grade A — Rural banking and financial institutions",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Agriculture RS Rajput",
+    duration: "Multi-video ESI and ARD playlist",
+    description: "NABARD-oriented rural banking and financial-institution lectures, including rural credit and institutional finance.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLwW4X2V1pV_2aaObCahSB6vbDQLA_DFdM",
+    tags: ["NABARD Grade A", "ESI", "ARD", "Rural Credit", "Financial Inclusion"],
+    topicKeywords: ["rural financial inclusion", "agricultural credit", "rural institutions", "rural banking", "financial inclusion", "cooperative credit", "pacs", "nabard refinance", "kisan credit card", "rrbs", "self help groups"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated rural banking and financial-institutions teaching sequence. Pair with updated NABARD/RBI rules, current schemes and official data."
+  },
+  {
+    id: "PLQJqjSXvpcl2h9B8puzYMgWX3PRYc2sO7",
+    title: "NABARD Grade A — ARD chapter-wise full class series",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "WishWise Classes",
+    duration: "Multi-video chapter course",
+    description: "Chapter-wise Agriculture and Rural Development series with classes on ecology, climate change and forestry alongside core ARD topics.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLQJqjSXvpcl2h9B8puzYMgWX3PRYc2sO7",
+    tags: ["NABARD Grade A", "ARD", "Forestry", "Ecology", "Climate Change"],
+    topicKeywords: ["agriculture and rural development", "ecology and climate change", "forestry and forest management", "forestry and natural resources", "soil and water conservation", "agronomy and crop production", "animal husbandry and livestock", "fisheries and aquaculture", "plantation and horticulture", "agricultural extension"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Chapter-wise ARD teaching sequence. Verify each chapter and subtopic against the current syllabus; use the separate full-syllabus ARD playlist as the primary course index."
+  },
+  {
+    id: "YRhHY876In4",
+    title: "NABARD Grade A — Forestry, Ecology and Climate Change",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Grade A 2026 Complete ARD Free Classes",
+    duration: "Long-form topic lecture",
+    description: "Dedicated ARD class on forestry, ecology and climate change.",
+    sourceUrl: "https://www.youtube.com/watch?v=YRhHY876In4",
+    tags: ["NABARD Grade A", "ARD", "Forestry", "Ecology", "Climate Change"],
+    topicKeywords: ["ecology and climate change", "forestry and forest management", "forestry and natural resources", "agroforestry", "biodiversity", "climate change"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Topic-specific class. Supplement forest policy/legislation, silviculture, social forestry, joint forest management, IPCC/UNFCCC, climate finance and India commitments where not covered."
+  },
+  {
+    id: "Y4NxGiKW10M",
+    title: "NABARD Grade A — Forestry and natural resources class",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Grade A 2026 Complete ARD Free Classes",
+    duration: "Long-form topic lecture",
+    description: "ARD lesson focused on forestry and natural resources.",
+    sourceUrl: "https://www.youtube.com/watch?v=Y4NxGiKW10M",
+    tags: ["NABARD Grade A", "ARD", "Forestry", "Natural Resources"],
+    topicKeywords: ["forestry and forest management", "forestry and natural resources", "silviculture", "social forestry", "agroforestry", "natural resource conservation"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated forestry class. Pair with the syllabus checklist for forest economics, policy, legislation, biodiversity and joint forest management."
+  },
+  {
+    id: "GatjlYasnR0",
+    title: "NABARD Grade A — Agricultural Extension and Rural Development",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Grade A 2026 Complete ARD Free Classes",
+    duration: "Long-form topic lecture",
+    description: "ARD free-class lesson covering agricultural extension and rural development.",
+    sourceUrl: "https://www.youtube.com/watch?v=GatjlYasnR0",
+    tags: ["NABARD Grade A", "ARD", "Agricultural Extension", "Rural Development"],
+    topicKeywords: ["agricultural extension", "agricultural extension and technology", "rural development", "panchayati raj", "rural programmes", "kvks", "extension methods"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Topic-specific extension and rural-development class. Check KVK functions, extension methods/evaluation, Panchayati Raj, MGNREGA, NRLM and rural programmes individually."
+  },
+  {
+    id: "0rcMIcVpdSc",
+    title: "NABARD Grade A — Complete ARD preparation overview and course",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "YouTube ARD course",
+    duration: "Long-form course overview",
+    description: "Recently published free ARD preparation course introduction. Use it to navigate the full chapter sequence.",
+    sourceUrl: "https://www.youtube.com/watch?v=0rcMIcVpdSc",
+    tags: ["NABARD Grade A", "ARD", "Full Course", "Course Overview"],
+    topicKeywords: ["agriculture and rural development", "agronomy and crop production", "animal husbandry and livestock", "fisheries and aquaculture", "forestry and forest management", "irrigation and water resources", "soil and water conservation", "agricultural extension", "horticulture"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Course overview only; do not treat this single video as the complete ARD course. Follow its chapter links and verify every syllabus item."
+  },
+  {
+    id: "PLdY8bBoNgvOwN8BvZA34DT4W9ud-lNV3N",
+    title: "NABARD Grade A — Natural Resource Management and climate-smart agriculture",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Natural Resource Management lecture series",
+    duration: "Multi-video subject playlist",
+    description: "Topic-focused videos on natural-resource management, water-sensitive planning and climate-smart agriculture.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLdY8bBoNgvOwN8BvZA34DT4W9ud-lNV3N",
+    tags: ["NABARD Grade A", "ARD", "Natural Resource Management", "Climate Smart Agriculture"],
+    topicKeywords: ["soil and water conservation", "soil and water resources", "ecology and climate change", "climate-resilient and sustainable agriculture", "precision and sustainable farming", "watershed management", "natural resources"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Supplementary natural-resource series; it is not an exam-specific full ARD course. Use it for relevant concepts and cross-check the remaining syllabus."
+  }
+
 ];
 
 
