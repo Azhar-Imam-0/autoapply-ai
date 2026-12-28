@@ -9007,6 +9007,62 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Concept lesson on the regulation of banks and regulatory oversight."
   },
+  {
+    id: "0PcbFYqOe6U",
+    title: "Current Affairs for RBI Grade B 2026: Finance 360",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "RBI Grade B current-affairs lecture",
+    duration: "Current-affairs lesson",
+    description: "Current Affairs for RBI Grade B 2026: Finance 360",
+    sourceUrl: "https://www.youtube.com/watch?v=0PcbFYqOe6U",
+    tags: ["RBI Grade B", "Current affairs"],
+    topicKeywords: ["RBI","finance current affairs","banking regulation"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "RBI-focused finance-current-affairs explainer. Check the date of each circular and notification."
+  },
+  {
+    id: "QEMjPuem7Og",
+    title: "9–10 December 2026 Current Affairs for RBI Grade B",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Anuj Jindal",
+    duration: "Current-affairs lesson",
+    description: "9–10 December 2026 Current Affairs for RBI Grade B",
+    sourceUrl: "https://www.youtube.com/watch?v=QEMjPuem7Og",
+    tags: ["RBI Grade B", "Current affairs"],
+    topicKeywords: ["RBI","current affairs","banking developments"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Daily current-affairs session for RBI Grade B, including banking and government developments."
+  },
+  {
+    id: "9lLHweCLoBU",
+    title: "RBI Grade B 2027: Economy and Finance Current Affairs",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Live Mint Analysis",
+    duration: "Current-affairs lesson",
+    description: "RBI Grade B 2027: Economy and Finance Current Affairs",
+    sourceUrl: "https://www.youtube.com/watch?v=9lLHweCLoBU",
+    tags: ["RBI Grade B", "Current affairs"],
+    topicKeywords: ["RBI","economy","finance current affairs"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Current-affairs analysis covering RBI policy and macroeconomic developments. Update figures as new data releases."
+  },
+  {
+    id: "VNXJXxhAzzo",
+    title: "RBI Grade B 2026: Economy and Finance — Live Mint Analysis",
+    examSlugs: ["rbi-grade-b"],
+    publisher: "Live Mint Analysis",
+    duration: "Current-affairs lesson",
+    description: "RBI Grade B 2026: Economy and Finance — Live Mint Analysis",
+    sourceUrl: "https://www.youtube.com/watch?v=VNXJXxhAzzo",
+    tags: ["RBI Grade B", "Current affairs"],
+    topicKeywords: ["RBI","economy","finance current affairs"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "RBI Grade B-oriented discussion of economic and financial developments."
+  },
 ];
 
 
