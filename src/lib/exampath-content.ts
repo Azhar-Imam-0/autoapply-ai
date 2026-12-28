@@ -4319,7 +4319,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "SEBI General Stream Economics class sequence covering core economics concepts.",
     sourceUrl: "https://www.youtube.com/playlist?list=PL4t_secZTPn4I4x3uWVTYsRK8_Xf2n3j-",
     tags: ["SEBI Grade A", "Economics", "General Stream", "Paper 2"],
-    topicKeywords: ["economics", "microeconomics", "macroeconomics", "demand and supply", "national income", "inflation", "business cycles"],
+    topicKeywords: ["microeconomics", "macroeconomics", "national income"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated Economics class playlist. Verify every micro/macro topic against the syllabus and supplement dated macroeconomic data and policy changes."
