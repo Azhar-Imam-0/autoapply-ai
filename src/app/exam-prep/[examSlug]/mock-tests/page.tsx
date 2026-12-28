@@ -8,9 +8,8 @@ type Q={id:string;section:string;question_order:number;question:string;options:s
 const SECTIONS=["general_awareness","english","quantitative_aptitude","reasoning"];
 const SECTION_MINUTES:Record<string,number>={general_awareness:25,english:25,quantitative_aptitude:25,reasoning:45};
 const LABELS:Record<string,string>={general_awareness:"General Awareness",english:"English Language",quantitative_aptitude:"Quantitative Aptitude",reasoning:"Reasoning"};
-export default function MockTestsPage({params}:{params:Promise<{examSlug:string}>}) {
- const [examSlug,setExamSlug]=useState("rbi-grade-b");
- useEffect(()=>{params.then(p=>setExamSlug(p.examSlug));},[params]);
+export default function MockTestsPage({params}:{params:{examSlug:string}}) {
+ const examSlug=params.examSlug;
  const supabase=useMemo(()=>createSupabaseBrowserClient(),[]);
  const [papers,setPapers]=useState<Paper[]>([]),[paper,setPaper]=useState<Paper|null>(null),[questions,setQuestions]=useState<Q[]>([]);
  const [answers,setAnswers]=useState<Record<string,number>>({}),[started,setStarted]=useState(false),[remaining,setRemaining]=useState(7200),[sectionRemaining,setSectionRemaining]=useState<Record<string,number>>({}),[activeSection,setActiveSection]=useState(SECTIONS[0]),[submitted,setSubmitted]=useState(false),[loading,setLoading]=useState(true);
