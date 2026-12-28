@@ -4646,7 +4646,10 @@ export function videosForExam(slug: string) {
 
 /** Returns only videos explicitly mapped to words in this syllabus entry. */
 export function videosForTopic(slug: string, topic: TopicVideoTarget) {
-  const topicText = [topic.subject, topic.topic, topic.subtopic]
+  // Match against the actual syllabus topic and its subtopic only.
+  // Including the parent subject caused broad subject-level videos (for example,
+  // a generic SEBI awareness clip) to appear on every child topic page.
+  const topicText = [topic.topic, topic.subtopic]
     .filter(Boolean)
     .join(" ")
     .toLowerCase()
