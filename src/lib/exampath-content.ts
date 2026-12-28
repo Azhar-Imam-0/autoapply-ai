@@ -5783,7 +5783,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     topicKeywords: ["animal husbandry and dairy development","animal husbandry and fisheries","animal husbandry and livestock","livestock","dairy","poultry"],
     language: "Hindi",
     videoType: "concept",
-    coverage: "Focused animal-husbandry lecture. Check the syllabus notes for breeds, feeds/fodders, nutrition, reproduction, disease prevention, veterinary services and dairy economics.",  }
+    coverage: "Focused animal-husbandry lecture. Check the syllabus notes for breeds, feeds/fodders, nutrition, reproduction, disease prevention, veterinary services and dairy economics.",
+  },
   {
     id: "ncumCzmj9AU",
     title: "Syllogism — Basic Concepts and Rules",
