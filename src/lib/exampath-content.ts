@@ -9365,7 +9365,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     id: "KeE5iT3k6Ak",
     title: "Introductory Macroeconomics — Lecture 1",
     examSlugs: ["sebi-grade-a"],
-    topicIds: ["3d159702-fe27-455b-b7d4-3ef4d9dcc1fd","f74108bd-a770-4f4c-91ed-44e78610b583"],
+    topicIds: ["3d159702-fe27-455b-b7d4-3ef4d9dcc1fd","f74108bd-a770-4f4c-91ed-44e78610b583","bd2d2c79-dde3-4250-9317-6b60f42eeec2"],
     publisher: "Undergraduate economics lecture",
     duration: "Topic lesson",
     description: "Foundational introduction to macroeconomics and aggregate economic performance.",
@@ -9560,7 +9560,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     id: "CEMH2GG3jt0",
     title: "Microeconomics — Understanding the Basics of Economic Behaviour",
     examSlugs: ["sebi-grade-a"],
-    topicIds: ["38a5774f-9448-4f4e-9050-888a9eb04f38","f74108bd-a770-4f4c-91ed-44e78610b583"],
+    topicIds: ["38a5774f-9448-4f4e-9050-888a9eb04f38","f74108bd-a770-4f4c-91ed-44e78610b583","bd2d2c79-dde3-4250-9317-6b60f42eeec2"],
     publisher: "Economics education lecture",
     duration: "Topic lesson",
     description: "A focused microeconomics overview covering demand, supply, elasticity, opportunity cost and consumer behaviour.",
@@ -9679,8 +9679,8 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "bvNMsCnPR00",
     title: "NABARD Grade A Phase I — English Cloze Test",
-    examSlugs: ["nabard-grade-a"],
-    topicIds: ["86a752e5-4647-4133-b841-2dc9a67d3bf1"],
+    examSlugs: ["nabard-grade-a", "sebi-grade-a"],
+    topicIds: ["86a752e5-4647-4133-b841-2dc9a67d3bf1","4c5fb8ae-9a1a-9d4e-4724-b3c13c313092"],
     publisher: "EduTap",
     duration: "Topic lesson",
     description: "An exam-oriented cloze-test lesson for NABARD Grade A Phase I English.",
@@ -9736,6 +9736,22 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Number-series practice; supplement with arithmetic, DI, percentages, ratio, averages, time-work and data sufficiency."
   },
+  {
+    id: "4QO2o2I6ssQ",
+    title: "Para Jumbles, Cloze Tests and Reading Comprehension",
+    examSlugs: ["nabard-grade-a", "sebi-grade-a"],
+    topicIds: ["86a752e5-4647-4133-b841-2dc9a67d3bf1", "4c5fb8ae-9a1a-9d4e-4724-b3c13c313092"],
+    publisher: "English exam preparation educator",
+    duration: "Topic lesson",
+    description: "A focused English lesson covering para jumbles, cloze tests and reading comprehension for competitive examinations.",
+    sourceUrl: "https://www.youtube.com/watch?v=4QO2o2I6ssQ",
+    tags: ["SEBI Grade A", "NABARD Grade A", "English Language"],
+    topicKeywords: ["para jumbles", "cloze tests", "reading comprehension", "english language"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "Objective-English practice covering cloze, para jumbles and comprehension. Supplement with grammar, error spotting, fillers and vocabulary."
+  },
+
 ];
 
 
