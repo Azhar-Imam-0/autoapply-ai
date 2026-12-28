@@ -4191,7 +4191,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured ESI course sequence, including introduction to the syllabus, Indian economy and economic/social issues.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLHV4yNWrOkojqUmaRxC5KArbH_1ms8QM2",
     tags: ["NABARD Grade A", "ESI", "Economic and Social Issues", "course"],
-    topicKeywords: [ "economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion", "rural economy and livelihoods", "rural economy", "rural backwardness", "rural workforce", "occupational structure", "rural labour", "handloom", "rural development programmes", "panchayati raj", "mgnrega", "nrlm", "social structure", "demographic trends", "urbanisation", "migration"],
+    topicKeywords: [ "economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion", "rural economy and livelihoods", "rural economy", "rural backwardness", "rural workforce", "occupational structure", "rural labour", "handloom", "rural development programmes", "panchayati raj", "mgnrega", "nrlm", "social structure", "demographic trends", "urbanisation", "migration", "population growth", "population policy", "poverty measurement", "poverty alleviation programmes", "employment generation", "industrial policy", "labour policy", "globalisation", "privatisation", "economic reforms", "rural and urban poverty", "social movements", "positive discrimination", "human development index", "health infrastructure", "education policy"],
     language: "English",
     videoType: "concept",
     coverage: "Static ESI course playlist. Supplement with current Budget, Economic Survey, government schemes, reports, indices and current affairs for the exam year."
@@ -4291,7 +4291,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Section-wise Companies Act, 2013 lecture sequence identified for SEBI Grade A preparation.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLE9WfizlEQXLap59tChZnMi47rgL9fMx0",
     tags: ["SEBI Grade A", "Companies Act 2013", "company law", "section wise"],
-    topicKeywords: ["companies act", "companies act 2013", "company law", "corporate governance"],
+    topicKeywords: [ "companies act", "companies act 2013", "company law", "corporate governance", "prospectus", "allotment of securities", "share capital and debentures", "dividend", "audit and auditors", "appointment of directors", "board meetings", "meetings of board and its powers", "nclt", "nclat"],
     language: "English",
     videoType: "concept",
     coverage: "Section-wise lecture sequence. Confirm coverage of the exact SEBI-notified chapters—prospectus/allotment, share capital/debentures, dividend, audit, directors, board meetings and NCLT/NCLAT—and use current bare-act amendments."
@@ -4364,7 +4364,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Dedicated SEBI Grade A Management classes covering leadership, communication, motivation and human-resource development.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLiTWLl37st6Wg7AG80-TGbWEYMg7_6uLD",
     tags: ["SEBI Grade A", "Management", "HRD", "Leadership", "Paper 2"],
-    topicKeywords: ["management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication", "organisational behaviour"],
+    topicKeywords: [ "management principles", "management and leadership", "human resource development", "human resource and organisational behaviour", "motivation", "communication", "organisational behaviour", "nature and scope of management", "management processes", "planning", "organising", "staffing", "directing", "controlling", "managerial roles", "leadership styles", "leadership theories", "recruitment", "training", "performance appraisal", "motivation theories", "morale", "incentives", "organisational culture"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated subject playlist. Check all listed chapters against the notification, including planning, organising, staffing, directing, controlling, motivation theories, morale, incentives, communication and organisational behaviour."
@@ -4392,7 +4392,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "University-level corporate finance course covering core financial decisions, valuation and cost of capital.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLUkh9m2BorqnDenjSLZ2DHIXrdxoN4Bn_",
     tags: ["SEBI Grade A", "Finance", "Corporate Finance", "Valuation"],
-    topicKeywords: ["finance", "corporate finance", "corporate finance and valuation", "capital budgeting", "cost of capital", "capital structure", "working capital", "valuation"],
+    topicKeywords: [ "finance", "corporate finance", "corporate finance and valuation", "capital budgeting", "cost of capital", "capital structure", "working capital", "valuation", "time value of money", "risk and return", "working capital management", "financial leverage"],
     language: "English",
     videoType: "concept",
     coverage: "Detailed corporate-finance foundation. It is not a SEBI-specific course; supplement financial markets, regulators, public finance, inclusion, derivatives and India-specific syllabus points separately."
@@ -4420,7 +4420,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Subject-specific Commerce and Accountancy classes including financial statement analysis and cash-flow topics.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLM8FLds3m9Jmr061NeTG0vsSnJiwNQ86T",
     tags: ["SEBI Grade A", "Commerce", "Accountancy", "Financial Statements"],
-    topicKeywords: ["commerce and accountancy", "accounting and financial statements", "accounting standards and reporting", "cash flow", "fund flow", "ratio analysis", "corporate accounting", "share capital transactions"],
+    topicKeywords: [ "commerce and accountancy", "accounting and financial statements", "accounting standards and reporting", "cash flow", "fund flow", "ratio analysis", "corporate accounting", "share capital transactions", "accounting as a financial information system", "accounting principles and concepts", "balance sheet", "statement of profit and loss", "company final accounts", "cash flow statements", "fund flow statements", "liquidity ratios", "solvency ratios", "activity ratios", "profitability ratios", "bonus shares", "rights shares", "employee stock options", "buy-back of securities"],
     language: "English",
     videoType: "concept",
     coverage: "Topic-wise supplementary sequence. Cross-check all accounting standards, company accounts, share transactions and cash/fund-flow coverage against the complete notification."
@@ -4434,7 +4434,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "NABARD-oriented rural banking and financial-institution lectures, including rural credit and institutional finance.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLwW4X2V1pV_2aaObCahSB6vbDQLA_DFdM",
     tags: ["NABARD Grade A", "ESI", "ARD", "Rural Credit", "Financial Inclusion"],
-    topicKeywords: ["rural financial inclusion", "agricultural credit", "rural institutions", "rural banking", "financial inclusion", "cooperative credit", "pacs", "nabard refinance", "kisan credit card", "rrbs", "self help groups"],
+    topicKeywords: [ "rural financial inclusion", "agricultural credit", "rural institutions", "rural banking", "financial inclusion", "cooperative credit", "pacs", "nabard refinance", "kisan credit card", "rrbs", "self help groups", "crop loans", "kcc", "regional rural banks", "primary agricultural credit societies", "cooperative credit structure", "fpo finance", "farmer producer organisations", "joint liability groups", "jlgs", "shgs", "microfinance", "financial literacy", "last mile delivery", "institutional rural credit", "non institutional rural credit"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated rural banking and financial-institutions teaching sequence. Pair with updated NABARD/RBI rules, current schemes and official data."
