@@ -4434,7 +4434,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "NABARD-oriented rural banking and financial-institution lectures, including rural credit and institutional finance.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLwW4X2V1pV_2aaObCahSB6vbDQLA_DFdM",
     tags: ["NABARD Grade A", "ESI", "ARD", "Rural Credit", "Financial Inclusion"],
-    topicKeywords: [ "rural financial inclusion", "agricultural credit", "rural institutions", "rural banking", "financial inclusion", "cooperative credit", "pacs", "nabard refinance", "kisan credit card", "rrbs", "self help groups", "crop loans", "kcc", "regional rural banks", "primary agricultural credit societies", "cooperative credit structure", "fpo finance", "farmer producer organisations", "joint liability groups", "jlgs", "shgs", "microfinance", "financial literacy", "last mile delivery", "institutional rural credit", "non institutional rural credit", "agricultural finance", "banking and financial-sector reforms", "imf", "world bank", "cooperatives", "fpos", "rural development institutions"],
+    topicKeywords: [ "agricultural credit and rural institutions", "agricultural finance and rural credit", "rural financial inclusion", "agricultural credit", "rural institutions", "rural banking", "financial inclusion", "cooperative credit", "pacs", "nabard refinance", "kisan credit card", "rrbs", "self help groups", "crop loans", "kcc", "regional rural banks", "primary agricultural credit societies", "cooperative credit structure", "fpo finance", "farmer producer organisations", "joint liability groups", "jlgs", "shgs", "microfinance", "financial literacy", "last mile delivery", "institutional rural credit", "non institutional rural credit", "agricultural finance", "banking and financial-sector reforms", "imf", "world bank", "cooperatives", "fpos", "rural development institutions"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated rural banking and financial-institutions teaching sequence. Pair with updated NABARD/RBI rules, current schemes and official data."
@@ -7228,6 +7228,35 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Focused commodity-market lesson. Supplement with futures, options, hedging, exchange mechanisms, contract specifications and current regulations. Embed status not individually confirmed."
   },
   {
+    id: "hYusrBuKV70",
+    title: "Farm Loans Available at 4% — NABARD Explains How Farmers Can Access Cheaper Credit",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Business Today",
+    duration: "News explainer",
+    description: "A recent explainer on NABARD's role in improving access to lower-cost agricultural credit and support for smaller lending institutions.",
+    sourceUrl: "https://www.youtube.com/watch?v=hYusrBuKV70",
+    tags: ["NABARD Grade A", "Agricultural Credit", "Rural Finance", "Farm Loans"],
+    topicKeywords: ["agricultural credit and rural institutions", "agricultural finance and rural credit", "agricultural credit", "farm loans", "rural credit", "nabard refinance"],
+    language: "English",
+    videoType: "current-update",
+    coverage: "Current-affairs example of agricultural-credit access. This is not a complete theory lesson on PACS, RRBs, KCC, cooperative credit or NABARD refinance; verify the 4% claim and scheme conditions against current official guidelines."
+  },
+  {
+    id: "o1Uju5rBtrw",
+    title: "Investing Demystified — Intermediaries: Clearing, Settlement and Depositories",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "National Stock Exchange of India (NSE)",
+    duration: "4:22",
+    description: "NSE's investor-education lesson explaining order execution, clearing and settlement, depositories, depository participants and the role of banks in the settlement cycle.",
+    sourceUrl: "https://www.youtube.com/watch?v=o1Uju5rBtrw",
+    tags: ["SEBI Grade A", "Securities Market", "Intermediaries", "Clearing", "Settlement", "Depositories"],
+    topicKeywords: ["primary and secondary markets", "market intermediaries", "clearing and settlement", "depositories", "depository participants", "trade settlement", "stock brokers"],
+    language: "English",
+    videoType: "concept",
+    publishedAt: "2025-12-22",
+    coverage: "Official NSE explainer focused on the post-trade market infrastructure. Pair with separate lessons on IPO/book building, merchant bankers, custodians, investment advisers and current SEBI regulations."
+  },
+  {
     id: "WuP4N-vivs8",
     title: "Previous Year Questions on Securities Market — SEBI Grade A",
     examSlugs: ["sebi-grade-a"],
@@ -7299,8 +7328,10 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     "exam-practice": 3,
   };
 
-  return OFFICIAL_VIDEOS.filter((video) =>
+  const broadCoursePattern = /complete ard free classes|agriculture & rural development classes|full syllabus playlist|complete ard preparation|a to z exam preparation|full-topic classes/i;
+  const matched = OFFICIAL_VIDEOS.filter((video) =>
     video.examSlugs.includes(slug) &&
+    !broadCoursePattern.test(video.title) &&
     video.topicKeywords.some((keyword) => {
       const normalizedKeyword = keyword.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
       return normalizedKeyword.length > 0 && paddedTopicText.includes(` ${normalizedKeyword} `);
@@ -7309,4 +7340,15 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     (typePriority[a.videoType || "foundation"] ?? 1) -
     (typePriority[b.videoType || "foundation"] ?? 1)
   );
+
+  // Keep one entry per video ID and suppress duplicate titles from alternate records.
+  const seenIds = new Set<string>();
+  const seenTitles = new Set<string>();
+  return matched.filter((video) => {
+    const titleKey = video.title.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    if (seenIds.has(video.id) || seenTitles.has(titleKey)) return false;
+    seenIds.add(video.id);
+    seenTitles.add(titleKey);
+    return true;
+  });
 }
