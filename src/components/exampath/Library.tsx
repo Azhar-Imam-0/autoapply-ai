@@ -94,11 +94,13 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       if (syllabus.error || lessons.error || phaseRows.error) setLoadError("Some library counts could not be loaded. You can still open the folders.");
       setSyllabusCount(syllabus.count ?? 0);
       setLessonCount(lessons.count ?? 0);
-      const rows = phaseRows.data || [];
-      setPhaseCounts({
-        "phase-1": rows.filter((row) => syllabusPhase(row) === "phase-1").length,
-        "phase-2": rows.filter((row) => syllabusPhase(row) === "phase-2").length,
-      });
+      if (!phaseRows.error) {
+        const rows = phaseRows.data || [];
+        setPhaseCounts({
+          "phase-1": rows.filter((row) => syllabusPhase(row) === "phase-1").length,
+          "phase-2": rows.filter((row) => syllabusPhase(row) === "phase-2").length,
+        });
+      }
     });
     return () => { alive = false; };
   }, [supabase, exam]);
