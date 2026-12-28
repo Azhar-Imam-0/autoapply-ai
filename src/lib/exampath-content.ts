@@ -5070,7 +5070,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Animal husbandry statistics and indicators for NABARD ARD preparation.",
     sourceUrl: "https://www.youtube.com/watch?v=96GfDAMjIUk",
     tags: ["NABARD Grade A", "topic-matched video"],
-    topicKeywords: ["animal husbandry and fisheries","livestock","dairy","poultry","fisheries."],
+    topicKeywords: [ "animal husbandry and fisheries", "livestock", "dairy", "poultry", "fisheries."],
     language: "English",
     videoType: "current-update",
     coverage: "Dated 2025 statistics session. Verify all figures against the latest Department of Animal Husbandry and Dairying and fisheries reports."
@@ -5756,7 +5756,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Topic-specific lesson on post-harvest management of horticultural crops.",
     sourceUrl: "https://www.youtube.com/watch?v=uDFE0DGUpao",
     tags: ["NABARD Grade A","ARD","Horticulture"],
-    topicKeywords: ["horticulture and plantation crops","plantation and horticulture","post harvest management","post-harvest management","value chains"],
+    topicKeywords: [ "horticulture and plantation crops", "plantation and horticulture", "post harvest management", "post-harvest management", "horticulture value chains"],
     language: "English",
     videoType: "concept",
     coverage: "Focused post-harvest lesson. It does not replace production technology for fruits, vegetables, spices, plantation crops or protected cultivation.",  },
