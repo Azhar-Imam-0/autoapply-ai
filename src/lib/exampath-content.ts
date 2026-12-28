@@ -9694,7 +9694,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "VNgMZkdzoxk",
     title: "Reasoning Lecture 1 — Syllogism for NABARD, SEBI and RBI",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["nabard-grade-a","sebi-grade-a","rbi-grade-b"],
     topicIds: ["3dc1408f-29e5-486a-8564-32e618085d7b","2784f78f-b8f0-ffd7-b1fe-43e533a08dda"],
     publisher: "EduTap",
     duration: "Topic lesson",
@@ -9709,7 +9709,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "V_ZtN78j3tI",
     title: "Reasoning Box-Based Puzzles for RBI, NABARD and SEBI Grade A",
-    examSlugs: ["sebi-grade-a"],
+    examSlugs: ["nabard-grade-a","sebi-grade-a","rbi-grade-b"],
     topicIds: ["3dc1408f-29e5-486a-8564-32e618085d7b","2784f78f-b8f0-ffd7-b1fe-43e533a08dda"],
     publisher: "RBI Grade B Officer",
     duration: "Topic lesson",
@@ -9724,7 +9724,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
   {
     id: "-hvbSeQ9V3s",
     title: "NABARD Grade A Quantitative Aptitude — Number Series Part 2",
-    examSlugs: ["nabard-grade-a"],
+    examSlugs: ["nabard-grade-a","sebi-grade-a"],
     topicIds: ["64d191cf-5640-4dcb-88b1-2b92fa19eebc","9f8bb84d-8950-99c7-4d51-7c249a92f5ad"],
     publisher: "Munesh Ma'am",
     duration: "Topic lesson",
