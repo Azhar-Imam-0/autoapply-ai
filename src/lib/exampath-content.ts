@@ -6874,8 +6874,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused recombinant-DNA lesson. Supplement with transgenic fish, molecular markers, genetic improvement and biosafety regulations.",
-  }
-
+  },
   {
     id: "BRdXMtlnl30",
     title: "Lean System, Kaizen and Just-in-Time — SEBI Costing Concepts",
