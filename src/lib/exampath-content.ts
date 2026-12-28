@@ -5378,7 +5378,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "A discussion of the SEBI Act, statutory powers, adjudication and settlement proceedings with former SEBI leadership and legal experts.",
     sourceUrl: "https://www.youtube.com/watch?v=BpP0tUdv3xA",
     tags: ["SEBI Grade A", "topic-matched video"],
-    topicKeywords: ["sebi: role, powers and functions","sebi act","regulatory powers","investor protection","market development."],
+    topicKeywords: ["sebi act", "regulatory powers", "investor protection", "market development"],
     language: "English",
     videoType: "concept",
     coverage: "Official parliamentary discussion and legal context. Read the current amended SEBI Act and regulations for precise statutory provisions."
