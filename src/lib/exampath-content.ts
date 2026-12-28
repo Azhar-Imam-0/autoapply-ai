@@ -4536,8 +4536,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Supplementary natural-resource series; it is not an exam-specific full ARD course. Use it for relevant concepts and cross-check the remaining syllabus."
-  }
-
+  },
   {
     id: "wPkIHDF5bvU",
     title: "SEBI Grade A — Descriptive English: Precis Writing",
