@@ -9807,8 +9807,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
         ` ${titleText} `.includes(` ${word} `)
       );
       return topicHasKeyword &&
-        titleText.includes(normalizedKeyword) &&
-        (keywordInTopicTitle || titleMatchesTopic || keywordTopicOverlap || isAcronym);
+        (titleText.includes(normalizedKeyword) || titleMatchesTopic || keywordTopicOverlap || isAcronym);
     }))
   ).sort((a, b) =>
     (typePriority[a.videoType || "foundation"] ?? 1) -
