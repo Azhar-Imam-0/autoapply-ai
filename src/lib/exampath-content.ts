@@ -7634,6 +7634,76 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "Overview of the Indian financial system. Supplement with individual lessons on regulators, money market, bond market, equity market and derivatives.",
     coverage: "foundation"
   },
+  {
+    id: "k8QGqfuuWo8",
+    title: "NABARD Grade A 2023 — Nature of Indian Economy",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD ESI educator",
+    duration: "Topic lesson",
+    description: "A focused ESI lesson on the nature, structural and institutional features of the Indian economy.",
+    sourceUrl: "https://www.youtube.com/watch?v=k8QGqfuuWo8",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["nature of indian economy","indian economy","structural features"],
+    language: "English",
+    videoType: "Topic lesson on the nature and structure of the Indian economy. Supplement with current macroeconomic data and recent policy reforms.",
+    coverage: "concept"
+  },
+  {
+    id: "FlIhUpdiuy0",
+    title: "NABARD Grade A 2023 — Opening Up the Indian Economy",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD ESI educator",
+    duration: "Topic lesson",
+    description: "A focused ESI lesson on economic underdevelopment, opening up the Indian economy and economic reforms.",
+    sourceUrl: "https://www.youtube.com/watch?v=FlIhUpdiuy0",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["opening up the indian economy","economic reforms","economic underdevelopment"],
+    language: "English",
+    videoType: "Historical and conceptual lesson on liberalisation and economic reforms; update with current policy and macroeconomic context.",
+    coverage: "concept"
+  },
+  {
+    id: "nKZL0s7o1Lc",
+    title: "Rural Economy Decoder — NABARD Grade A 2026",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Grade A educator",
+    duration: "Topic lesson",
+    description: "A current-affairs lesson series focused on rural-economy developments.",
+    sourceUrl: "https://www.youtube.com/watch?v=nKZL0s7o1Lc",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["rural economy","rural livelihoods","rural development"],
+    language: "English",
+    videoType: "Rural-economy current-affairs support; verify each programme and data point against official NABARD/government publications.",
+    coverage: "current-update"
+  },
+  {
+    id: "J0krO9IufX8",
+    title: "Chapter 1 — Introduction to Corporate Finance",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Corporate finance lecture",
+    duration: "Topic lesson",
+    description: "A foundational lecture introducing corporate finance and the core financial decisions of a firm.",
+    sourceUrl: "https://www.youtube.com/watch?v=J0krO9IufX8",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["corporate finance","financial decisions","capital budgeting"],
+    language: "English",
+    videoType: "Foundational corporate-finance lecture. Supplement with valuation, cost of capital, capital structure and working-capital management.",
+    coverage: "foundation"
+  },
+  {
+    id: "ppnjUicPHV0",
+    title: "What Is Capital Budgeting? Uses, Risks and Methods",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Corporate finance educator",
+    duration: "Topic lesson",
+    description: "A focused explanation of capital budgeting, investment appraisal and common methods.",
+    sourceUrl: "https://www.youtube.com/watch?v=ppnjUicPHV0",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["capital budgeting","investment appraisal","capital investment"],
+    language: "English",
+    videoType: "Concept lesson on capital-budgeting methods and investment appraisal; pair with numerical practice and cost-of-capital topics.",
+    coverage: "concept"
+  },
 ];
 
 
