@@ -4020,8 +4020,6 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Broad finance masterclass with timestamps for derivatives, PPP, NBFCs, Basel, risk, TVM, cash flow, fund flow, ratios and digital payments. Supplement with the latest SEBI/RBI regulations, tax and fiscal-policy topics, and the official syllabus."
   },
   {
-
-  {
     id: "4S7x5X4Q6pQ",
     title: "NABARD Grade A Phase II 2025 | Complete ESI in One Shot",
     examSlugs: ["nabard-grade-a"],
