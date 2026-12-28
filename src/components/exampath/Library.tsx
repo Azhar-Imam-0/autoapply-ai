@@ -157,7 +157,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
         <span className="ep-folder-icon"><ClipboardList size={23}/></span>
         <span className="ep-folder-copy"><b>Previous Year Papers & Solutions</b><small>Year-wise papers, answer keys and detailed explanations</small><em>2017–2026 archive · verification in progress</em></span><ChevronRight size={18}/>
       </Link>}
-      {<Link href={`/exam-prep/${examSlug}/mock-tests`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>Phase I Mock Tests</b><small>Full-length timed papers · 200 questions · 120 minutes</small><em>Published practice papers</em></span><ChevronRight size={18}/></Link>}
+      {<Link href={`/exam-prep/${examSlug}/mock-tests`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>{examSlug === "rbi-grade-b" ? "Phase I Mock Tests" : "Question-bank practice"}</b><small>{examSlug === "rbi-grade-b" ? "Full-length timed papers · 200 questions · 120 minutes" : "Timed practice from verified, exam-tagged questions"}</small><em>{examSlug === "rbi-grade-b" ? "Published practice papers" : "Open a timed practice set"}</em></span><ChevronRight size={18}/></Link>}
       <Link href={`/exam-prep/${examSlug}/videos`} className="ep-folder-card">
         <span className="ep-folder-icon"><Video size={23}/></span>
         <span className="ep-folder-copy"><b>Video library</b><small>Official and selected learning videos</small><em>{videosForExam(examSlug).length} videos available</em></span><ChevronRight size={18}/>
