@@ -7480,6 +7480,104 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Focused lesson on agro-climatic zones; supplement with crop-wise production practices and cropping systems."
   },
+  {
+    id: "jiGKXpTtFx4",
+    title: "Accounting for Share Capital for SEBI Grade A",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "SEBI Grade A educator",
+    duration: "Topic lesson",
+    description: "Focused accounting lesson on share capital, including bonus/right shares, ESOPs and buybacks.",
+    sourceUrl: "https://www.youtube.com/watch?v=jiGKXpTtFx4",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["share capital","bonus shares","right shares","esops","buyback"],
+    language: "English",
+    videoType: "Topic lesson on accounting for share capital and corporate actions. Check the current Companies Act and accounting treatment in the syllabus notes.",
+    coverage: ""
+  },
+  {
+    id: "V1sKWnQWMB0",
+    title: "SEBI Grade A 2020 Live Session #27: Derivatives",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "CGB Mentors",
+    duration: "Topic lesson",
+    description: "SEBI Grade A finance lecture focused on derivatives.",
+    sourceUrl: "https://www.youtube.com/watch?v=V1sKWnQWMB0",
+    tags: ["SEBI Grade A", "Topic-specific lesson"],
+    topicKeywords: ["derivatives","options","futures","forwards","swaps"],
+    language: "English",
+    videoType: "Focused derivatives lesson. Use current market regulations and separate practice for forwards, futures, options and swaps.",
+    coverage: ""
+  },
+  {
+    id: "1ogeJTg7we0",
+    title: "Growth and Development — ESI for NABARD and RBI",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Praveen Sir",
+    duration: "Topic lesson",
+    description: "ESI concept lesson on economic growth versus development and inclusive growth.",
+    sourceUrl: "https://www.youtube.com/watch?v=1ogeJTg7we0",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["economic development","economic growth","inclusive growth"],
+    language: "English",
+    videoType: "Concept lesson on growth, development and inclusive growth; supplement with structural change, reforms and current macroeconomic data.",
+    coverage: ""
+  },
+  {
+    id: "yTsxeX0qvRg",
+    title: "Economic Growth Versus Development — ESI Lecture 5",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Rittika Chawla",
+    duration: "Topic lesson",
+    description: "ESI concept lesson for RBI Grade B and NABARD Grade A on economic growth versus development.",
+    sourceUrl: "https://www.youtube.com/watch?v=yTsxeX0qvRg",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["economic growth","economic development","inclusive growth"],
+    language: "English",
+    videoType: "Focused ESI lesson on growth versus development; supplement with Indian-economy structure and current indicators.",
+    coverage: ""
+  },
+  {
+    id: "wGDcpLVxWHM",
+    title: "Cropping System Part 1 — NABARD Grade A ARD",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Exam Grade A",
+    duration: "Topic lesson",
+    description: "Topic-specific ARD lesson on cropping systems.",
+    sourceUrl: "https://www.youtube.com/watch?v=wGDcpLVxWHM",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["cropping systems","cropping system","crop production"],
+    language: "English",
+    videoType: "Part 1 lesson on cropping systems. Check the full sequence for types, intensity, rotations and regional examples.",
+    coverage: ""
+  },
+  {
+    id: "pOjOeGuFyv4",
+    title: "Farming System & Types of Farming Systems — NABARD ARD",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "NABARD Exam Grade A",
+    duration: "Topic lesson",
+    description: "Concept lesson explaining farming systems and their types for NABARD/AFO/ADO preparation.",
+    sourceUrl: "https://www.youtube.com/watch?v=pOjOeGuFyv4",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["farming systems","farming system","farm management"],
+    language: "English",
+    videoType: "Concept lesson on farming systems and types; supplement with farm planning, production factors and farm-management economics.",
+    coverage: ""
+  },
+  {
+    id: "0gHsk182BxE",
+    title: "Fisheries Sector — Why in News? — NABARD Grade A 2026",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Oliveboard",
+    duration: "Topic lesson",
+    description: "Current-affairs lesson on recent developments in the fisheries sector.",
+    sourceUrl: "https://www.youtube.com/watch?v=0gHsk182BxE",
+    tags: ["NABARD Grade A", "Topic-specific lesson"],
+    topicKeywords: ["fisheries sector","fisheries development","fisheries","rural livelihoods"],
+    language: "English",
+    videoType: "Current-affairs supplement on fisheries-sector developments; pair with static aquaculture, fish health and value-chain lessons.",
+    coverage: ""
+  },
 ];
 
 
@@ -7538,7 +7636,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     "exam-practice": 3,
   };
 
-  const broadCoursePattern = /\bplaylist\b|\bfree course\b|\bfull course\b|\bmasterclass\b|\bmarathon\b|\brevision series\b|\bexam preparation classes\b|\bfull topic classes\b|\bfull topic playlist\b/i;
+  const broadCoursePattern = /\bplaylist\b|\bfree course\b|\bfull course\b|\bmasterclass\b|\bmarathon\b|\brevision series\b|\bexam preparation classes\b|\bfull.?topic classes\b|\bfull.?topic playlist\b/i;
   const broadCourseIds = new Set([
     "qxhmDlTCbYM",
     "Nn3lJjCPu3w",
@@ -7546,7 +7644,7 @@ export function videosForTopic(slug: string, topic: TopicVideoTarget) {
     "0rcMIcVpdSc",
   ]);
   const genericSingleKeywords = new Set([
-    "security", "awareness", "finance", "financial", "market", "markets",
+    "security", "awareness", "ratio", "ratios", "ability", "class", "classes", "foundation", "basics", "topic", "finance", "financial", "market", "markets",
     "banking", "bank", "rural", "social", "economic", "economy",
     "agriculture", "development", "policy", "income", "credit",
     "general", "current affairs", "education", "institution", "institutions",
