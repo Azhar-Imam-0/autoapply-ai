@@ -4047,6 +4047,35 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "exam-practice",
     coverage: "Broad ESI revision session with topic timestamps. Update it with current official statistics, recent government programmes, reports, indices and policy changes before relying on it for the current examination."
   },
+
+  {
+    id: "H_MVWVr_tgU",
+    title: "Companies Act 2013 One Shot | SEBI Grade A",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "RPA Academy",
+    duration: "Long-form chapter-wise lecture",
+    description: "Covers the Companies Act chapters prescribed for the SEBI General Stream: prospectus and allotment, share capital and debentures, dividend, audit, directors, board powers and NCLT/NCLAT.",
+    sourceUrl: "https://www.youtube.com/watch?v=H_MVWVr_tgU",
+    tags: ["SEBI Grade A", "Companies Act 2013", "Corporate Governance", "Company Law"],
+    topicKeywords: ["companies act", "companies act 2013", "company law", "corporate governance", "prospectus", "share capital", "dividend", "audit", "directors", "board powers", "nclt"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Mapped to the notified Chapters III, IV, VIII, X, XI, XII and XXVII. Confirm amendments and current statutory text separately."
+  },
+  {
+    id: "9YqC4x5lJpo",
+    title: "Management One-Shot | SEBI, PFRDA and IFSCA",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "RPA Academy",
+    duration: "Long-form management lecture",
+    description: "Covers management processes, leadership, HRD, motivation, morale, incentives and communication with topic timestamps.",
+    sourceUrl: "https://www.youtube.com/watch?v=9YqC4x5lJpo",
+    tags: ["SEBI Grade A", "Management", "Leadership", "HRD", "Motivation", "Communication"],
+    topicKeywords: ["management", "management principles", "organisational behaviour", "human resource", "human resource development", "leadership", "motivation", "morale", "incentives", "communication"],
+    language: "English",
+    videoType: "foundation",
+    coverage: "Broad management course matching the SEBI General Stream syllabus areas. Supplement with practice on communication barriers, channels, manager roles and theory comparisons."
+  },
 ];
 
 
