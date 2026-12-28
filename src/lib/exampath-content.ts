@@ -4205,7 +4205,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured ESI course sequence, including introduction to the syllabus, Indian economy and economic/social issues.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLHV4yNWrOkojqUmaRxC5KArbH_1ms8QM2",
     tags: ["NABARD Grade A", "ESI", "Economic and Social Issues", "course"],
-    topicKeywords: ["economic and social issues", "indian economy", "economic issues", "social issues", "rural development", "poverty", "employment", "inflation"],
+    topicKeywords: ["economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion"],
     language: "English",
     videoType: "concept",
     coverage: "Static ESI course playlist. Supplement with current Budget, Economic Survey, government schemes, reports, indices and current affairs for the exam year."
@@ -4293,6 +4293,78 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "foundation",
     coverage: "Broad exam playlist, not independently verified as a complete course for each listed subject. Use dedicated subject resources and the syllabus checklist to identify gaps."
+  }
+
+
+  {
+    id: "PLE9WfizlEQXLap59tChZnMi47rgL9fMx0",
+    title: "SEBI Grade A — Companies Act 2013 section-wise lectures",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "YouTube section-wise lecture series",
+    duration: "Multi-video chapter playlist",
+    description: "Section-wise Companies Act, 2013 lecture sequence identified for SEBI Grade A preparation.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLE9WfizlEQXLap59tChZnMi47rgL9fMx0",
+    tags: ["SEBI Grade A", "Companies Act 2013", "company law", "section wise"],
+    topicKeywords: ["companies act", "companies act 2013", "company law", "corporate governance"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Section-wise lecture sequence. Confirm coverage of the exact SEBI-notified chapters—prospectus/allotment, share capital/debentures, dividend, audit, directors, board meetings and NCLT/NCLAT—and use current bare-act amendments."
+  },
+  {
+    id: "PL4t_secZTPn4I4x3uWVTYsRK8_Xf2n3j-",
+    title: "SEBI Grade A — Economics classes",
+    examSlugs: ["sebi-grade-a"],
+    publisher: "Amanjyot · YouTube playlist",
+    duration: "Multi-video topic playlist",
+    description: "SEBI General Stream Economics class sequence covering core economics concepts.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PL4t_secZTPn4I4x3uWVTYsRK8_Xf2n3j-",
+    tags: ["SEBI Grade A", "Economics", "General Stream", "Paper 2"],
+    topicKeywords: ["economics", "microeconomics", "macroeconomics", "demand and supply", "national income", "inflation", "business cycles"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Dedicated Economics class playlist. Verify every micro/macro topic against the syllabus and supplement dated macroeconomic data and policy changes."
+  },
+  {
+    id: "PLbNPrri7UH-s",
+    title: "NABARD Grade A — Computer Knowledge topic playlist",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Chapterss",
+    duration: "5-video playlist",
+    description: "Short topic playlist for Computer Knowledge, including fundamentals and exam-oriented question practice.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLbNPrri7UH-s",
+    tags: ["NABARD Grade A", "Computer Knowledge", "Phase 1"],
+    topicKeywords: ["computer knowledge", "computer fundamentals", "hardware", "software", "operating systems", "cybersecurity"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Five-video playlist is a compact starter, not full coverage of every computer syllabus item. Supplement networking, internet, office applications, databases and cybersecurity with additional lessons and practice."
+  },
+  {
+    id: "PLiTWLl37st6VpeNLjlsz1JDyed67gsryN",
+    title: "NABARD Grade A — Computer Knowledge full lecture playlist",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "Vivek Pandey · Regulatory Bodies & SO",
+    duration: "Long-form multi-video playlist",
+    description: "NABARD Grade A Computer Knowledge classes, with a longer lecture sequence.",
+    sourceUrl: "https://www.youtube.com/playlist?list=PLiTWLl37st6VpeNLjlsz1JDyed67gsryN",
+    tags: ["NABARD Grade A", "Computer Knowledge", "Phase 1"],
+    topicKeywords: ["computer knowledge", "computer fundamentals", "hardware", "software", "operating systems", "networks", "internet", "cybersecurity", "office applications"],
+    language: "English",
+    videoType: "concept",
+    coverage: "Long-form computer lecture playlist. Audit the actual chapter list against fundamentals, hardware/software, OS, networking, internet, security and office tools before marking the topic complete."
+  },
+  {
+    id: "KYsCPcER5I4",
+    title: "NABARD Grade A — Decision Making one-shot",
+    examSlugs: ["nabard-grade-a"],
+    publisher: "YouTube exam-practice lecture",
+    duration: "One-shot lecture",
+    description: "NABARD Grade A Phase 1 Decision Making session advertised as complete coverage for the qualifying section.",
+    sourceUrl: "https://www.youtube.com/watch?v=KYsCPcER5I4",
+    tags: ["NABARD Grade A", "Decision Making", "Phase 1", "exam practice"],
+    topicKeywords: ["decision making", "situational judgement", "prioritisation", "resource allocation", "ethical choices"],
+    language: "English",
+    videoType: "exam-practice",
+    coverage: "One-shot revision and question practice. Pair with concept notes on ethical choices, prioritisation, resource allocation and administrative judgement."
   }
 
 ];
