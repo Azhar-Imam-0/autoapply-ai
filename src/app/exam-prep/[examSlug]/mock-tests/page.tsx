@@ -1,0 +1,26 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useMemo, useState } from "react";
+import { createSupabaseBrowserClient } from "@/lib/supabase";
+
+type Paper={id:string;test_number:number;title:string;description:string;duration_minutes:number;total_questions:number;total_marks:number};
+type Q={id:string;section:string;question_order:number;question:string;options:string[];correct_option:number;explanation:string;negative_marks:number};
+const SECTIONS=["general_awareness","english","quantitative_aptitude","reasoning"];
+const LABELS:Record<string,string>={general_awareness:"General Awareness",english:"English Language",quantitative_aptitude:"Quantitative Aptitude",reasoning:"Reasoning"};
+export default function MockTestsPage({params}:{params:Promise<{examSlug:string}>}) {
+ const [examSlug,setExamSlug]=useState("rbi-grade-b");
+ useEffect(()=>{params.then(p=>setExamSlug(p.examSlug));},[params]);
+ const supabase=useMemo(()=>createSupabaseBrowserClient(),[]);
+ const [papers,setPapers]=useState<Paper[]>([]),[paper,setPaper]=useState<Paper|null>(null),[questions,setQuestions]=useState<Q[]>([]);
+ const [answers,setAnswers]=useState<Record<string,number>>({}),[started,setStarted]=useState(false),[remaining,setRemaining]=useState(7200),[submitted,setSubmitted]=useState(false),[loading,setLoading]=useState(true);
+ useEffect(()=>{if(!supabase||examSlug!=="rbi-grade-b"){setLoading(false);return;} supabase.from("rbi_gk_mock_tests").select("id,test_number,title,description,duration_minutes,total_questions,total_marks").eq("exam_code","RBI_GRADE_B").eq("phase","PHASE_I").eq("status","published").order("test_number").then(({data})=>{setPapers((data||[]) as Paper[]);setLoading(false);});},[supabase,examSlug]);
+ useEffect(()=>{if(!started||submitted)return;const t=setInterval(()=>setRemaining(v=>{if(v<=1){clearInterval(t);setSubmitted(true);return 0;}return v-1;}),1000);return()=>clearInterval(t);},[started,submitted]);
+ const loadPaper=async(p:Paper)=>{if(!supabase)return;setLoading(true);const {data}=await supabase.from("rbi_gk_mock_test_questions").select("id,section,question_order,question,options,correct_option,explanation,negative_marks").eq("mock_test_id",p.id).order("question_order");setPaper(p);setQuestions((data||[]) as Q[]);setAnswers({});setRemaining(p.duration_minutes*60);setStarted(false);setSubmitted(false);setLoading(false);};
+ const score=questions.reduce((s,q)=>s+(answers[q.id]===undefined?0:answers[q.id]===q.correct_option?1:-(q.negative_marks??0.25)),0);
+ const fmt=(v:number)=>`${String(Math.floor(v/3600)).padStart(2,"0")}:${String(Math.floor(v%3600/60)).padStart(2,"0")}:${String(v%60).padStart(2,"0")}`;
+ if(examSlug!=="rbi-grade-b")return <main className="ep-library"><h1>RBI Grade B mock tests</h1><Link href="/exam-prep">Back to exams</Link></main>;
+ return <main className="ep-library"><header className="ep-library-top"><Link href="/exam-prep/rbi-grade-b">← RBI Grade B</Link><b>Phase I Mock Tests</b></header>
+ {!paper?<><section className="ep-page-heading"><span className="ep-eyebrow">FULL-LENGTH PRACTICE</span><h1>RBI Grade B · Phase I</h1><p>200 questions · 200 marks · 120 minutes · ¼ negative marking. Section timings follow the official pattern.</p></section>{loading?<p>Loading papers…</p>:papers.length?<div className="ep-subject-list">{papers.map(p=><button key={p.id} className="ep-subject-row" onClick={()=>loadPaper(p)}><b>{p.title}</b><span>{p.total_questions} questions · {p.duration_minutes} min</span><span>Start paper →</span></button>)}</div>:<p>No published papers yet.</p>}</>:<><section className="ep-page-heading"><span className="ep-eyebrow">{paper.title}</span><h1>{submitted?"Test submitted":started?"Mock test in progress":"Ready to begin?"}</h1><p>200 questions · 200 marks · Wrong answer: −0.25 · Unanswered: 0</p><div style={{fontSize:28,fontWeight:800,position:"sticky",top:8,background:"white",padding:12,zIndex:5}}>Time remaining: {fmt(remaining)}</div>{!started&&!submitted&&<button className="ep-primary-link" onClick={()=>setStarted(true)}>Start 120-minute test</button>}{started&&!submitted&&<button className="ep-primary-link" onClick={()=>setSubmitted(true)}>Submit test</button>}{submitted&&<><h2>Score: {score.toFixed(2)} / 200</h2><p>Attempted {Object.keys(answers).length} of {questions.length} · Correct {questions.filter(q=>answers[q.id]===q.correct_option).length}</p><button className="ep-primary-link" onClick={()=>{setPaper(null);setStarted(false);}}>Back to mock papers</button></>}</section>
+ {SECTIONS.map(section=><section key={section} className="ep-material-card"><h2>{LABELS[section]}</h2>{questions.filter(q=>q.section===section).map(q=><article className="ep-question" key={q.id}><b>{q.question_order}. {q.question}</b><div className="ep-options">{(q.options||[]).map((op,i)=><label key={i}><input type="radio" disabled={!started||submitted} name={q.id} checked={answers[q.id]===i} onChange={()=>setAnswers(a=>({...a,[q.id]:i}))}/>{String.fromCharCode(65+i)}. {op}</label>)}</div>{submitted&&<p className="ep-answer-note">Correct answer: {String.fromCharCode(65+q.correct_option)}. {q.explanation}</p>}</article>)}</section>)}</>}
+ </main>;
+}
