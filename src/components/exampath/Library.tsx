@@ -91,7 +91,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       supabase.from("rbi_gk_syllabus_items").select("phase,paper").eq("exam_code", exam.code),
     ]).then(([syllabus, lessons, phaseRows]) => {
       if (!alive) return;
-      if (syllabus.error || lessons.error) setLoadError("Some library counts could not be loaded. You can still open the folders.");
+      if (syllabus.error || lessons.error || phaseRows.error) setLoadError("Some library counts could not be loaded. You can still open the folders.");
       setSyllabusCount(syllabus.count ?? 0);
       setLessonCount(lessons.count ?? 0);
       const rows = phaseRows.data || [];
@@ -124,6 +124,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
         </Link>
       </div>
     </section>}
+    {examSlug === "rbi-grade-b" && <div className="ep-section-title"><div><span className="ep-eyebrow">MORE RESOURCES</span><h2>Practice and shared resources</h2><p>Previous papers, mock tests and video lessons remain available here.</p></div></div>}
     <section className="ep-folder-grid" aria-label={examSlug === "rbi-grade-b" ? "Practice and shared resources" : "Study folders"}>
       {examSlug !== "rbi-grade-b" && <Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-folder-card">
         <span className="ep-folder-icon"><Folder size={23}/></span>
