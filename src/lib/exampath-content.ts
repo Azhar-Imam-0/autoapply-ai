@@ -89,7 +89,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "SEBI explains the importance of understanding financial products before investing.",
     sourceUrl: "https://investor.sebi.gov.in/",
     tags: ["sebi", "securities", "investment", "capital market", "bonds", "stocks", "finance"],
-    topicKeywords: ["investor awareness", "investor education", "investor protection", "securities market awareness"],
+    topicKeywords: [ "investor awareness", "investor education", "investor protection", "securities market awareness", "general and financial awareness", "financial sector awareness", "financial products"],
   },
   {
     id: "QTDVI99qLoo",
@@ -4193,7 +4193,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "Structured ESI course sequence, including introduction to the syllabus, Indian economy and economic/social issues.",
     sourceUrl: "https://www.youtube.com/playlist?list=PLHV4yNWrOkojqUmaRxC5KArbH_1ms8QM2",
     tags: ["NABARD Grade A", "ESI", "Economic and Social Issues", "course"],
-    topicKeywords: ["economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion"],
+    topicKeywords: [ "economic and social issues", "indian economy", "economic issues", "social issues", "poverty", "employment", "inflation", "financial inclusion", "rural economy and livelihoods", "rural economy", "rural backwardness", "rural workforce", "occupational structure", "rural labour", "handloom", "rural development programmes", "panchayati raj", "mgnrega", "nrlm", "social structure", "demographic trends", "urbanisation", "migration"],
     language: "English",
     videoType: "concept",
     coverage: "Static ESI course playlist. Supplement with current Budget, Economic Survey, government schemes, reports, indices and current affairs for the exam year."
