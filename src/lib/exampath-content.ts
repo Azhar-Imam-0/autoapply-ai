@@ -4603,12 +4603,13 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     id: "jQPJ5wi7db8",
     title: "Primary and Secondary Market for RBI Grade B and SEBI Grade A",
     examSlugs: ["sebi-grade-a", "rbi-grade-b"],
+    topicIds: ["5fa82f41-5362-4b46-b75f-ed2f01ac4c38"],
     publisher: "EPFO & Regulatory Bodies · Testbook",
     duration: "43 minutes",
     description: "A dedicated lecture on primary and secondary securities markets for regulatory-exam preparation.",
     sourceUrl: "https://www.youtube.com/watch?v=jQPJ5wi7db8",
     tags: ["SEBI Grade A", "primary market", "secondary market", "securities market"],
-    topicKeywords: ["primary and secondary markets", "ipo book building listing trading settlement", "primary market", "secondary market"],
+    topicKeywords: ["primary and secondary markets","ipo book building listing trading settlement","primary market","secondary market","primary markets","secondary markets","securities market"],
     language: "Hindi",
     videoType: "concept",
     coverage: "A focused 43-minute lecture on primary and secondary markets. Use the SEBI topic notes for finer distinctions, current issue rules, clearing and settlement updates."
@@ -4669,21 +4670,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "concept",
     coverage: "Focused SCORES 2.0 process explainer. Use current SEBI instructions for the latest complaint categories, timelines and escalation rules."
   },
-  {
-    id: "o1Uju5rBtrw",
-    title: "Investing Demystified — Intermediaries",
-    examSlugs: ["sebi-grade-a"],
-    topicIds: ["c28232bc-4809-4122-a96e-77aba2f0c872","5fa82f41-5362-4b46-b75f-ed2f01ac4c38"],
-    publisher: "NSE India",
-    duration: "Investor education video",
-    description: "Shows how brokers, exchanges, clearing and settlement systems, depositories and DPs fit together in an investor trade.",
-    sourceUrl: "https://www.youtube.com/watch?v=o1Uju5rBtrw",
-    tags: ["SEBI Grade A", "market intermediaries", "brokers", "depositories", "clearing", "settlement"],
-    topicKeywords: ["market intermediaries", "stock brokers", "depositories", "custodians", "investment advisers"],
-    language: "English",
-    videoType: "concept",
-    coverage: "Concise market-infrastructure explainer covering accounts, order execution, clearing/settlement and depositories/DPs. Supplement with full SEBI registration and role-specific rules for merchant bankers, custodians and investment advisers."
-  },
+
   {
     id: "PlEWl4nsnWQ",
     title: "Securities Markets — An Investor's Perspective | Level 1",
@@ -5766,33 +5753,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused post-harvest lesson. It does not replace production technology for fruits, vegetables, spices, plantation crops or protected cultivation.",  },
-  {
-    id: "PUJ67n3CdYQ",
-    title: "Composite Fish Culture — NABARD ARD",
-    examSlugs: ["nabard-grade-a"],
-    publisher: "EduTap",
-    duration: "Focused ARD lecture",
-    description: "Explains composite fish culture and its role in pond-based aquaculture.",
-    sourceUrl: "https://www.youtube.com/watch?v=PUJ67n3CdYQ",
-    tags: ["NABARD Grade A","ARD","Fisheries"],
-    topicKeywords: ["fisheries and allied activities","fisheries and aquaculture","composite fish culture","aquaculture"],
-    language: "English",
-    videoType: "concept",
-    coverage: "Focused composite-fish-culture lesson, not a complete fisheries course. Supplement with fish breeding, hatcheries, pond management, fish health and marine/brackish-water aquaculture.",  },
-  {
-    id: "hKO7qDyoQ5M",
-    title: "Animal Husbandry — NABARD ARD Lecture",
-    examSlugs: ["nabard-grade-a"],
-    publisher: "Aspirants 365",
-    duration: "Focused ARD lecture",
-    description: "Topic-specific animal husbandry lecture for NABARD ARD preparation.",
-    sourceUrl: "https://www.youtube.com/watch?v=hKO7qDyoQ5M",
-    tags: ["NABARD Grade A","ARD","Animal husbandry"],
-    topicKeywords: ["animal husbandry and dairy development","animal husbandry and fisheries","animal husbandry and livestock","livestock","dairy","poultry"],
-    language: "Hindi",
-    videoType: "concept",
-    coverage: "Focused animal-husbandry lecture. Check the syllabus notes for breeds, feeds/fodders, nutrition, reproduction, disease prevention, veterinary services and dairy economics.",
-  },
+
   {
     id: "ncumCzmj9AU",
     title: "Syllogism — Basic Concepts and Rules",
@@ -7022,7 +6983,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "NABARD-focused lesson on composite fish culture. YouTube confirmed the video is embeddable.",
     sourceUrl: "https://www.youtube.com/watch?v=PUJ67n3CdYQ",
     tags: ["NABARD Grade A", "ARD", "Fisheries", "Composite Fish Culture"],
-    topicKeywords: ["fisheries and aquaculture", "composite fish culture", "fisheries and allied activities"],
+    topicKeywords: ["fisheries and allied activities","fisheries and aquaculture","composite fish culture","aquaculture"],
     language: "English",
     videoType: "concept",
     coverage: "Dedicated composite fish culture lesson. Supplement with species compatibility, pond preparation, stocking density, feeding, production and constraints."
@@ -7140,20 +7101,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     coverage: "Exam-focused fisheries overview with a transgenic-fish chapter. Supplement with detailed biotechnology and biosafety notes. Embed status not individually confirmed."
   },
 
-  {
-    id: "jQPJ5wi7db8",
-    title: "Primary and Secondary Market — Finance for SEBI Grade A",
-    examSlugs: ["sebi-grade-a"],
-    publisher: "EPFO & Regulatory Bodies",
-    duration: "43:55",
-    description: "Exam-oriented explanation of primary and secondary markets for regulatory-body examinations.",
-    sourceUrl: "https://www.youtube.com/watch?v=jQPJ5wi7db8",
-    tags: ["SEBI Grade A", "Securities Market", "Primary Market", "Secondary Market"],
-    topicKeywords: ["primary market", "primary markets", "secondary market", "secondary markets", "securities market"],
-    language: "English",
-    videoType: "concept",
-    coverage: "Dedicated exam-oriented lesson on primary and secondary markets. Supplement with issue mechanisms, book building, IPO/FPO, rights issues, trading systems, market indices and current SEBI regulations. Embed status not individually confirmed."
-  },
+
   {
     id: "YfF5od45EvM",
     title: "SEBI Grade A — Securities Market: Bond Market",
@@ -7278,7 +7226,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "NSE's investor-education lesson explaining order execution, clearing and settlement, depositories, depository participants and the role of banks in the settlement cycle.",
     sourceUrl: "https://www.youtube.com/watch?v=o1Uju5rBtrw",
     tags: ["SEBI Grade A", "Securities Market", "Intermediaries", "Clearing", "Settlement", "Depositories"],
-    topicKeywords: ["primary and secondary markets", "market intermediaries", "clearing and settlement", "depositories", "depository participants", "trade settlement", "stock brokers"],
+    topicKeywords: ["market intermediaries","stock brokers","depositories","custodians","investment advisers","primary and secondary markets","clearing and settlement","depository participants","trade settlement"],
     language: "English",
     videoType: "concept",
     publishedAt: "2025-12-22",
