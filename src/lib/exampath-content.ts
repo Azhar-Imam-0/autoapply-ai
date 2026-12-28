@@ -7005,8 +7005,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "concept",
     coverage: "Focused fish-immunology lesson. Pair with the introductory fish-immunology lecture and disease-management resources.",
-  }
-
+  },
   {
     id: "PUJ67n3CdYQ",
     title: "Composite Fish Culture — NABARD Grade A ARD",
