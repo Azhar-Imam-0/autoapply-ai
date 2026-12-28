@@ -89,7 +89,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     description: "SEBI explains the importance of understanding financial products before investing.",
     sourceUrl: "https://investor.sebi.gov.in/",
     tags: ["sebi", "securities", "investment", "capital market", "bonds", "stocks", "finance"],
-    topicKeywords: ["investor awareness", "investment", "securities market", "capital market", "bonds", "stocks"],
+    topicKeywords: ["investor awareness", "investor education", "investor protection", "securities market awareness"],
   },
   {
     id: "QTDVI99qLoo",
