@@ -4365,7 +4365,7 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     language: "English",
     videoType: "exam-practice",
     coverage: "One-shot revision and question practice. Pair with concept notes on ethical choices, prioritisation, resource allocation and administrative judgement."
-  }
+  },
 
 
   // Additional deep-dive sequences found during the syllabus gap audit.
