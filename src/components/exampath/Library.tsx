@@ -169,10 +169,6 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
         <span className="ep-folder-icon"><Video size={23}/></span>
         <span className="ep-folder-copy"><b>Video library</b><small>Official and selected learning videos</small><em>{videosForExam(examSlug).length} videos available</em></span><ChevronRight size={18}/>
       </Link>
-      <a href={exam.officialUrl} target="_blank" rel="noreferrer" className="ep-folder-card">
-        <span className="ep-folder-icon"><FileText size={23}/></span>
-        <span className="ep-folder-copy"><b>Official notifications</b><small>Recruitment updates and original documents</small><em>Open official source</em></span><ExternalLink size={17}/>
-      </a>
    </section>
     <section className="ep-next-step"><div><span className="ep-eyebrow">RECOMMENDED START</span><h2>Start with the syllabus</h2><p>Open a subject, choose a topic, then study its notes, audio and related videos.</p></div><Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-primary-link">Browse syllabus <ChevronRight size={16}/></Link></section>
   </PageShell>;
