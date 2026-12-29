@@ -129,6 +129,36 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
     </section>}
     {activePage === "eligibility" && <section id="personal-eligibility" className="epn-section epn-eligible-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">PERSONAL ELIGIBILITY CHECK</span><h2>Exams You Are Eligible For</h2><p>Profile: DOB 12 January 1999 · OBC (Non-Creamy Layer) · B.F.Tech, Apparel Production & Fashion Management, NIFT Kolkata · 77%.</p></div><span className="epn-eligible-count">Age + education matched</span></div>
+      <section className="epn-open-apps" aria-labelledby="epn-open-apps-title">
+        <div className="epn-open-apps-heading"><div><span className="epn-kicker">ACTION REQUIRED · LIVE APPLICATION WINDOWS</span><h3 id="epn-open-apps-title">Applications open for you right now</h3><p>These are active forms checked on 29 December 2026. The eligibility notes use your recorded DOB, degree and marks. Read the conditions before submitting.</p></div><span className="epn-open-apps-count">3 open applications</span></div>
+        <div className="epn-open-apps-list">
+          <article className="epn-open-app-card">
+            <div className="epn-open-app-top"><span className="epn-open-app-status">OPEN · APPLY NOW</span><span className="epn-open-app-deadline">Closes 31 Dec 2026 · Fee by 30 Dec</span></div>
+            <h4>BPSC Assistant Education Development Officer (AEDO) · Advt. 16/2026</h4>
+            <p><b>935 vacancies</b> · Bihar Education Department · Pay Level 5</p>
+            <p className="epn-open-app-match"><b>Your match:</b> Eligible on age and education checks. Your B.F.Tech graduation meets the any-discipline graduate requirement; 77% is above any stated threshold (the notice requires graduation, without a minimum percentage). Your age is below the unreserved male upper limit, so no Bihar OBC relaxation is needed.</p>
+            <p className="epn-open-app-condition"><b>Important:</b> This is a Bihar state post. Do not claim Jharkhand OBC reservation in Bihar unless you independently meet Bihar's applicable category rules. Confirm Indian citizenship and the notification's age reference dates (minimum age 01.08.2026; maximum-age clause states 01.08.2025). Fee payment closes 30 December, one day before form submission.</p>
+            <div className="epn-open-app-actions"><a href="https://bpsconline.bihar.gov.in/candidate/login" target="_blank" rel="noreferrer">Apply online <ExternalLink size={13}/></a><a href="https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf" target="_blank" rel="noreferrer">Official notification <FileText size={13}/></a></div>
+          </article>
+          <article className="epn-open-app-card">
+            <div className="epn-open-app-top"><span className="epn-open-app-status">OPEN · APPLY NOW</span><span className="epn-open-app-deadline">Closes 11 Jan 2027</span></div>
+            <h4>NABARD Assistant Manager Grade A · RDBS General</h4>
+            <p><b>158 total vacancies across streams</b> · All India · Phase I: 1 Feb 2027</p>
+            <p className="epn-open-app-match"><b>Your match:</b> Strong match for RDBS General. The stream accepts a bachelor's degree in any subject with 60% marks; your B.F.Tech and 77% meet this academic threshold. The age band is 21–30 years as on 01.12.2026; your DOB (12.01.1999) is within it.</p>
+            <p className="epn-open-app-condition"><b>Important:</b> Apply specifically for RDBS General, not specialist streams. Confirm that NIFT Kolkata degree documentation satisfies NABARD's recognised-institution wording, Indian nationality and the OBC-NCL certificate conditions if claiming OBC benefits.</p>
+            <div className="epn-open-app-actions"><a href="https://ibpsreg.ibps.in/nabrdamdec26/" target="_blank" rel="noreferrer">Apply online <ExternalLink size={13}/></a><a href="https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf" target="_blank" rel="noreferrer">Official notification <FileText size={13}/></a></div>
+          </article>
+          <article className="epn-open-app-card">
+            <div className="epn-open-app-top"><span className="epn-open-app-status">OPEN · APPLY NOW</span><span className="epn-open-app-deadline">Closes 14 Jan 2027</span></div>
+            <h4>UIIC Assistant Recruitment 2026</h4>
+            <p><b>400 vacancies</b> · State/UT-wise recruitment · Tier I: 20 Feb 2027</p>
+            <p className="epn-open-app-match"><b>Your match:</b> Age and education match. Any recognised bachelor's degree is accepted and your DOB (12.01.1999) is within the 21–30 age band on 30.11.2026. OBC-NCL candidates get 3 years' upper-age relaxation, though you do not need it for the basic age test.</p>
+            <p className="epn-open-app-condition"><b>Important:</b> You must choose only one State/UT and read, write and speak its prescribed regional language. Delhi is a possible Hindi-language option (6 vacancies: 2 UR, 3 OBC, 1 EWS); OBC reservation requires valid Central OBC-NCL eligibility. Do not choose Karnataka unless you meet the Kannada language requirement. Confirm your selected state's vacancy and language before applying.</p>
+            <div className="epn-open-app-actions"><a href="https://uiic.co.in/" target="_blank" rel="noreferrer">Open UIIC recruitment / apply page <ExternalLink size={13}/></a><a href="https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf" target="_blank" rel="noreferrer">Official notification <FileText size={13}/></a></div>
+          </article>
+        </div>
+        <div className="epn-open-app-note"><b>Jharkhand:</b> I checked the current JPSC recruitment listings and latest application notices. I did not find a fresh generalist application window currently open for your B.F.Tech profile. The JPSC Combined Civil Services 2025 application window has closed; current listed items are later-stage recruitment activity or specialist posts. This section will show Jharkhand forms here when an active, relevant window is officially confirmed.</div>
+      </section>
       <div className="epn-eligible-grid">
         {[
           {name:"UPSC Civil Services Examination",rule:"Age and education match: OBC upper-age limit is 35 years for the 2026 cycle; recognised bachelor's degree in any discipline.",detail:"Your DOB and degree fit these checks. OBC candidates have up to 9 attempts. Nationality, Central OBC-NCL certificate, attempt history and the exact cut-off date must still be confirmed.",url:"https://upsc.gov.in/"},
