@@ -130,34 +130,42 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
     {activePage === "eligibility" && <section id="personal-eligibility" className="epn-section epn-eligible-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">PERSONAL ELIGIBILITY CHECK</span><h2>Exams You Are Eligible For</h2><p>Profile: DOB 12 January 1999 · OBC (Non-Creamy Layer) · B.F.Tech, Apparel Production & Fashion Management, NIFT Kolkata · 77%.</p></div><span className="epn-eligible-count">Age + education matched</span></div>
       <section className="epn-open-apps" aria-labelledby="epn-open-apps-title">
-        <div className="epn-open-apps-heading"><div><span className="epn-kicker">ACTION REQUIRED · LIVE APPLICATION WINDOWS</span><h3 id="epn-open-apps-title">Applications open for you right now</h3><p>These are active forms checked on 29 December 2026. The eligibility notes use your recorded DOB, degree and marks. Read the conditions before submitting.</p></div><span className="epn-open-apps-count">3 open applications</span></div>
+        <div className="epn-open-apps-heading">
+          <div>
+            <span className="epn-kicker">YOUR NEXT ACTIONS</span>
+            <h3 id="epn-open-apps-title">Applications open now</h3>
+            <p>Verified application windows that appear to match your age and education profile. Check each condition before paying the fee.</p>
+          </div>
+          <span className="epn-open-apps-count">3 applications</span>
+        </div>
         <div className="epn-open-apps-list">
           <article className="epn-open-app-card">
-            <div className="epn-open-app-top"><span className="epn-open-app-status">OPEN · APPLY NOW</span><span className="epn-open-app-deadline">Closes 31 Dec 2026 · Fee by 30 Dec</span></div>
-            <h4>BPSC Assistant Education Development Officer (AEDO) · Advt. 16/2026</h4>
-            <p><b>935 vacancies</b> · Bihar Education Department · Pay Level 5</p>
-            <p className="epn-open-app-match"><b>Your match:</b> Eligible on age and education checks. Your B.F.Tech graduation meets the any-discipline graduate requirement; 77% is above any stated threshold (the notice requires graduation, without a minimum percentage). Your age is below the unreserved male upper limit, so no Bihar OBC relaxation is needed.</p>
-            <p className="epn-open-app-condition"><b>Important:</b> This is a Bihar state post. Do not claim Jharkhand OBC reservation in Bihar unless you independently meet Bihar's applicable category rules. Confirm Indian citizenship and the notification's age reference dates (minimum age 01.08.2026; maximum-age clause states 01.08.2025). Fee payment closes 30 December, one day before form submission.</p>
-            <div className="epn-open-app-actions"><a href="https://bpsconline.bihar.gov.in/candidate/login" target="_blank" rel="noreferrer">Apply online <ExternalLink size={13}/></a><a href="https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf" target="_blank" rel="noreferrer">Official notification <FileText size={13}/></a></div>
+            <div className="epn-open-app-top"><span className="epn-open-app-status">APPLICATION OPEN</span><span className="epn-open-app-deadline">Deadline · 31 Dec 2026</span></div>
+            <div className="epn-open-app-title-row"><div><span className="epn-open-app-org">Bihar Public Service Commission</span><h4>Assistant Education Development Officer (AEDO)</h4><span className="epn-open-app-advt">Advertisement 16/2026</span></div><span className="epn-open-app-vacancies">935 <small>vacancies</small></span></div>
+            <div className="epn-open-app-facts"><span>Pay Level 5</span><span>Graduate in any discipline</span><span>Fee deadline · 30 Dec</span></div>
+            <div className="epn-open-app-match"><span className="epn-open-app-match-label">PROFILE MATCH</span><b>Age and graduation requirements appear to match.</b><p>Your B.F.Tech degree and 77% marks meet the stated graduation requirement. Your age is within the unreserved male upper-age limit.</p></div>
+            <details className="epn-open-app-details"><summary>Important conditions before applying</summary><p>This is a Bihar state recruitment. Do not claim Jharkhand OBC reservation unless you independently satisfy Bihar's category rules. Confirm Indian citizenship and the notification's age reference dates (minimum age 01.08.2026; maximum-age clause states 01.08.2025).</p></details>
+            <div className="epn-open-app-actions"><a className="epn-apply-primary" href="https://bpsconline.bihar.gov.in/candidate/login" target="_blank" rel="noreferrer">Apply online <ExternalLink size={14}/></a><a href="https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf" target="_blank" rel="noreferrer">Read notification <FileText size={14}/></a></div>
           </article>
           <article className="epn-open-app-card">
-            <div className="epn-open-app-top"><span className="epn-open-app-status">OPEN · APPLY NOW</span><span className="epn-open-app-deadline">Closes 11 Jan 2027</span></div>
-            <h4>NABARD Assistant Manager Grade A · RDBS General</h4>
-            <p><b>158 total vacancies across streams</b> · All India · Phase I: 1 Feb 2027</p>
-            <p className="epn-open-app-match"><b>Your match:</b> Strong match for RDBS General. The stream accepts a bachelor's degree in any subject with 60% marks; your B.F.Tech and 77% meet this academic threshold. The age band is 21–30 years as on 01.12.2026; your DOB (12.01.1999) is within it.</p>
-            <p className="epn-open-app-condition"><b>Important:</b> Apply specifically for RDBS General, not specialist streams. Confirm that NIFT Kolkata degree documentation satisfies NABARD's recognised-institution wording, Indian nationality and the OBC-NCL certificate conditions if claiming OBC benefits.</p>
-            <div className="epn-open-app-actions"><a href="https://ibpsreg.ibps.in/nabrdamdec26/" target="_blank" rel="noreferrer">Apply online <ExternalLink size={13}/></a><a href="https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf" target="_blank" rel="noreferrer">Official notification <FileText size={13}/></a></div>
+            <div className="epn-open-app-top"><span className="epn-open-app-status">APPLICATION OPEN</span><span className="epn-open-app-deadline">Deadline · 11 Jan 2027</span></div>
+            <div className="epn-open-app-title-row"><div><span className="epn-open-app-org">National Bank for Agriculture and Rural Development</span><h4>Assistant Manager · Grade A (RDBS General)</h4><span className="epn-open-app-advt">Recruitment 2026</span></div><span className="epn-open-app-vacancies">158 <small>all streams</small></span></div>
+            <div className="epn-open-app-facts"><span>Phase I · 1 Feb 2027</span><span>Any bachelor's degree</span><span>Minimum 60% marks</span></div>
+            <div className="epn-open-app-match"><span className="epn-open-app-match-label">PROFILE MATCH</span><b>Age and academic criteria appear to match.</b><p>Your B.F.Tech degree and 77% marks meet the RDBS General academic threshold. Your DOB falls within the stated 21–30 age band.</p></div>
+            <details className="epn-open-app-details"><summary>Important conditions before applying</summary><p>Select RDBS General, not a specialist stream. Confirm NIFT Kolkata degree recognition, Indian nationality and the required OBC-NCL certificate conditions if claiming category benefits.</p></details>
+            <div className="epn-open-app-actions"><a className="epn-apply-primary" href="https://ibpsreg.ibps.in/nabrdamdec26/" target="_blank" rel="noreferrer">Apply online <ExternalLink size={14}/></a><a href="https://www.nabard.org/auth/writereaddata/CareerNotices/2144954755Final%20Advertisement%20Grade%20A%20-%202026.pdf" target="_blank" rel="noreferrer">Read notification <FileText size={14}/></a></div>
           </article>
           <article className="epn-open-app-card">
-            <div className="epn-open-app-top"><span className="epn-open-app-status">OPEN · APPLY NOW</span><span className="epn-open-app-deadline">Closes 14 Jan 2027</span></div>
-            <h4>UIIC Assistant Recruitment 2026</h4>
-            <p><b>400 vacancies</b> · State/UT-wise recruitment · Tier I: 20 Feb 2027</p>
-            <p className="epn-open-app-match"><b>Your match:</b> Age and education match. Any recognised bachelor's degree is accepted and your DOB (12.01.1999) is within the 21–30 age band on 30.11.2026. OBC-NCL candidates get 3 years' upper-age relaxation, though you do not need it for the basic age test.</p>
-            <p className="epn-open-app-condition"><b>Important:</b> You must choose only one State/UT and read, write and speak its prescribed regional language. Delhi is a possible Hindi-language option (6 vacancies: 2 UR, 3 OBC, 1 EWS); OBC reservation requires valid Central OBC-NCL eligibility. Do not choose Karnataka unless you meet the Kannada language requirement. Confirm your selected state's vacancy and language before applying.</p>
-            <div className="epn-open-app-actions"><a href="https://ibpsreg.ibps.in/uiiclajul26/" target="_blank" rel="noreferrer">Apply online <ExternalLink size={13}/></a><a href="https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf" target="_blank" rel="noreferrer">Official notification <FileText size={13}/></a></div>
+            <div className="epn-open-app-top"><span className="epn-open-app-status">APPLICATION OPEN</span><span className="epn-open-app-deadline">Deadline · 14 Jan 2027</span></div>
+            <div className="epn-open-app-title-row"><div><span className="epn-open-app-org">United India Insurance Company</span><h4>Assistant Recruitment 2026</h4><span className="epn-open-app-advt">State / UT-wise vacancies</span></div><span className="epn-open-app-vacancies">400 <small>vacancies</small></span></div>
+            <div className="epn-open-app-facts"><span>Tier I · 20 Feb 2027</span><span>Any bachelor's degree</span><span>21–30 years (age band)</span></div>
+            <div className="epn-open-app-match"><span className="epn-open-app-match-label">PROFILE MATCH</span><b>Age and education requirements appear to match.</b><p>Your DOB and B.F.Tech degree meet the basic age and graduation criteria. OBC-NCL relaxation is not needed for the basic age test.</p></div>
+            <details className="epn-open-app-details"><summary>Important conditions before applying</summary><p>You must select only one State/UT and be able to read, write and speak its prescribed regional language. Delhi may be a Hindi-language option; verify the state-wise vacancy table and Central OBC-NCL eligibility before selecting OBC reservation. Do not select Karnataka unless you meet the Kannada requirement.</p></details>
+            <div className="epn-open-app-actions"><a className="epn-apply-primary" href="https://ibpsreg.ibps.in/uiiclajul26/" target="_blank" rel="noreferrer">Apply online <ExternalLink size={14}/></a><a href="https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf" target="_blank" rel="noreferrer">Read notification <FileText size={14}/></a></div>
           </article>
         </div>
-        <div className="epn-open-app-note"><b>Jharkhand:</b> I checked the current JPSC recruitment listings and latest application notices. I did not find a fresh generalist application window currently open for your B.F.Tech profile. The JPSC Combined Civil Services 2025 application window has closed; current listed items are later-stage recruitment activity or specialist posts. This section will show Jharkhand forms here when an active, relevant window is officially confirmed.</div>
+        <div className="epn-open-app-note"><b>Jharkhand opportunities:</b> No currently open generalist application matching this degree profile has been confirmed in the latest check. Specialist posts and closed recruitment stages are not listed as apply-now opportunities.</div>
+        <p className="epn-open-app-checked">Last checked · 29 December 2026 · Confirm status on the official portal before submission.</p>
       </section>
       <div className="epn-eligible-grid">
         {[
