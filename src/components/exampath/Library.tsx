@@ -133,7 +133,14 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       <span className="ep-eyebrow">{exam.authority}</span>
       <h1>{exam.name}</h1>
       <p>{exam.description} Choose a folder to get started.</p>
-      <a href={exam.officialUrl} target="_blank" rel="noreferrer" className="ep-official-link">Official website <ExternalLink size={14}/></a>
+      <details style={{ position: "relative", display: "inline-block" }}>
+        <summary className="ep-official-link" style={{ cursor: "pointer", listStyle: "none" }}>Official exam sources <ChevronRight size={14} style={{ display: "inline-block", transform: "rotate(90deg)", marginLeft: 4 }}/></summary>
+        <div role="menu" aria-label="Choose official exam website" style={{ position: "absolute", top: "calc(100% + 8px)", left: 0, zIndex: 50, minWidth: 260, padding: 8, border: "1px solid var(--border, #d1d5db)", borderRadius: 12, background: "var(--card, #fff)", boxShadow: "0 12px 32px rgba(0,0,0,.16)" }}>
+          <a role="menuitem" href="https://www.rbi.org.in/" target="_blank" rel="noreferrer" style={{ display: "block", padding: "10px 12px", borderRadius: 8, color: "inherit", textDecoration: "none" }}>Reserve Bank of India (RBI) <ExternalLink size={13}/></a>
+          <a role="menuitem" href="https://www.nabard.org/" target="_blank" rel="noreferrer" style={{ display: "block", padding: "10px 12px", borderRadius: 8, color: "inherit", textDecoration: "none" }}>National Bank for Agriculture and Rural Development (NABARD) <ExternalLink size={13}/></a>
+          <a role="menuitem" href="https://www.sebi.gov.in/" target="_blank" rel="noreferrer" style={{ display: "block", padding: "10px 12px", borderRadius: 8, color: "inherit", textDecoration: "none" }}>Securities and Exchange Board of India (SEBI) <ExternalLink size={13}/></a>
+        </div>
+      </details>
     </section>
     {loadError && <p className="ep-inline-note">{loadError}</p>}
     {STUDY_TRACKS[examSlug] && <>
