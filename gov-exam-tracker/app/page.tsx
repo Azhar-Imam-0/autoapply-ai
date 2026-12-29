@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search } from "lucide-react";
+import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search, RefreshCw, FolderOpen } from "lucide-react";
 import updateFeed from "../data/updates.json";
 
 type Update = { id: string; body: string; title: string; category: string; publishedAt: string; summary: string; applicationStart: string; applicationEnd: string; examDate: string; eligibility: string; officialUrl: string; applicationUrl: string; status: string };
@@ -69,6 +69,8 @@ export default function GovernmentNotificationsPage() {
   const [status, setStatus] = useState("All");
   const [notificationOpen, setNotificationOpen] = useState(false);
   const [seenNotificationIds, setSeenNotificationIds] = useState<string[] | null>(null);
+  const [refreshing, setRefreshing] = useState(false);
+  const [refreshMessage, setRefreshMessage] = useState("");
 
   useEffect(() => {
     try {
@@ -94,6 +96,13 @@ export default function GovernmentNotificationsPage() {
     <header className="epn-header"><div className="epn-brand"><span className="epn-mark">G</span><span>GovExam Tracker<small>OFFICIAL NOTIFICATION WATCH</small></span></div><div className="epn-header-actions"><span className="epn-header-date">India · Updated {updateFeed.lastChecked}</span><div className="epn-notification-wrap"><button type="button" className="epn-notification-bell" aria-label={unreadUpdates.length ? `${unreadUpdates.length} unread notifications` : "Notifications"} aria-expanded={notificationOpen} onClick={() => setNotificationOpen((open) => !open)}><BellRing size={19}/>{unreadUpdates.length > 0 && <span className="epn-notification-count">{unreadUpdates.length > 99 ? "99+" : unreadUpdates.length}</span>}</button>{notificationOpen && <div className="epn-notification-panel"><div className="epn-notification-panel-head"><div><b>Notifications</b><small>{unreadUpdates.length ? `${unreadUpdates.length} new update${unreadUpdates.length === 1 ? "" : "s"}` : "You are all caught up"}</small></div><button type="button" onClick={markAllNotificationsRead} disabled={unreadUpdates.length === 0}>Mark all as read</button></div>{verifiedUpdates.length === 0 ? <p className="epn-notification-empty">No recruitment updates yet.</p> : <div className="epn-notification-items">{verifiedUpdates.slice(0, 6).map((item) => <a href={item.officialUrl} target="_blank" rel="noreferrer" key={item.id} className={unreadUpdates.some((unread) => unread.id === item.id) ? "epn-notification-item epn-notification-unread" : "epn-notification-item"} onClick={() => { if (!seenNotificationIds?.includes(item.id)) { const next = [...(seenNotificationIds ?? []), item.id]; setSeenNotificationIds(next); try { window.localStorage.setItem(NOTIFICATION_SEEN_KEY, JSON.stringify(next)); } catch {} } }}><span className="epn-notification-dot"/><span><b>{item.title}</b><small>{item.body} · {item.publishedAt}</small></span></a>)}</div>}</div>}</div></div></header>
     <section className="epn-hero"><div><span className="epn-kicker"><BellRing size={14}/> 2027 EXAM WATCH</span><h1>Government Exam<br/><em>Notification Tracker</em></h1><p>One place to track recruitment notices, application windows and exam dates. Dates are shown only when published by the recruiting authority.</p><div className="epn-hero-note"><CheckCircle2 size={15}/> Officially published dates are separated from schedules still awaited.</div></div><div className="epn-hero-icon"><CalendarDays size={66}/><span>2027</span></div></section>
     <div className="epn-stats"><div><b>{notices.length}</b><span>Exams tracked</span></div><div><b>{announced}</b><span>With official schedule dates</span></div><div><b>{notices.length-announced}</b><span>Awaiting 2027 calendar</span></div></div>
+    <nav className="epn-folder-nav" aria-label="Exam tracker folders">
+      <a href="#all-india-exams"><FolderOpen size={16}/> All India Govt Exams</a>
+      <a href="#jharkhand-exams"><FolderOpen size={16}/> Jharkhand Exams</a>
+      <a href="#personal-eligibility"><FolderOpen size={16}/> Eligibility</a>
+      <button type="button" className="epn-refresh-button" disabled={refreshing} onClick={async()=>{setRefreshing(true);setRefreshMessage("");try{const response=await fetch("/api/refresh",{method:"POST"});const result=await response.json().catch(()=>({}));if(!response.ok)throw new Error(result.error||"Refresh agent could not be started.");setRefreshMessage(result.message||"Refresh started. The tracker will update when the agent finishes.");}catch(error){setRefreshMessage(error instanceof Error?error.message:"Unable to refresh right now.");}finally{setRefreshing(false);}}}><RefreshCw size={15} className={refreshing?"epn-spin":""}/>{refreshing?"Running…":"Refresh"}</button>
+    </nav>
+    {refreshMessage && <p className="epn-refresh-message" role="status">{refreshMessage}</p>}
     <section className="epn-section" id="all-india-exams">
       <div className="epn-section-heading"><div><span className="epn-kicker">NATIONAL EXAM TRACKER</span><h2>All India Government Exams</h2><p>Central government, banking, insurance, regulatory, railway, defence and national recruitment examinations. State-specific recruitments are listed separately below.</p></div><a className="epn-calendar-source" href="https://upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf" target="_blank" rel="noreferrer"><FileText size={15}/> UPSC 2027 Calendar <ExternalLink size={13}/></a></div>
       <div className="epn-filters"><label className="epn-search"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search exam or recruiting body"/></label><select value={category} onChange={e=>setCategory(e.target.value)} aria-label="Filter category">{categories.map(c=><option key={c}>{c}</option>)}</select><select value={status} onChange={e=>setStatus(e.target.value)} aria-label="Filter status">{["All","Applications open","Schedule published","Applications closed","Awaiting calendar"].map(s=><option key={s}>{s}</option>)}</select></div>
