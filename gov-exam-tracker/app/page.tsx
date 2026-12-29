@@ -67,7 +67,7 @@ const statusClass = (status: string) => status === "Applications open" ? "epn-st
 const NOTIFICATION_SEEN_KEY = "govexamtracker-seen-notification-ids-v1";
 
 
-export default function GovernmentNotificationsPage() {
+export function GovernmentNotificationsPage({ activePage = "all-india" }: { activePage?: "all-india" | "jharkhand" | "eligibility" }) {
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState("All");
@@ -99,18 +99,18 @@ export default function GovernmentNotificationsPage() {
     <section className="epn-hero"><div><span className="epn-kicker"><BellRing size={14}/> 2027 EXAM WATCH</span><h1>Government Exam<br/><em>Notification Tracker</em></h1><p>One place to track recruitment notices, application windows and exam dates. Dates are shown only when published by the recruiting authority.</p><div className="epn-hero-note"><CheckCircle2 size={15}/> Officially published dates are separated from schedules still awaited.</div></div><div className="epn-hero-icon"><CalendarDays size={66}/><span>2027</span></div></section>
     <div className="epn-stats"><div><b>{notices.length}</b><span>Exams tracked</span></div><div><b>{announced}</b><span>With official schedule dates</span></div><div><b>{notices.length-announced}</b><span>Awaiting 2027 calendar</span></div></div>
     <nav className="epn-folder-nav" aria-label="Exam tracker folders">
-      <a href="#all-india-exams"><FolderOpen size={16}/> All India Govt Exams</a>
-      <a href="#jharkhand-exams"><FolderOpen size={16}/> Jharkhand Exams</a>
-      <a href="#personal-eligibility"><FolderOpen size={16}/> Eligibility</a>
+      <a className={activePage === "all-india" ? "epn-folder-active" : ""} href="/all-india-exams"><FolderOpen size={16}/> All India Govt Exams</a>
+      <a className={activePage === "jharkhand" ? "epn-folder-active" : ""} href="/jharkhand-exams"><FolderOpen size={16}/> Jharkhand Exams</a>
+      <a className={activePage === "eligibility" ? "epn-folder-active" : ""} href="/eligibility"><FolderOpen size={16}/> Eligibility</a>
       <a href="/api/refresh" target="_blank" rel="noreferrer" className="epn-refresh-button"><RefreshCw size={15}/> Run refresh agent</a>
     </nav>
-    <section className="epn-section" id="all-india-exams">
+    {activePage === "all-india" && <section className="epn-section" id="all-india-exams">
       <div className="epn-section-heading"><div><span className="epn-kicker">NATIONAL EXAM TRACKER</span><h2>All India Government Exams</h2><p>Central government, banking, insurance, regulatory, railway, defence and national recruitment examinations. State-specific recruitments are listed separately below.</p></div><a className="epn-calendar-source" href="https://upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf" target="_blank" rel="noreferrer"><FileText size={15}/> UPSC 2027 Calendar <ExternalLink size={13}/></a></div>
       <div className="epn-filters"><label className="epn-search"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search exam or recruiting body"/></label><select value={category} onChange={e=>setCategory(e.target.value)} aria-label="Filter category">{categories.map(c=><option key={c}>{c}</option>)}</select><select value={status} onChange={e=>setStatus(e.target.value)} aria-label="Filter status">{["All","Applications open","Schedule published","Applications closed","Awaiting calendar"].map(s=><option key={s}>{s}</option>)}</select></div>
       <p className="epn-disclaimer"><Clock3 size={14}/> Filters below also apply to the Jharkhand exam list. “Awaiting calendar” means no official date is being claimed.</p>
       <div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>{notices.filter(n=>n.category!=="State PSC").filter(n=>(category==="All"||n.category===category)&&(status==="All"||n.status===status)&&(n.exam+" "+n.body).toLowerCase().includes(query.toLowerCase())).map(n=><tr key={n.exam}><td><b>{n.exam}</b><small>{n.body}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}</tbody></table></div>
-    </section>
-    <section className="epn-section" id="jharkhand-exams">
+    </section>}
+    {activePage === "jharkhand" && <section className="epn-section" id="jharkhand-exams">
       <div className="epn-section-heading"><div><span className="epn-kicker">STATE RECRUITMENT TRACKER</span><h2>Jharkhand Government Exams</h2><p>JPSC, JSSC and Jharkhand department recruitments. Entries marked “Awaiting calendar” are exam streams to monitor, not claims that a notification is currently open.</p></div><a className="epn-calendar-source" href="https://www.jssc.nic.in/" target="_blank" rel="noreferrer"><FileText size={15}/> JSSC official portal <ExternalLink size={13}/></a></div>
       <div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination / recruitment</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>
         {[
@@ -125,8 +125,8 @@ export default function GovernmentNotificationsPage() {
         ].filter(n=>(category==="All"||category==="State PSC")&&(status==="All"||n.status===status)&&(n.exam+" "+n.body).toLowerCase().includes(query.toLowerCase())).map(n=><tr key={n.exam}><td><b>{n.exam}</b><small>{n.body}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}
       </tbody></table></div>
       <p className="epn-disclaimer"><Clock3 size={14}/> Jharkhand vacancies, domicile/reservation rules, local-language requirements and dates must be confirmed from the relevant JPSC/JSSC department notification. This directory does not imply an active application window.</p>
-    </section>
-    <section id="personal-eligibility" className="epn-section epn-eligible-section">
+    </section>}
+    {activePage === "eligibility" && <section id="personal-eligibility" className="epn-section epn-eligible-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">PERSONAL ELIGIBILITY CHECK</span><h2>Exams You Are Eligible For</h2><p>Profile: DOB 12 January 1999 · OBC (Non-Creamy Layer) · B.F.Tech, Apparel Production & Fashion Management, NIFT Kolkata · 77%.</p></div><span className="epn-eligible-count">Age + education matched</span></div>
       <div className="epn-eligible-grid">
         {[
@@ -148,10 +148,10 @@ export default function GovernmentNotificationsPage() {
         </article>)}
       </div>
       <div className="epn-eligible-note"><b>Read this status carefully.</b> These are strong profile matches based on your supplied DOB, OBC-NCL category and education, not unconditional application clearance. Confirm Indian nationality where required, Central OBC list inclusion, a valid non-creamy-layer certificate, attempt history, exact notification cut-off dates, degree recognition and post-specific conditions. Defence, technical, statistical, teaching and state-domicile posts are not automatically included.</div>
-    </section>
+    </section>}
 
     
-    <section className="epn-section">
+    {activePage === "all-india" && <section className="epn-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">AUTOMATED OFFICIAL-SOURCE MONITOR</span><h2>New links detected by the agent</h2><p>Checks official recruitment portals twice daily. New links are leads for review, not confirmed notifications. Last check: {sourceMonitor.lastChecked || "First run pending"}.</p></div></div>
       <div className="epn-hero-note"><CheckCircle2 size={15}/> {sourceMonitor.note} <span> · {sourceMonitor.sources.filter(s=>s.status==="checked").length}/{sourceMonitor.sources.length} sources checked successfully</span></div>
       {sourceMonitor.alerts.length === 0 ? <p className="epn-disclaimer">{sourceMonitor.firstRunBaseline ? "The agent will establish its first baseline on its initial run. New links found on later runs will appear here." : "No new matching links have been detected since the last baseline."}</p> : <div className="epn-updates-list">{sourceMonitor.alerts.map(item=><article className="epn-update-card" key={item.id}>
@@ -173,5 +173,6 @@ export default function GovernmentNotificationsPage() {
     </section>
     <section className="epn-section epn-portals-section"><div className="epn-section-heading"><div><span className="epn-kicker">SEPARATE OFFICIAL LINKS DIRECTORY</span><h2>Official websites & application portals</h2><p>Use these recruiting-authority websites for original notifications, PDFs, application forms, admit cards and results.</p></div></div><div className="epn-portal-grid">{portals.map(([name, desc, url])=><a className="epn-portal" href={url} target="_blank" rel="noreferrer" key={name}><span><b>{name}</b><small>{desc}</small></span><ExternalLink size={16}/></a>)}</div></section>
     <footer className="epn-footer"><span>GovExam Tracker · Government Recruitment Notifications</span><span>Last checked: {updateFeed.lastChecked} · Always verify dates and eligibility on the official portal.</span></footer>
+    : null}
   </main>;
 }
