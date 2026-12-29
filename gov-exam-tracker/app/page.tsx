@@ -151,7 +151,8 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
     </section>}
 
     
-    {activePage === "all-india" && <section className="epn-section">
+    {activePage === "all-india" && <>
+    <section className="epn-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">AUTOMATED OFFICIAL-SOURCE MONITOR</span><h2>New links detected by the agent</h2><p>Checks official recruitment portals twice daily. New links are leads for review, not confirmed notifications. Last check: {sourceMonitor.lastChecked || "First run pending"}.</p></div></div>
       <div className="epn-hero-note"><CheckCircle2 size={15}/> {sourceMonitor.note} <span> · {sourceMonitor.sources.filter(s=>s.status==="checked").length}/{sourceMonitor.sources.length} sources checked successfully</span></div>
       {sourceMonitor.alerts.length === 0 ? <p className="epn-disclaimer">{sourceMonitor.firstRunBaseline ? "The agent will establish its first baseline on its initial run. New links found on later runs will appear here." : "No new matching links have been detected since the last baseline."}</p> : <div className="epn-updates-list">{sourceMonitor.alerts.map(item=><article className="epn-update-card" key={item.id}>
@@ -173,6 +174,9 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
     </section>
     <section className="epn-section epn-portals-section"><div className="epn-section-heading"><div><span className="epn-kicker">SEPARATE OFFICIAL LINKS DIRECTORY</span><h2>Official websites & application portals</h2><p>Use these recruiting-authority websites for original notifications, PDFs, application forms, admit cards and results.</p></div></div><div className="epn-portal-grid">{portals.map(([name, desc, url])=><a className="epn-portal" href={url} target="_blank" rel="noreferrer" key={name}><span><b>{name}</b><small>{desc}</small></span><ExternalLink size={16}/></a>)}</div></section>
     <footer className="epn-footer"><span>GovExam Tracker · Government Recruitment Notifications</span><span>Last checked: {updateFeed.lastChecked} · Always verify dates and eligibility on the official portal.</span></footer>
-    : null}
+    </>}
   </main>;
 }
+
+import { redirect } from "next/navigation";
+export default function HomePage() { redirect("/all-india-exams"); }
