@@ -35,3 +35,20 @@
 .epn-update-links{display:flex;gap:14px;flex-wrap:wrap;margin-top:13px}
 .epn-update-links a{display:inline-flex;align-items:center;gap:5px;color:#18764f;text-decoration:none;font-size:10px;font-weight:800}
 @media(max-width:600px){.epn-header-date{font-size:8px}.epn-update-card{padding:15px}.epn-update-top time{margin-left:0;flex-basis:100%}.epn-update-links{gap:10px}}
+
+
+/* Profile-based education matches — GovExamTracker only */
+.epn-eligible-section{padding:23px;background:#f0f7f2;border:1px solid #dce9df;border-radius:16px}
+.epn-eligible-section .epn-section-heading{align-items:flex-start}
+.epn-eligible-count{flex:0 0 auto;padding:7px 10px;border-radius:30px;background:#dff1e5;color:#176c49;font-size:9px;font-weight:800;white-space:nowrap}
+.epn-eligible-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.epn-eligible-card{min-width:0;background:#fff;border:1px solid #e0eae3;border-radius:11px;padding:14px}
+.epn-eligible-card-head{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.epn-eligible-card-head b{font-size:12px;line-height:1.4;color:#20392b}
+.epn-eligible-card-head span{font-size:8px;font-weight:800;color:#28734c;background:#eaf7ee;padding:4px 6px;border-radius:20px;white-space:nowrap}
+.epn-eligible-card>strong{display:block;margin-top:10px;color:#176b48;font-size:10px;line-height:1.55}
+.epn-eligible-card p{font-size:10px;line-height:1.6;color:#748078;margin:7px 0 10px}
+.epn-eligible-card a{display:inline-flex;align-items:center;gap:5px;color:#16845a;text-decoration:none;font-size:9px;font-weight:800}
+.epn-eligible-note{margin-top:13px;padding-top:12px;border-top:1px solid #dce9df;color:#68776d;font-size:9px;line-height:1.65}
+.epn-eligible-note b{color:#344f3d}
+@media(max-width:680px){.epn-eligible-section{padding:15px}.epn-eligible-grid{grid-template-columns:1fr}.epn-eligible-count{font-size:8px}}
