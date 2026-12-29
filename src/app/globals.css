@@ -561,20 +561,3 @@ footer{display:flex;justify-content:space-between;align-items:center;gap:10px;pa
 @media(max-width:760px){.epn-page{padding:0 14px 28px}.epn-hero{padding:25px 22px;min-height:0}.epn-hero-icon{width:90px;height:90px;flex-basis:90px;border-radius:25px}.epn-hero-icon svg{width:42px}.epn-hero-icon span{bottom:10px;font-size:9px}.epn-stats{gap:7px}.epn-stats>div{display:block;padding:12px}.epn-stats b{display:block;font-size:20px}.epn-stats span{font-size:9px}.epn-section-heading{align-items:flex-start;flex-direction:column}.epn-filters{flex-wrap:wrap}.epn-search{flex-basis:100%}.epn-filters select{flex:1;min-width:0;height:39px}.epn-portal-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.epn-portals-section{padding:17px}.epn-footer{flex-direction:column}.epn-back{font-size:10px}}
 @media(max-width:430px){.epn-hero-icon{display:none}.epn-portal-grid{grid-template-columns:1fr}.epn-stats span{line-height:1.4}}
 
-
-/* ExamPath profile-based academic eligibility section */
-.ep-eligibility-section{margin:30px 0 34px;padding:22px;border:1px solid #dfe9e2;border-radius:16px;background:linear-gradient(135deg,#f1f8f3,#fff 70%)}
-.ep-eligibility-section .ep-section-title{margin:0 0 15px}
-.ep-eligibility-section .ep-section-title h2{margin:5px 0;font:800 21px system-ui;letter-spacing:-.55px;color:#17251f}
-.ep-eligibility-section .ep-section-title p{margin:6px 0 0;color:#748078;font-size:11px;line-height:1.5}
-.ep-profile-match{font-size:9px;font-weight:800;color:#176b48;background:#e0f2e6;border-radius:20px;padding:7px 10px;white-space:nowrap}
-.ep-eligibility-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.ep-eligibility-card{min-width:0;padding:15px;background:#fff;border:1px solid #e3ebe5;border-radius:12px}
-.ep-eligibility-card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
-.ep-eligibility-card-top b{font-size:12px;color:#20392b;line-height:1.4}
-.ep-eligibility-card-top span{font-size:8px;font-weight:800;color:#28734c;background:#eaf7ee;padding:4px 6px;border-radius:20px;white-space:nowrap}
-.ep-eligibility-card>strong{display:block;margin-top:12px;font-size:11px;color:#176b48}
-.ep-eligibility-card p{font-size:10px;line-height:1.6;color:#748078;margin:6px 0 10px}
-.ep-eligibility-card a{display:inline-flex;align-items:center;gap:5px;color:#16845a;text-decoration:none;font-size:9px;font-weight:800}
-.ep-eligibility-disclaimer{margin:13px 0 0;padding-top:12px;border-top:1px solid #e3ebe5;color:#748078;font-size:9px;line-height:1.65}
-@media(max-width:620px){.ep-eligibility-section{padding:15px}.ep-eligibility-grid{grid-template-columns:1fr}.ep-eligibility-section .ep-section-title{align-items:flex-start}.ep-profile-match{font-size:8px}}
