@@ -4,9 +4,13 @@ import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search, RefreshCw, FolderOpen } from "lucide-react";
 import updateFeed from "../data/updates.json";
+import sourceMonitorFeed from "../data/source-monitor.json";
 
 type Update = { id: string; body: string; title: string; category: string; publishedAt: string; summary: string; applicationStart: string; applicationEnd: string; examDate: string; eligibility: string; officialUrl: string; applicationUrl: string; status: string };
 const verifiedUpdates = updateFeed.updates as Update[];
+type SourceLead = { id: string; source: string; title: string; url: string; detectedAt: string; reviewStatus: string };
+type SourceStatus = { name: string; url: string; status: string; matchingLinks?: number; newLinks?: number; error?: string };
+const sourceMonitor = sourceMonitorFeed as { lastChecked: string | null; note: string; firstRunBaseline: boolean; sources: SourceStatus[]; alerts: SourceLead[] };
 type Notice = { exam: string; body: string; category: string; notification: string; lastDate: string; examDate: string; status: "Schedule published" | "Applications open" | "Applications closed" | "Awaiting calendar"; official: string; detail?: string };
 
 const notices: Notice[] = [
@@ -69,8 +73,6 @@ export default function GovernmentNotificationsPage() {
   const [status, setStatus] = useState("All");
   const [notificationOpen, setNotificationOpen] = useState(false);
   const [seenNotificationIds, setSeenNotificationIds] = useState<string[] | null>(null);
-  const [refreshing, setRefreshing] = useState(false);
-  const [refreshMessage, setRefreshMessage] = useState("");
 
   useEffect(() => {
     try {
@@ -100,9 +102,8 @@ export default function GovernmentNotificationsPage() {
       <a href="#all-india-exams"><FolderOpen size={16}/> All India Govt Exams</a>
       <a href="#jharkhand-exams"><FolderOpen size={16}/> Jharkhand Exams</a>
       <a href="#personal-eligibility"><FolderOpen size={16}/> Eligibility</a>
-      <button type="button" className="epn-refresh-button" disabled={refreshing} onClick={async()=>{setRefreshing(true);setRefreshMessage("");try{const response=await fetch("/api/refresh",{method:"POST"});const result=await response.json().catch(()=>({}));if(!response.ok)throw new Error(result.error||"Refresh agent could not be started.");setRefreshMessage(result.message||"Refresh started. The tracker will update when the agent finishes.");}catch(error){setRefreshMessage(error instanceof Error?error.message:"Unable to refresh right now.");}finally{setRefreshing(false);}}}><RefreshCw size={15} className={refreshing?"epn-spin":""}/>{refreshing?"Running…":"Refresh"}</button>
+      <a href="/api/refresh" target="_blank" rel="noreferrer" className="epn-refresh-button"><RefreshCw size={15}/> Run refresh agent</a>
     </nav>
-    {refreshMessage && <p className="epn-refresh-message" role="status">{refreshMessage}</p>}
     <section className="epn-section" id="all-india-exams">
       <div className="epn-section-heading"><div><span className="epn-kicker">NATIONAL EXAM TRACKER</span><h2>All India Government Exams</h2><p>Central government, banking, insurance, regulatory, railway, defence and national recruitment examinations. State-specific recruitments are listed separately below.</p></div><a className="epn-calendar-source" href="https://upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf" target="_blank" rel="noreferrer"><FileText size={15}/> UPSC 2027 Calendar <ExternalLink size={13}/></a></div>
       <div className="epn-filters"><label className="epn-search"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search exam or recruiting body"/></label><select value={category} onChange={e=>setCategory(e.target.value)} aria-label="Filter category">{categories.map(c=><option key={c}>{c}</option>)}</select><select value={status} onChange={e=>setStatus(e.target.value)} aria-label="Filter status">{["All","Applications open","Schedule published","Applications closed","Awaiting calendar"].map(s=><option key={s}>{s}</option>)}</select></div>
@@ -150,6 +151,16 @@ export default function GovernmentNotificationsPage() {
     </section>
 
     
+    <section className="epn-section">
+      <div className="epn-section-heading"><div><span className="epn-kicker">AUTOMATED OFFICIAL-SOURCE MONITOR</span><h2>New links detected by the agent</h2><p>Checks official recruitment portals twice daily. New links are leads for review, not confirmed notifications. Last check: {sourceMonitor.lastChecked || "First run pending"}.</p></div></div>
+      <div className="epn-hero-note"><CheckCircle2 size={15}/> {sourceMonitor.note} <span> · {sourceMonitor.sources.filter(s=>s.status==="checked").length}/{sourceMonitor.sources.length} sources checked successfully</span></div>
+      {sourceMonitor.alerts.length === 0 ? <p className="epn-disclaimer">{sourceMonitor.firstRunBaseline ? "The agent will establish its first baseline on its initial run. New links found on later runs will appear here." : "No new matching links have been detected since the last baseline."}</p> : <div className="epn-updates-list">{sourceMonitor.alerts.map(item=><article className="epn-update-card" key={item.id}>
+        <div className="epn-update-top"><span className="epn-update-body">{item.source}</span><span className="epn-update-status">Needs verification</span><time>{item.detectedAt}</time></div>
+        <h3>{item.title}</h3><p>New matching link detected on the official {item.source} portal. Open it and verify the original notice, dates and eligibility before relying on it.</p>
+        <div className="epn-update-links"><a href={item.url} target="_blank" rel="noreferrer">Open detected official link <ExternalLink size={13}/></a></div>
+      </article>)}</div>}
+      <div className="epn-portal-grid">{sourceMonitor.sources.map(source=><div className="epn-portal" key={source.name}><span><b>{source.name}</b><small>{source.status === "checked" ? `${source.matchingLinks ?? 0} matching links · ${source.newLinks ?? 0} new` : `Check failed: ${source.error || "Unknown error"}`}</small></span><a href={source.url} target="_blank" rel="noreferrer" aria-label={`Open ${source.name} official portal`}><ExternalLink size={16}/></a></div>)}</div>
+    </section>
     <section className="epn-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">LATEST VERIFIED UPDATES</span><h2>Recruitment announcements</h2><p>New notices, corrigenda and recruitment updates verified against official source documents. Latest check: {updateFeed.lastChecked}.</p></div></div>
       <div className="epn-updates-list">{verifiedUpdates.map(u=><article className="epn-update-card" key={u.id}>
