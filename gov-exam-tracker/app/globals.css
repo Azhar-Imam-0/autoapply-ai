@@ -52,3 +52,31 @@
 .epn-eligible-note{margin-top:13px;padding-top:12px;border-top:1px solid #dce9df;color:#68776d;font-size:9px;line-height:1.65}
 .epn-eligible-note b{color:#344f3d}
 @media(max-width:680px){.epn-eligible-section{padding:15px}.epn-eligible-grid{grid-template-columns:1fr}.epn-eligible-count{font-size:8px}}
+
+
+/* Unread recruitment notification bell — GovExamTracker */
+.epn-header-actions{display:flex;align-items:center;gap:15px}
+.epn-notification-wrap{position:relative}
+.epn-notification-bell{position:relative;width:39px;height:39px;display:grid;place-items:center;border:1px solid #dce8df;border-radius:11px;background:#fff;color:#176c49;cursor:pointer}
+.epn-notification-bell:hover{background:#f1faf4;border-color:#b8d9c4}
+.epn-notification-count{position:absolute;top:-7px;right:-7px;min-width:19px;height:19px;padding:0 5px;display:grid;place-items:center;border:2px solid #f7f9f7;border-radius:20px;background:#dc3545;color:#fff;font-size:9px;font-weight:900;line-height:1}
+.epn-notification-panel{position:absolute;z-index:30;right:0;top:48px;width:min(360px,calc(100vw - 28px));background:#fff;border:1px solid #e0e9e2;border-radius:13px;box-shadow:0 14px 40px #183d2920;overflow:hidden}
+.epn-notification-panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px;border-bottom:1px solid #edf1ee}
+.epn-notification-panel-head b,.epn-notification-panel-head small{display:block}
+.epn-notification-panel-head b{font-size:12px;color:#23362b}
+.epn-notification-panel-head small{font-size:9px;color:#7a887f;margin-top:4px}
+.epn-notification-panel-head button{border:0;background:transparent;color:#18764f;font-size:9px;font-weight:800;cursor:pointer;white-space:nowrap}
+.epn-notification-panel-head button:disabled{color:#a4aea7;cursor:default}
+.epn-notification-items{max-height:340px;overflow:auto}
+.epn-notification-item{display:flex;align-items:flex-start;gap:10px;padding:12px 14px;text-decoration:none;border-bottom:1px solid #f0f3f1}
+.epn-notification-item:last-child{border-bottom:0}
+.epn-notification-item:hover{background:#f8fbf9}
+.epn-notification-item b,.epn-notification-item small{display:block}
+.epn-notification-item b{font-size:10px;line-height:1.45;color:#405047;font-weight:650}
+.epn-notification-item small{font-size:9px;color:#89958d;margin-top:5px}
+.epn-notification-unread{background:#f2faf5}
+.epn-notification-unread b{color:#1d573a;font-weight:800}
+.epn-notification-dot{width:7px;height:7px;flex:0 0 7px;margin-top:4px;border-radius:50%;background:transparent}
+.epn-notification-unread .epn-notification-dot{background:#16845a}
+.epn-notification-empty{padding:20px;text-align:center;font-size:10px;color:#829087}
+@media(max-width:600px){.epn-header-actions{gap:8px}.epn-notification-bell{width:35px;height:35px}.epn-notification-panel{right:-4px}}
