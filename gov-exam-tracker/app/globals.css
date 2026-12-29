@@ -255,12 +255,18 @@
  .epn-table td:first-child:before{display:none}
  .epn-table td:first-child b{font-size:13px;line-height:1.35}
  .epn-table td:first-child small{font-size:9px;margin-top:4px}
- .epn-table td:nth-child(5),.epn-table td:nth-child(6){display:none}
- .epn-table td:nth-child(9){grid-column:1/-1;padding-top:9px}
- .epn-table td:nth-child(9):before{display:none}
- .epn-table td:nth-child(10){position:absolute;right:26px;margin-top:0}
- .epn-table tr{position:relative;padding-right:48px}
- .epn-table td:nth-child(10) a{padding:6px 8px}
+ .epn-table td:nth-child(5),.epn-table td:nth-child(6){display:block}
+ .epn-table td:nth-child(6),.epn-table td:nth-child(9),.epn-table td:nth-child(10){grid-column:1/-1}
+ .epn-table td:nth-child(9),.epn-table td:nth-child(10){padding-top:9px}
+ .epn-table td:nth-child(10){position:static;margin:0}
+ .epn-table tr{position:relative;padding-right:13px}
+ .epn-table td:nth-child(10) a{padding:7px 10px}
+ .epn-section#jharkhand-exams .epn-table td:nth-child(1):before{content:"Examination"}
+ .epn-section#jharkhand-exams .epn-table td:nth-child(2):before{content:"Notification"}
+ .epn-section#jharkhand-exams .epn-table td:nth-child(3):before{content:"Application deadline"}
+ .epn-section#jharkhand-exams .epn-table td:nth-child(4):before{content:"Exam date"}
+ .epn-section#jharkhand-exams .epn-table td:nth-child(5):before{content:"Status"}
+ .epn-section#jharkhand-exams .epn-table td:nth-child(6):before{content:"Official source"}
  .epn-table td[colspan]{grid-column:1/-1;text-align:center;padding:22px 8px}
  .epn-updates-list{grid-template-columns:1fr}
  .epn-update-card{padding:14px}
