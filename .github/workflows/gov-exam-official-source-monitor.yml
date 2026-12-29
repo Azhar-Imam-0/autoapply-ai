@@ -1,0 +1,39 @@
+name: Government exam official-source monitor
+
+on:
+  workflow_dispatch:
+  schedule:
+    # Twice daily: 07:00 and 19:00 India Standard Time.
+    - cron: "30 1,13 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gov-exam-official-source-monitor
+  cancel-in-progress: false
+
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check official recruitment portals
+        run: python gov-exam-tracker/scripts/monitor_official_sources.py
+      - name: Save monitoring results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add gov-exam-tracker/data/source-monitor.json gov-exam-tracker/data/source-snapshots.json
+          if git diff --cached --quiet; then
+            echo "No monitoring data changes to commit."
+          else
+            git commit -m "chore(gov-exam-tracker): refresh official source monitor"
+            git push
+          fi
