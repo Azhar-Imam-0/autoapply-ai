@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:56:33Z",
+  "updatedAt": "2026-12-29T20:55:02Z",
   "sources": {
     "upsc": {
       "url": "https://upsc.gov.in/whats-new",
@@ -27,14 +27,14 @@
         "https://www.ibps.in/index.php/recruitment/",
         "https://ibpsreg.ibps.in/sbirajmoct26/"
       ],
-      "checkedAt": "2026-12-29T10:56:33Z"
+      "checkedAt": "2026-12-29T20:55:02Z"
     },
     "rbi": {
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "urls": [
         "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
       ],
-      "checkedAt": "2026-12-29T10:56:33Z"
+      "checkedAt": "2026-12-29T20:55:02Z"
     },
     "sebi": {
       "url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
@@ -184,7 +184,7 @@
         "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
         "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=344"
       ],
-      "checkedAt": "2026-12-29T10:56:33Z"
+      "checkedAt": "2026-12-29T20:55:02Z"
     },
     "nabard": {
       "url": "https://www.nabard.org/careers-notices1.aspx",
@@ -192,8 +192,132 @@
     },
     "sbi": {
       "url": "https://sbi.bank.in/web/careers/current-openings",
-      "urls": [],
-      "checkedAt": "2026-12-29T10:56:33Z"
+      "urls": [
+        "https://sbi.bank.in/webfiles/uploads/files_2627/10/SBIPO2026-Main-WTRESULT-15_columns.pdf",
+        "https://sbi.bank.in/documents/77530/0/11022026_Corrigendum.pdf/12908b56-4532-ba57-0564-c72a6498fdee?t=1770806003849",
+        "https://sbi.bank.in/documents/77530/57941334/SCO_02_AM-RESULT-5+FORMAT.pdf/5373b748-f632-5496-a222-b555fb48c77b?t=1795613150591",
+        "https://sbi.bank.in/web/careers/",
+        "https://sbi.bank.in/web/careers/best-in-class-benefits",
+        "https://sbi.bank.in/web/careers/brand-sbi",
+        "https://sbi.bank.in/documents/77530/52947104/Junior+Associates-WL-1-2024-RESULT-15+FORMAT.pdf/80582550-b822-4507-3552-4d958f12dcf0?t=1755065695627",
+        "https://sbi.bank.in/documents/77530/52947104/Junior+Associates-WL-2-2024-RESULT-15+FORMAT.pdf/99e2a7c3-28bc-f2e9-f48d-51549c9e4f3b?t=1761305630451",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-WL-2-2025-RESULT-15_FORMAT.pdf",
+        "https://sbi.bank.in/documents/77530/52947104/05022026_Junior+Associates-WL-2-2024-RESULT-15+FORMAT.pdf/b82f59d3-4c96-87ec-46b6-74156aeb7f07?t=1770294554772",
+        "https://sbi.bank.in/documents/77530/0/corrigendum.pdf/98dc9b0d-9edb-7756-11ef-cd945e8bef42?t=1756993788841",
+        "https://sbi.bank.in/documents/77530/43947057/02012025_3_Corigendum.pdf/6920a9de-d6ec-09d5-8063-67b6d981c8ae?t=1735804962229",
+        "https://sbi.bank.in/documents/77530/43947057/31122024_Corrigendum.pdf/938a9218-998b-c498-65ad-7ddba2e9b2e1?t=1735631102458",
+        "https://sbi.bank.in/documents/77530/43947057/CORRIGENDUM+COS.pdf/12024fc4-08f1-2249-dda0-b6f398a88147?t=1740466788969",
+        "https://sbi.bank.in/documents/77530/43947057/CORRIGENDUM+FLC+COUNSELLOR.pdf/f11f6714-8c5c-681e-edc9-bfb7c1485b9e?t=1740828149000",
+        "https://sbi.bank.in/documents/77530/43947057/CORRIGENDUM+I+SCO+16.pdf/586e2227-76e8-05ec-16c8-9c243efdf02e?t=1728026894065",
+        "https://sbi.bank.in/documents/77530/52947104/ANNEXURE-I.pdf/fd9963f1-69ce-8184-7b9b-c3e2d421b731?t=1750481950988",
+        "https://sbi.bank.in/documents/77530/52947104/CORRIGENDUM+NEW.pdf/146a0ebf-0f51-498e-c7f5-203a63e75ea8?t=1757916686750",
+        "https://sbi.bank.in/documents/77530/52947104/Corrigendum_SCO_18+%281%29.pdf/75f7632d-26ed-be58-622a-14bf739d4164?t=1750675014345",
+        "https://sbi.bank.in/documents/77530/57941334/02072026_Corrigendum.pdf/91948119-6985-546d-92d8-b23b0ccf8f8b?t=1782976734314",
+        "https://sbi.bank.in/documents/77530/57941334/Corrigendum.pdf/62c3df6f-8289-1272-474c-75c18b61b2e3?t=1798007146478",
+        "https://sbi.bank.in/documents/77530/57941334/Corrigendum_Digital+Banking.pdf/47f8c040-884a-2f0d-5df8-df5c6da648ce?t=1793777875383",
+        "https://sbi.bank.in/documents/77530/52947104/corrigendum.pdf/da5f16dd-2234-2eb3-5401-ff40b28aa0e6?t=1767267842772",
+        "https://sbi.bank.in/documents/77530/57941334/23042026_SCO-2026-27-04_CORRI.pdf/60a0b4cd-0622-6990-14b5-3544f381f54f?t=1776922725218",
+        "https://sbi.bank.in/documents/77530/52947104/16022026_CORRIGENDUM_AD_RS_2025_26_23.pdf/c9f8562a-395f-001d-ed53-94487415fc65?t=1771234705111",
+        "https://sbi.bank.in/web/careers/current-openings",
+        "https://sbi.bank.in/documents/77530/57941334/SCO_02_DM-RESULT-5+FORMAT.pdf/b5b3191f-7370-5341-3c17-c11a81868a7d?t=1795613169183",
+        "https://sbi.bank.in/documents/77530/57941334/SCO_30_INT_SCH_DGM.pdf/55ee1710-c506-821e-85e7-8ae24934b0a6?t=1798532825218",
+        "https://sbi.bank.in/web/careers/employee-onboarding",
+        "https://sbi.bank.in/documents/77530/0/221124-FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_19_ISD.pdf/0c50fafe-83f4-5c45-01ae-8c035269222b?t=1732273762232",
+        "https://sbi.bank.in/documents/77530/0/Final_+Advertisement_+From+25.08.25to15.09.25.pdf/c4538eac-39e7-252f-7cfb-e71f25d54d0c?t=1756116286509",
+        "https://sbi.bank.in/documents/77530/43947057/130924-FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_16_IT+_RM.pdf/24675268-8b92-091d-9985-86e8e9faedd4?t=1726225207411",
+        "https://sbi.bank.in/documents/77530/43947057/211024-ADVERTISEMENT_ADV_CRPD_SCO_2024_25_17.pdf/ea2720c3-6eb4-c549-3af4-d239505fd0d3?t=1729515028225",
+        "https://sbi.bank.in/documents/77530/43947057/31012025_FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_27.pdf/2874a4d9-82d1-4bda-8742-f389c773b304?t=1738327256428",
+        "https://sbi.bank.in/documents/77530/43947057/ADVERTISEMENT+31+CDBA+BENGALURU.pdf/5c3418db-08cf-e9ae-daf5-1ea0094c02d6?t=1738933023700",
+        "https://sbi.bank.in/documents/77530/43947057/ADVERTISEMENT+VP+INVESTOR+RELATION_2024-25_28.pdf/e2b2687b-eb33-a25c-7bdf-18cf8f729f29?t=1737538808786",
+        "https://sbi.bank.in/documents/77530/43947057/Advertisement+for+the+engagement+of+Concurrent+Auditors.pdf/6bd60032-70db-50c1-e1ce-cf698d740721?t=1739798779385",
+        "https://sbi.bank.in/documents/77530/43947057/FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_30-GITC.pdf/e434b7da-3f83-5dc2-5c75-cc1c3f09c0b9?t=1738931930574",
+        "https://sbi.bank.in/documents/77530/43947057/FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_35.pdf/0d8b42ec-afc7-4422-000e-2303d9171167?t=1741093590620",
+        "https://sbi.bank.in/documents/77530/52947104/28012026_Advertisement+-+Final.pdf/3b8a2b1b-2c63-14d0-0938-bd66727dad43?t=1769602529122",
+        "https://sbi.bank.in/documents/77530/52947104/Advertisement+_Wealth+MGMT_27.10.2025.pdf/717eb027-4b72-c427-9a5a-e254a35108af?t=1761543501962",
+        "https://sbi.bank.in/documents/77530/52947104/DETAILED+ADVERTISEMENT_SCO_2025-26_10_FINAL.pdf/9436cc75-8404-99ab-164a-b77f145ea020?t=1757575945330",
+        "https://sbi.bank.in/documents/77530/52947104/DETAILED+ADVERTISEMENT_SCO_2025-26_16_FINAL.pdf/7ee57ed2-151a-1257-909a-8c271bd4bb97?t=1762840692307",
+        "https://sbi.bank.in/documents/77530/52947104/FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2025-26_09+%281%29.pdf/3aaf9a46-dadc-bcdb-9830-4e569c41f9c1?t=1756530733657",
+        "https://sbi.bank.in/documents/77530/52947104/FINAL+ADVERTISEMENT_CRPD_SCO_2025-26_05_IAD.pdf/2b0e8958-29e3-4a98-69f4-605511cf76ab?t=1752210053818",
+        "https://sbi.bank.in/documents/77530/52947104/FINAL+ADVERTISEMENT_CRPD_SCO_2025-26_14.pdf/294d4799-7745-ce41-852f-8a7bfb72c58f?t=1759902033160",
+        "https://sbi.bank.in/documents/77530/57941334/1_Advertisement+_Wealth+MGMT_30.09.2026.pdf/ed836f34-1d3a-408a-f3a5-09005623781a?t=1790692625089",
+        "https://sbi.bank.in/documents/77530/57941334/04112026_FINAL+DRAFT+ADVERTISEMENT+CRPD-SCO_29_ENGINEER.pdf/4d1be5a0-727d-61b5-1ea4-85570f437345?t=1793788834905",
+        "https://sbi.bank.in/documents/77530/52947104/DETAILED+ADVERTISEMENT_SUPPORT+OFFICER_CMPOC_SCO-28.pdf/6bb7b471-03c1-f45d-1fa3-5a8270e391b6?t=1772092947710",
+        "https://sbi.bank.in/documents/77530/57941334/19052026_ENGAGEMENT+OF+APPRENTICE+2026+ADVERTISEMENT+CRPD_APPR_2026-27_07.pdf/fa9015ff-2268-a829-f9e8-8c1b5d55e126?t=1779173730791",
+        "https://sbi.bank.in/documents/77530/57941334/15042026_ADVERTISEMENT_ADV_CRPD_RS_2026_27_06.pdf/8cae2a8a-b88d-c8e4-6b34-33c49038304a?t=1776238460086",
+        "https://sbi.bank.in/documents/77530/52947104/23022026_FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2025-26_24.pdf/681f2df5-5011-85cc-6802-c11dd4ea9ded?t=1771850507367",
+        "https://sbi.bank.in/documents/77530/52947104/1_Advertisement+_Wealth+MGMT_02.12.2025.pdf/2788f63d-697c-ee09-2fb0-1c6502d171a7?t=1764654253632",
+        "https://sbi.bank.in/csfile/CBO_RESULT-2025-26_18-15-COLUMNS.pdf",
+        "https://sbi.bank.in/documents/77530/0/03122024-sco_16_select_list.pdf/67955dcb-740b-9d88-ac5c-9a035c492221?t=1733218402835",
+        "https://sbi.bank.in/documents/77530/0/05102024-sco_11_select+list.pdf/55340737-2a57-2879-7445-758ff78461f3?t=1728131975722",
+        "https://sbi.bank.in/documents/77530/0/06122024-SCO_14_SELECT_LIST.pdf/e0a6003f-8a8b-d725-b44b-66f8fc05a2f4?t=1733488094971",
+        "https://sbi.bank.in/documents/77530/43947057/030924-sco_12_select+list.pdf/9e740768-bfb8-2f4d-0fe8-6caeac56dc22?t=1725345650755",
+        "https://sbi.bank.in/documents/77530/43947057/060824-sco_04_select+list.pdf/d2d95be0-ce75-58c2-ab1d-655ac09777e3?t=1722943401557",
+        "https://sbi.bank.in/documents/77530/43947057/070824-sco_05_select+list.pdf/76eadb3d-c2ff-b830-501c-d2451246a811?t=1723031359408",
+        "https://sbi.bank.in/documents/77530/43947057/090824-sco_02_select_list.pdf/b581b483-fa7b-8e0d-ef92-329de30cef4e?t=1723207069065",
+        "https://sbi.bank.in/documents/77530/43947057/090824-sco_03_select+list.pdf/1bd980db-1163-e197-1412-2ccf9494eb28?t=1723207179227",
+        "https://sbi.bank.in/documents/77530/43947057/090824-sco_08_select+list.pdf/71bc12ee-feae-1e00-6687-56c17ded4fe8?t=1723206910456",
+        "https://sbi.bank.in/documents/77530/43947057/100924-sco_select_list_13.pdf/94752ca8-1830-ff9e-8df5-19892970191d?t=1725949013631",
+        "https://sbi.bank.in/documents/77530/43947057/170920241534-sco_10_select+list.pdf/86389ccb-2cd4-275f-ecb0-5d0273af76bd?t=1726567458764",
+        "https://sbi.bank.in/documents/77530/43947057/200824-sco_01_select+list_DBA.pdf/e34d2134-ab81-7487-7b69-e4f3005dabb7?t=1724154837219",
+        "https://sbi.bank.in/documents/77530/43947057/290824-SCO_06_FINAL_SELECT_LIST.pdf/b8c23847-21ac-807d-1e73-f33a2051c54e?t=1724909527863",
+        "https://sbi.bank.in/documents/77530/43947057/SBIPO-RESULT-2024-25-15-COL-FORMAT.pdf/d9e10a8d-278a-901e-fc64-e357f8a43b8d?t=1749791449007",
+        "https://sbi.bank.in/documents/77530/43947057/SCO_19_SELECT_LIST.pdf/c9cef38c-97de-f589-d80f-8bf6fa97c1da?t=1739798539906",
+        "https://sbi.bank.in/documents/77530/52947104/19122025-SBIPO-RESULT-2025-25-15-COL-FORMAT+%281%29.pdf/676b6ad1-999c-cc50-00e3-7e83ea16c5d6?t=1766141040106",
+        "https://sbi.bank.in/documents/77530/52947104/CBO_RESULT-2025-26-15-COLUMNS.pdf/2fff40d3-d71b-36ee-c8a1-065348043b7b?t=1763556858512",
+        "https://sbi.bank.in/documents/77530/52947104/sco_14_Select_list.pdf/0f312bbc-c1d4-c6c9-eba9-76fc19e63c71?t=1764679780336",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf",
+        "https://sbi.bank.in/documents/77530/43947057/sco_18_AM%28FIRE%29_SELECT_LIST+%281%29.pdf/e2b229a7-e26c-1d87-9502-2581e0dc5f60?t=1742036294874",
+        "https://sbi.bank.in/documents/77530/43947057/SCO_20_SELECT_LIST_CRT%28PL%29.pdf/5a33fdf4-0df0-21aa-f3fe-24d8cfa69b87?t=1742209528724",
+        "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_INFORMATION_SECURITY_SELECT_LIST.pdf/279a53d1-a08d-ba0d-17f9-4d0e33028469?t=1743510355443",
+        "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_IT_INFRA+SUPPORT-CLOUD_OPERATIONS_SELECT_LIST.pdf/358ab2bf-1083-1a64-19a1-7e557770ee08?t=1743510293099",
+        "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_IT_ARCHITECT_SELECT_LIST.pdf/4abf6691-1074-7e9e-79ac-b9f28183af20?t=1743510335923",
+        "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_NETWORKING+OPERATIONS_SELECT_LIST.pdf/1e614c71-0c3e-5240-0d27-58f08a2bd060?t=1743510316413",
+        "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_IT_PROJECT+MANAGEMENT_SELECT_LIST.pdf/8fa60e04-fd2e-60e7-2267-318ce899e0fe?t=1743510260659",
+        "https://sbi.bank.in/documents/77530/43947057/SCO_20_SELECT_LIST_RMTL.pdf/0a36c011-1764-66ec-9a21-3f1fd9b930df?t=1742209554741",
+        "https://sbi.bank.in/documents/77530/43947057/SCO_15_AM_FINAL_RESULT-15+FORMAT.pdf/c07e3d98-a582-e753-8ca3-c71175f321b3?t=1742211884164",
+        "https://sbi.bank.in/documents/77530/43947057/SCO_20_SELECT_LIST_RH.pdf/522bcb95-fe26-8490-2cdf-187c552ee4d2?t=1742537629913",
+        "https://sbi.bank.in/web/careers/growth-oriented-culture",
+        "https://sbi.bank.in/documents/77530/52947104/09022026_Final+Advertisement+-+Hindi.pdf/1c557c24-77df-92aa-21e7-e586a46d7bf8?t=1770638509018",
+        "https://sbi.bank.in/documents/77530/52947104/Final+Advertisement+-+Hindi.pdf/06856584-7b19-5241-2c31-7b98ff5873f6?t=1748416538152",
+        "https://sbi.bank.in/documents/77530/52947104/HINDI+ADVERTISEMENT_SCO-16.pdf/8a939d97-1fd9-b158-807f-ec54d7e65502?t=1763123543829",
+        "https://sbi.bank.in/web/careers/learning-development",
+        "https://sbi.bank.in/web/careers/po-allotment-letter-2026",
+        "https://sbi.bank.in/documents/77530/57941334/SCO_03_BMO-RESULT-5+FORMAT_29122026.pdf/86b04d3a-544d-3b64-3b68-8fea066053ad?t=1798541046790",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/Apprentices-2026-RESULT-15-FORMAT.pdf",
+        "https://sbi.bank.in/documents/77530/52947104/27022026_Junior+Associates-mains-2025-RESULT-15+FORMAT.pdf/e4e8f7b3-d429-a855-3000-142dfdb5295b?t=1772180230964",
+        "https://sbi.bank.in/documents/77530/52947104/Junior+Associates-SPLDRIVE-2024-25-RESULT-15+FORMAT.pdf/a11c4ca7-f15c-0941-6a70-26d1acf1d717?t=1748419884479",
+        "https://sbi.bank.in/documents/77530/52947104/Junior+Associates-mains-2024-RESULT-15+FORMAT.pdf/2be30817-a971-8bca-74ff-3f1274a37079?t=1749637240610",
+        "https://sbi.bank.in/documents/77530/52947104/SBIPO2024-Main-WTRESULT-15+columns.pdf/6689270d-d6d3-5d6c-1798-3844e7db6759?t=1747816987666",
+        "https://sbi.bank.in/documents/77530/52947104/SBIPO2025-Main-WTRESULT-15+columns.pdf/40d26751-4e5a-cef0-4dee-6f621893a3c9?t=1762423400237",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
+        "https://sbi.bank.in/web/careers/cbo-marks-2025",
+        "https://sbi.bank.in/web/careers/cbo-marks-2026-rs",
+        "https://sbi.bank.in/web/careers/clk-mains-2025-rs",
+        "https://sbi.bank.in/web/careers/junior-associate-main-2024-results",
+        "https://sbi.bank.in/web/careers/po-main-2024-results",
+        "https://sbi.bank.in/web/careers/po-mains-2025",
+        "https://sbi.bank.in/web/careers/popre-results-2026",
+        "https://sbi.bank.in/web/careers/ja-waitlist2-2025",
+        "https://sbi.bank.in/web/careers/ja-waitlist-3-2025",
+        "https://sbi.bank.in/web/careers/ja-waitlist1-2025",
+        "https://sbi.bank.in/web/careers/our-leaders",
+        "https://sbi.bank.in/web/careers/our-legacy",
+        "https://sbi.bank.in/web/careers/post-your-query",
+        "https://sbi.bank.in/web/careers/clk-prephase-2025",
+        "https://sbi.bank.in/web/careers/crpd/2024/clk-pre-phase-1-result",
+        "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
+        "https://sbi.bank.in/web/careers/japre-results-2026",
+        "https://sbi.bank.in/web/careers/po-pre-result-2025",
+        "https://sbi.bank.in/web/careers/special-drive-ja-pre-marks-2024",
+        "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
+        "https://sbi.bank.in/web/careers/recruitment-results",
+        "https://sbi.bank.in/web/careers/recruitment-results-archive",
+        "https://sbi.bank.in/web/careers/roles-sbi",
+        "https://sbi.bank.in/web/careers",
+        "https://sbi.bank.in/web/careers/what-are-we-looking-for",
+        "https://sbi.bank.in/web/careers/world-of-opportunities"
+      ],
+      "checkedAt": "2026-12-29T20:55:02Z"
     },
     "jpsc": {
       "url": "https://www.jpsc.gov.in/",
@@ -258,7 +382,7 @@
         "https://www.jpsc.gov.in/exam_files.php?id=51",
         "https://www.jpsc.gov.in/data/jharkhand%20gazette_29_11_2023.pdf"
       ],
-      "checkedAt": "2026-12-29T10:56:33Z"
+      "checkedAt": "2026-12-29T20:55:02Z"
     },
     "jssc": {
       "url": "https://jssc.nic.in/",
@@ -279,11 +403,12 @@
         "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-Integrated-72nd-Pre-CCE-Exam_BPSC-20261222-3umnvi.pdf",
         "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Kaagaz_20260502_160639877178_BPSC-20260502-zjmn51.pdf",
         "https://bpsc.bihar.gov.in/wp-content/uploads/2025/04/NB-2024-04-29-01.pdf",
+        "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
         "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-132026-Prosecution-Officer-Preliminary-Examination_BPSC-20261119-d637of.pdf",
         "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
         "https://bpsc.bihar.gov.in/tender-notices/"
       ],
-      "checkedAt": "2026-12-29T10:56:33Z"
+      "checkedAt": "2026-12-29T20:55:02Z"
     }
   }
 }
