@@ -1,8 +1,75 @@
 {
-  "lastChecked": null,
+  "lastChecked": "2026-12-29T10:31:35Z",
   "mode": "official-source link change detection",
-  "note": "The agent has not completed its first baseline run yet. Detected links will be shown as unverified leads.",
+  "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
   "firstRunBaseline": true,
-  "sources": [],
+  "sources": [
+    {
+      "name": "UPSC",
+      "url": "https://upsc.gov.in/whats-new",
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "SSC",
+      "url": "https://ssc.gov.in/for-candidates/examination-notices",
+      "status": "error",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "name": "IBPS",
+      "url": "https://www.ibps.in/recruitment/",
+      "status": "checked",
+      "matchingLinks": 14,
+      "newLinks": 0
+    },
+    {
+      "name": "RBI",
+      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+      "status": "checked",
+      "matchingLinks": 1,
+      "newLinks": 0
+    },
+    {
+      "name": "SEBI",
+      "url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
+      "status": "checked",
+      "matchingLinks": 144,
+      "newLinks": 0
+    },
+    {
+      "name": "NABARD",
+      "url": "https://www.nabard.org/careers-notices1.aspx",
+      "status": "error",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "name": "SBI",
+      "url": "https://sbi.bank.in/web/careers/current-openings",
+      "status": "checked",
+      "matchingLinks": 0,
+      "newLinks": 0
+    },
+    {
+      "name": "JPSC",
+      "url": "https://www.jpsc.gov.in/",
+      "status": "checked",
+      "matchingLinks": 59,
+      "newLinks": 0
+    },
+    {
+      "name": "JSSC",
+      "url": "https://jssc.nic.in/",
+      "status": "error",
+      "error": "<urlopen error timed out>"
+    },
+    {
+      "name": "BPSC",
+      "url": "https://bpsc.bihar.gov.in/",
+      "status": "checked",
+      "matchingLinks": 15,
+      "newLinks": 0
+    }
+  ],
   "alerts": []
 }
