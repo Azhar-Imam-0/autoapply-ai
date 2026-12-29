@@ -92,3 +92,5 @@
 .epn-spin{animation:epn-spin 1s linear infinite}
 @keyframes epn-spin{to{transform:rotate(360deg)}}
 @media(max-width:600px){.epn-folder-nav{gap:6px}.epn-folder-nav a,.epn-refresh-button{padding:9px 10px;font-size:10px}.epn-refresh-button{margin-left:0}}
+
+.epn-folder-nav a.epn-folder-active{background:#e7f5ec;border-color:#a9d4ba;color:#145b3b;box-shadow:inset 0 0 0 1px #c9e5d2}
