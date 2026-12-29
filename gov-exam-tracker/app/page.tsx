@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search } from "lucide-react";
 import updateFeed from "../data/updates.json";
 
@@ -60,14 +60,38 @@ const portals = [
 const categories = ["All", "UPSC", "SSC", "Banking", "Railways", "Insurance", "Defence", "Teaching", "State PSC"];
 const statusClass = (status: Notice["status"]) => status === "Applications open" ? "epn-status epn-open" : status === "Schedule published" ? "epn-status epn-scheduled" : status === "Applications closed" ? "epn-status epn-closed" : "epn-status epn-pending";
 
+const NOTIFICATION_SEEN_KEY = "govexamtracker-seen-notification-ids-v1";
+
+
 export default function GovernmentNotificationsPage() {
   const [category, setCategory] = useState("All");
   const [query, setQuery] = useState("");
   const [status, setStatus] = useState("All");
+  const [notificationOpen, setNotificationOpen] = useState(false);
+  const [seenNotificationIds, setSeenNotificationIds] = useState<string[] | null>(null);
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem(NOTIFICATION_SEEN_KEY);
+      const seen = saved ? (JSON.parse(saved) as string[]) : verifiedUpdates.map((item) => item.id);
+      setSeenNotificationIds(seen);
+    } catch {
+      setSeenNotificationIds(verifiedUpdates.map((item) => item.id));
+    }
+  }, []);
+
+  const unreadUpdates = seenNotificationIds === null ? [] : verifiedUpdates.filter((item) => !seenNotificationIds.includes(item.id));
+
+  const markAllNotificationsRead = () => {
+    const allIds = verifiedUpdates.map((item) => item.id);
+    setSeenNotificationIds(allIds);
+    try { window.localStorage.setItem(NOTIFICATION_SEEN_KEY, JSON.stringify(allIds)); } catch {}
+  };
+
   const filtered = useMemo(() => notices.filter((n) => (category === "All" || n.category === category) && (status === "All" || n.status === status) && (n.exam + " " + n.body).toLowerCase().includes(query.toLowerCase())), [category, status, query]);
   const announced = notices.filter((n) => n.status !== "Awaiting calendar").length;
   return <main className="epn-page">
-    <header className="epn-header"><div className="epn-brand"><span className="epn-mark">G</span><span>GovExam Tracker<small>OFFICIAL NOTIFICATION WATCH</small></span></div><span className="epn-header-date">India · Updated {updateFeed.lastChecked}</span></header>
+    <header className="epn-header"><div className="epn-brand"><span className="epn-mark">G</span><span>GovExam Tracker<small>OFFICIAL NOTIFICATION WATCH</small></span></div><div className="epn-header-actions"><span className="epn-header-date">India · Updated {updateFeed.lastChecked}</span><div className="epn-notification-wrap"><button type="button" className="epn-notification-bell" aria-label={unreadUpdates.length ? `${unreadUpdates.length} unread notifications` : "Notifications"} aria-expanded={notificationOpen} onClick={() => setNotificationOpen((open) => !open)}><BellRing size={19}/>{unreadUpdates.length > 0 && <span className="epn-notification-count">{unreadUpdates.length > 99 ? "99+" : unreadUpdates.length}</span>}</button>{notificationOpen && <div className="epn-notification-panel"><div className="epn-notification-panel-head"><div><b>Notifications</b><small>{unreadUpdates.length ? `${unreadUpdates.length} new update${unreadUpdates.length === 1 ? "" : "s"}` : "You are all caught up"}</small></div><button type="button" onClick={markAllNotificationsRead} disabled={unreadUpdates.length === 0}>Mark all as read</button></div>{verifiedUpdates.length === 0 ? <p className="epn-notification-empty">No recruitment updates yet.</p> : <div className="epn-notification-items">{verifiedUpdates.slice(0, 6).map((item) => <a href={item.officialUrl} target="_blank" rel="noreferrer" key={item.id} className={unreadUpdates.some((unread) => unread.id === item.id) ? "epn-notification-item epn-notification-unread" : "epn-notification-item"} onClick={() => { if (!seenNotificationIds?.includes(item.id)) { const next = [...(seenNotificationIds ?? []), item.id]; setSeenNotificationIds(next); try { window.localStorage.setItem(NOTIFICATION_SEEN_KEY, JSON.stringify(next)); } catch {} } }}><span className="epn-notification-dot"/><span><b>{item.title}</b><small>{item.body} · {item.publishedAt}</small></span></a>)}</div>}</div>}</div></div></header>
     <section className="epn-hero"><div><span className="epn-kicker"><BellRing size={14}/> 2027 EXAM WATCH</span><h1>Government Exam<br/><em>Notification Tracker</em></h1><p>One place to track recruitment notices, application windows and exam dates. Dates are shown only when published by the recruiting authority.</p><div className="epn-hero-note"><CheckCircle2 size={15}/> Officially published dates are separated from schedules still awaited.</div></div><div className="epn-hero-icon"><CalendarDays size={66}/><span>2027</span></div></section>
     <div className="epn-stats"><div><b>{notices.length}</b><span>Exams tracked</span></div><div><b>{announced}</b><span>With official schedule dates</span></div><div><b>{notices.length-announced}</b><span>Awaiting 2027 calendar</span></div></div>
     <section className="epn-section epn-eligible-section">
