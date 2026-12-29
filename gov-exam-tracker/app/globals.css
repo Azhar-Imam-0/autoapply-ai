@@ -94,3 +94,27 @@
 @media(max-width:600px){.epn-folder-nav{gap:6px}.epn-folder-nav a,.epn-refresh-button{padding:9px 10px;font-size:10px}.epn-refresh-button{margin-left:0}}
 
 .epn-folder-nav a.epn-folder-active{background:#e7f5ec;border-color:#a9d4ba;color:#145b3b;box-shadow:inset 0 0 0 1px #c9e5d2}
+
+
+/* Live, profile-matched application list */
+.epn-open-apps{margin:0 0 20px;padding:18px;background:#fff;border:1px solid #d9e8dd;border-radius:14px}
+.epn-open-apps-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:13px}
+.epn-open-apps-heading h3{margin:5px 0 5px;color:#20392b;font-size:17px}
+.epn-open-apps-heading p{margin:0;color:#748078;font-size:10px;line-height:1.6}
+.epn-open-apps-count{flex:0 0 auto;padding:7px 10px;border-radius:20px;background:#e5f5e9;color:#176c49;font-size:9px;font-weight:900;white-space:nowrap}
+.epn-open-apps-list{display:grid;grid-template-columns:1fr;gap:10px}
+.epn-open-app-card{padding:15px;border:1px solid #e0eae3;border-radius:11px;background:#fbfdfb}
+.epn-open-app-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.epn-open-app-status{color:#176c49;background:#e4f5e9;border-radius:20px;padding:5px 8px;font-size:8px;font-weight:900;letter-spacing:.04em}
+.epn-open-app-deadline{color:#8a5b16;font-size:9px;font-weight:800}
+.epn-open-app-card h4{margin:10px 0 5px;color:#23392b;font-size:13px;line-height:1.4}
+.epn-open-app-card>p{margin:6px 0;color:#6f7d73;font-size:10px;line-height:1.65}
+.epn-open-app-card .epn-open-app-match{padding:9px 10px;border-left:3px solid #2d9661;background:#f0f8f2;color:#315340;border-radius:0 7px 7px 0}
+.epn-open-app-card .epn-open-app-condition{color:#795d35}
+.epn-open-app-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:11px}
+.epn-open-app-actions a{display:inline-flex;align-items:center;gap:6px;padding:9px 12px;border-radius:8px;background:#176c49;color:#fff;text-decoration:none;font-size:9px;font-weight:850}
+.epn-open-app-actions a+ a{background:#fff;border:1px solid #dce8df;color:#285b40}
+.epn-open-app-actions a:hover{filter:brightness(.96)}
+.epn-open-app-note{margin-top:12px;padding:11px 12px;background:#f6f8f6;border-radius:8px;color:#68776d;font-size:10px;line-height:1.6}
+.epn-open-app-note b{color:#344f3d}
+@media(max-width:600px){.epn-open-apps{padding:13px}.epn-open-apps-heading{display:block}.epn-open-apps-count{display:inline-block;margin-top:9px}.epn-open-app-actions a{flex:1;justify-content:center}}
