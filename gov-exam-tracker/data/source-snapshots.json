@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:31:35Z",
+  "updatedAt": "2026-12-29T10:56:33Z",
   "sources": {
     "upsc": {
       "url": "https://upsc.gov.in/whats-new",
@@ -27,14 +27,14 @@
         "https://www.ibps.in/index.php/recruitment/",
         "https://ibpsreg.ibps.in/sbirajmoct26/"
       ],
-      "checkedAt": "2026-12-29T10:31:35Z"
+      "checkedAt": "2026-12-29T10:56:33Z"
     },
     "rbi": {
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "urls": [
         "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
       ],
-      "checkedAt": "2026-12-29T10:31:35Z"
+      "checkedAt": "2026-12-29T10:56:33Z"
     },
     "sebi": {
       "url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
@@ -184,7 +184,7 @@
         "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
         "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=344"
       ],
-      "checkedAt": "2026-12-29T10:31:35Z"
+      "checkedAt": "2026-12-29T10:56:33Z"
     },
     "nabard": {
       "url": "https://www.nabard.org/careers-notices1.aspx",
@@ -193,7 +193,7 @@
     "sbi": {
       "url": "https://sbi.bank.in/web/careers/current-openings",
       "urls": [],
-      "checkedAt": "2026-12-29T10:31:35Z"
+      "checkedAt": "2026-12-29T10:56:33Z"
     },
     "jpsc": {
       "url": "https://www.jpsc.gov.in/",
@@ -258,7 +258,7 @@
         "https://www.jpsc.gov.in/exam_files.php?id=51",
         "https://www.jpsc.gov.in/data/jharkhand%20gazette_29_11_2023.pdf"
       ],
-      "checkedAt": "2026-12-29T10:31:35Z"
+      "checkedAt": "2026-12-29T10:56:33Z"
     },
     "jssc": {
       "url": "https://jssc.nic.in/",
@@ -283,7 +283,7 @@
         "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Results-082026-Research-Officer-Preliminary-Examination_BPSC-20261119-phtmr7.pdf",
         "https://bpsc.bihar.gov.in/tender-notices/"
       ],
-      "checkedAt": "2026-12-29T10:31:35Z"
+      "checkedAt": "2026-12-29T10:56:33Z"
     }
   }
 }

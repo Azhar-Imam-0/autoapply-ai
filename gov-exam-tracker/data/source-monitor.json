@@ -1,8 +1,8 @@
 {
-  "lastChecked": "2026-12-29T10:31:35Z",
+  "lastChecked": "2026-12-29T10:56:33Z",
   "mode": "official-source link change detection",
   "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
-  "firstRunBaseline": true,
+  "firstRunBaseline": false,
   "sources": [
     {
       "name": "UPSC",
