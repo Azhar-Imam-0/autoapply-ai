@@ -16,14 +16,14 @@ const national:Notice[]=[
 {exam:"IBPS PO / CSA / SO",body:"IBPS",category:"Banking",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.ibps.in/"},
 {exam:"SBI PO / Junior Associate",body:"SBI",category:"Banking",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://sbi.bank.in/web/careers"},
 {exam:"RBI Grade B / Assistant",body:"RBI",category:"Banking",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://opportunities.rbi.org.in/"},
-{exam:"NABARD Grade A / B",body:"NABARD",category:"Banking",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.nabard.org/"},
-{exam:"SEBI Grade A",body:"SEBI",category:"Banking",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.sebi.gov.in/"},
+{exam:"NABARD Grade B",body:"NABARD",category:"Banking",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.nabard.org/"},
+
 {exam:"RRB NTPC / Group D / ALP / JE",body:"Railway Recruitment Boards",category:"Railways",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.rrbcdg.gov.in/"},
 {exam:"CTET / UGC NET",body:"CBSE / NTA",category:"Teaching",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://nta.ac.in/"},
 {exam:"BPSC Combined Competitive Examination",body:"BPSC",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://bpsc.bihar.gov.in/"},
 ];
 const jharkhand:Notice[]=[
-{exam:"Combined Civil Services (JPSC)",body:"Jharkhand Public Service Commission",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting notification",official:"https://www.jpsc.gov.in/"},
+
 {exam:"Combined Graduate Level (JGGLCCE)",body:"Jharkhand Staff Selection Commission",category:"JSSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting notification",official:"https://jssc.nic.in/"},
 {exam:"Matric Level / Intermediate Level recruitments",body:"JSSC",category:"JSSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting notification",official:"https://jssc.nic.in/"},
 {exam:"Jharkhand Excise Constable",body:"JSSC",category:"Police & Uniformed",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting notification",official:"https://jssc.nic.in/"},
@@ -44,6 +44,7 @@ const jharkhand:Notice[]=[
 const portals=[["JPSC","Jharkhand Public Service Commission","https://www.jpsc.gov.in/"],["JSSC","Jharkhand Staff Selection Commission","https://jssc.nic.in/"],["Jharkhand Police","Police recruitment and notices","https://www.jhpolice.gov.in/"],["Jharkhand High Court","Judicial and court staff recruitment","https://jharkhandhighcourt.nic.in/"],["JAC","Jharkhand Academic Council / JTET","https://jac.jharkhand.gov.in/"],["Jharkhand Government","State government department notices","https://www.jharkhand.gov.in/"],["Forest Department","Forest and wildlife recruitment","https://forest.jharkhand.gov.in/"],["Health / JRHMS","Health department and NHM vacancies","https://jrhms.jharkhand.gov.in/"],["Urban Development","Municipal and local-body notices","https://udhd.jharkhand.gov.in/"],["Cooperative Bank","Jharkhand State Cooperative Bank","https://jscb.co.in/"]];
 const updates=(updatesData as {updates?:Array<{id:string;body:string;title:string;category:string;publishedAt:string;summary:string;applicationStart:string;applicationEnd:string;examDate:string;eligibility:string;officialUrl:string;applicationUrl:string;status:string}>}).updates||[];
 const statusClass=(s:string)=>"epn-status "+(s.toLowerCase().includes("open")?"epn-open":s.toLowerCase().includes("published")?"epn-scheduled":s.toLowerCase().includes("closed")?"epn-closed":"epn-pending");
+const formatDate=(value:string)=>/^\\d{4}-\\d{2}-\\d{2}$/.test(value)?new Date(value+"T12:00:00").toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"}):value;
 const isOngoing=(n:{status:string;applicationStart?:string;lastDate?:string})=>{
  const s=n.status.toLowerCase();
  if(/closed|expired|completed|result declared/.test(s)) return false;
@@ -55,13 +56,14 @@ const isOngoing=(n:{status:string;applicationStart?:string;lastDate?:string})=>{
 };
 export default function Home(){
  const [region,setRegion]=useState("National");const [query,setQuery]=useState("");const [category,setCategory]=useState("All");const rows=region==="Jharkhand"?jharkhand:national;
- const cats=["All",...Array.from(new Set(rows.map(n=>n.category)))];
- const filtered=useMemo(()=>rows.filter(n=>(category==="All"||n.category===category)&&(n.exam+" "+n.body).toLowerCase().includes(query.toLowerCase())),[rows,category,query]);
- const live=updates.filter(u=>region==="Jharkhand"?/jhar|jpsc|jssc|jharkhand/i.test(u.body+" "+u.title):true);
- const renderRows=[...filtered,...live.map(u=>({exam:u.title,body:u.body,category:u.category,notification:u.publishedAt,lastDate:u.applicationEnd,examDate:u.examDate,status:u.status,official:u.officialUrl,eligibility:u.eligibility,applicationStart:u.applicationStart}))];
+ const isJharkhand=(u:{body:string;title:string})=>/jhar|jpsc|jssc|jharkhand/i.test(u.body+" "+u.title);
+ const live=updates.filter(u=>region==="Jharkhand"?isJharkhand(u):!isJharkhand(u));
+ const cats=["All",...Array.from(new Set([...rows.map(n=>n.category),...live.map(u=>u.category)]))];
+ const baseRows=[...rows.map(n=>({...n,applicationStart:""})),...live.map(u=>({exam:u.title,body:u.body,category:u.category,notification:u.publishedAt,lastDate:u.applicationEnd||"Not announced",examDate:u.examDate,status:u.status,official:u.officialUrl,eligibility:u.eligibility,applicationStart:u.applicationStart}))];
+ const renderRows=useMemo(()=>baseRows.filter(n=>(category==="All"||n.category===category)&&(n.exam+" "+n.body+" "+n.eligibility).toLowerCase().includes(query.toLowerCase())),[region,category,query,updates]);
  const ongoingRows=renderRows.filter(n=>isOngoing(n));
  const upcomingRows=renderRows.filter(n=>!isOngoing(n));
- const renderTable=(list:typeof renderRows)=><div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination / recruitment</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>{list.map((n,i)=><tr key={n.exam+"-"+i}><td><b>{n.exam}</b><small>{n.body}{n.eligibility?" · "+n.eligibility:""}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}</tbody></table>{list.length===0&&<div className="epn-empty">No exams in this section match the selected filters.</div>}</div>;
+ const renderTable=(list:typeof renderRows)=><div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination / recruitment</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>{list.map((n,i)=><tr key={n.exam+"-"+i}><td><b>{n.exam}</b><small>{n.body}{n.eligibility?" · "+n.eligibility:""}</small></td><td>{n.notification}</td><td>{formatDate(n.lastDate)}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}</tbody></table>{list.length===0&&<div className="epn-empty">No exams in this section match the selected filters.</div>}</div>;
  return <main className="epn-page">
  <header className="epn-header"><a className="epn-brand" href="/"><span className="epn-mark">G</span><span>GovExam Tracker<small>OFFICIAL RECRUITMENT WATCH</small></span></a><span className="epn-back">India · Jharkhand</span></header>
  <section className="epn-hero"><div><span className="epn-kicker"><BellRing size={14}/> DAILY NOTIFICATION WATCH</span><h1>Government Exam<br/><em>Notification Tracker</em></h1><p>Track recruitment notices, application windows, exam dates and official announcements across India, with a dedicated Jharkhand tracker.</p><div className="epn-hero-note"><CheckCircle2 size={15}/> Confirmed dates are separated from notifications still awaited.</div></div><div className="epn-hero-icon"><CalendarDays size={66}/><span>2027</span></div></section>
