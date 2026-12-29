@@ -44,7 +44,7 @@ const jharkhand:Notice[]=[
 const portals=[["JPSC","Jharkhand Public Service Commission","https://www.jpsc.gov.in/"],["JSSC","Jharkhand Staff Selection Commission","https://jssc.nic.in/"],["Jharkhand Police","Police recruitment and notices","https://www.jhpolice.gov.in/"],["Jharkhand High Court","Judicial and court staff recruitment","https://jharkhandhighcourt.nic.in/"],["JAC","Jharkhand Academic Council / JTET","https://jac.jharkhand.gov.in/"],["Jharkhand Government","State government department notices","https://www.jharkhand.gov.in/"],["Forest Department","Forest and wildlife recruitment","https://forest.jharkhand.gov.in/"],["Health / JRHMS","Health department and NHM vacancies","https://jrhms.jharkhand.gov.in/"],["Urban Development","Municipal and local-body notices","https://udhd.jharkhand.gov.in/"],["Cooperative Bank","Jharkhand State Cooperative Bank","https://jscb.co.in/"]];
 const updates=(updatesData as {updates?:Array<{id:string;body:string;title:string;category:string;publishedAt:string;summary:string;applicationStart:string;applicationEnd:string;examDate:string;eligibility:string;officialUrl:string;applicationUrl:string;status:string}>}).updates||[];
 const statusClass=(s:string)=>"epn-status "+(s.toLowerCase().includes("open")?"epn-open":s.toLowerCase().includes("published")?"epn-scheduled":s.toLowerCase().includes("closed")?"epn-closed":"epn-pending");
-const formatDate=(value:string)=>/^\\d{4}-\\d{2}-\\d{2}$/.test(value)?new Date(value+"T12:00:00").toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"}):value;
+const formatDate=(value:string)=>/^\d{4}-\d{2}-\d{2}$/.test(value)?new Date(value+"T12:00:00").toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"}):value;
 const isOngoing=(n:{status:string;applicationStart?:string;lastDate?:string})=>{
  const s=n.status.toLowerCase();
  if(/recruitment process ongoing|ongoing/.test(s)) return true;
@@ -53,7 +53,7 @@ const isOngoing=(n:{status:string;applicationStart?:string;lastDate?:string})=>{
  const today=new Date().toISOString().slice(0,10);
  const start=n.applicationStart||"";
  const end=n.lastDate||"";
- return /^\\d{4}-\\d{2}-\\d{2}$/.test(start)&&/^\\d{4}-\\d{2}-\\d{2}$/.test(end)&&start<=today&&today<=end;
+ return /^\d{4}-\d{2}-\d{2}$/.test(start)&&/^\d{4}-\d{2}-\d{2}$/.test(end)&&start<=today&&today<=end;
 };
 export default function Home(){
  const [region,setRegion]=useState("National");const [query,setQuery]=useState("");const [category,setCategory]=useState("All");const rows=region==="Jharkhand"?jharkhand:national;
