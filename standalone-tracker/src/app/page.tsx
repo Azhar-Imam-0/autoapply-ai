@@ -1,5 +1,5 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, Search, MapPinned } from "lucide-react";
 import updatesData from "./data/updates.json";
 
@@ -47,8 +47,9 @@ const statusClass=(s:string)=>"epn-status "+(s.toLowerCase().includes("open")?"e
 const formatDate=(value:string)=>/^\\d{4}-\\d{2}-\\d{2}$/.test(value)?new Date(value+"T12:00:00").toLocaleDateString("en-IN",{day:"2-digit",month:"short",year:"numeric"}):value;
 const isOngoing=(n:{status:string;applicationStart?:string;lastDate?:string})=>{
  const s=n.status.toLowerCase();
+ if(/recruitment process ongoing|ongoing/.test(s)) return true;
  if(/closed|expired|completed|result declared/.test(s)) return false;
- if(/ongoing|application open|applications open|accepting applications|registration open/.test(s)) return true;
+ if(/application open|applications open|accepting applications|registration open/.test(s)) return true;
  const today=new Date().toISOString().slice(0,10);
  const start=n.applicationStart||"";
  const end=n.lastDate||"";
@@ -60,7 +61,7 @@ export default function Home(){
  const live=updates.filter(u=>region==="Jharkhand"?isJharkhand(u):!isJharkhand(u));
  const cats=["All",...Array.from(new Set([...rows.map(n=>n.category),...live.map(u=>u.category)]))];
  const baseRows=[...rows.map(n=>({...n,applicationStart:""})),...live.map(u=>({exam:u.title,body:u.body,category:u.category,notification:u.publishedAt,lastDate:u.applicationEnd||"Not announced",examDate:u.examDate,status:u.status,official:u.officialUrl,eligibility:u.eligibility,applicationStart:u.applicationStart}))];
- const renderRows=useMemo(()=>baseRows.filter(n=>(category==="All"||n.category===category)&&(n.exam+" "+n.body+" "+n.eligibility).toLowerCase().includes(query.toLowerCase())),[region,category,query,updates]);
+ const renderRows=baseRows.filter(n=>(category==="All"||n.category===category)&&(n.exam+" "+n.body+" "+n.eligibility).toLowerCase().includes(query.toLowerCase()));
  const ongoingRows=renderRows.filter(n=>isOngoing(n));
  const upcomingRows=renderRows.filter(n=>!isOngoing(n));
  const renderTable=(list:typeof renderRows)=><div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination / recruitment</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>{list.map((n,i)=><tr key={n.exam+"-"+i}><td><b>{n.exam}</b><small>{n.body}{n.eligibility?" · "+n.eligibility:""}</small></td><td>{n.notification}</td><td>{formatDate(n.lastDate)}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}</tbody></table>{list.length===0&&<div className="epn-empty">No exams in this section match the selected filters.</div>}</div>;
