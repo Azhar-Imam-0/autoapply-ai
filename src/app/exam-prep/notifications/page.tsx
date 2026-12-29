@@ -4,10 +4,10 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { ArrowUpRight, BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search } from "lucide-react";
 
-type Notice = { exam: string; body: string; category: string; notification: string; lastDate: string; examDate: string; status: "Scheduled" | "Applications closed" | "Awaiting calendar"; official: string; detail?: string };
+type Notice = { exam: string; body: string; category: string; notification: string; lastDate: string; examDate: string; status: "Schedule published" | "Applications open" | "Applications closed" | "Awaiting calendar"; official: string; detail?: string };
 
 const notices: Notice[] = [
-  { exam: "Civil Services Examination (Prelims)", body: "UPSC", category: "UPSC", notification: "13 Jan 2027", lastDate: "02 Feb 2027", examDate: "23 May 2027", status: "Scheduled", official: "https://upsc.gov.in/" },
+  { exam: "Civil Services Examination (Prelims)", body: "UPSC", category: "UPSC", notification: "13 Jan 2027", lastDate: "02 Feb 2027", examDate: "23 May 2027", status: "Schedule published", official: "https://upsc.gov.in/" },
   { exam: "Indian Forest Service (Prelims)", body: "UPSC", category: "UPSC", notification: "13 Jan 2027", lastDate: "02 Feb 2027", examDate: "23 May 2027", status: "Scheduled", official: "https://upsc.gov.in/" },
   { exam: "Indian Economic Service / Indian Statistical Service", body: "UPSC", category: "UPSC", notification: "10 Feb 2027", lastDate: "02 Mar 2027", examDate: "18 Jun 2027", status: "Scheduled", official: "https://upsc.gov.in/" },
   { exam: "Central Armed Police Forces (ACs)", body: "UPSC", category: "Defence", notification: "17 Feb 2027", lastDate: "09 Mar 2027", examDate: "04 Jul 2027", status: "Scheduled", official: "https://upsc.gov.in/" },
@@ -55,7 +55,7 @@ const portals = [
 ];
 
 const categories = ["All", "UPSC", "SSC", "Banking", "Railways", "Insurance", "Defence", "Teaching", "State PSC"];
-const statusClass = (status: Notice["status"]) => status === "Scheduled" ? "epn-status epn-scheduled" : status === "Applications closed" ? "epn-status epn-closed" : "epn-status epn-pending";
+const statusClass = (status: Notice["status"]) => status === "Applications open" ? "epn-status epn-open" : status === "Schedule published" ? "epn-status epn-scheduled" : status === "Applications closed" ? "epn-status epn-closed" : "epn-status epn-pending";
 
 export default function GovernmentNotificationsPage() {
   const [category, setCategory] = useState("All");
@@ -68,7 +68,7 @@ export default function GovernmentNotificationsPage() {
     <section className="epn-hero"><div><span className="epn-kicker"><BellRing size={14}/> 2027 EXAM WATCH</span><h1>Government Exam<br/><em>Notification Tracker</em></h1><p>One place to track recruitment notices, application windows and exam dates. Dates are shown only when published by the recruiting authority.</p><div className="epn-hero-note"><CheckCircle2 size={15}/> Officially published dates are separated from schedules still awaited.</div></div><div className="epn-hero-icon"><CalendarDays size={66}/><span>2027</span></div></section>
     <div className="epn-stats"><div><b>{notices.length}</b><span>Exams tracked</span></div><div><b>{announced}</b><span>With official schedule dates</span></div><div><b>{notices.length-announced}</b><span>Awaiting 2027 calendar</span></div></div>
     <section className="epn-section"><div className="epn-section-heading"><div><span className="epn-kicker">LIVE TRACKER</span><h2>2027 notifications & exam dates</h2><p>UPSC dates are taken from its 2027 annual programme. Other bodies remain marked “Awaiting calendar” until their official 2027 schedule is available.</p></div><a className="epn-calendar-source" href="https://upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf" target="_blank" rel="noreferrer"><FileText size={15}/> UPSC 2027 Calendar <ExternalLink size={13}/></a></div>
-      <div className="epn-filters"><label className="epn-search"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search exam or recruiting body"/></label><select value={category} onChange={e=>setCategory(e.target.value)} aria-label="Filter category">{categories.map(c=><option key={c}>{c}</option>)}</select><select value={status} onChange={e=>setStatus(e.target.value)} aria-label="Filter status">{["All","Scheduled","Applications closed","Awaiting calendar"].map(s=><option key={s}>{s}</option>)}</select></div>
+      <div className="epn-filters"><label className="epn-search"><Search size={16}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search exam or recruiting body"/></label><select value={category} onChange={e=>setCategory(e.target.value)} aria-label="Filter category">{categories.map(c=><option key={c}>{c}</option>)}</select><select value={status} onChange={e=>setStatus(e.target.value)} aria-label="Filter status">{["All","Applications open","Schedule published","Applications closed","Awaiting calendar"].map(s=><option key={s}>{s}</option>)}</select></div>
       <div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>{filtered.map(n=><tr key={n.exam}><td><b>{n.exam}</b><small>{n.body}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}</tbody></table>{filtered.length===0&&<div className="epn-empty">No exams match these filters.</div>}</div>
       <p className="epn-disclaimer"><Clock3 size={14}/> “Awaiting calendar” means no 2027 date is being claimed here. Always confirm eligibility, vacancies, fee and application dates in the latest official notification.</p>
     </section>
