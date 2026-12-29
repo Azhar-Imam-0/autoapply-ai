@@ -195,6 +195,21 @@
       "officialUrl": "https://www.jpsc.gov.in/exam_files.php?id=13039",
       "applicationUrl": "https://www.jpsc.gov.in/exam_files.php?id=13039",
       "status": "Recruitment process ongoing – application stage closed"
+    },
+    {
+      "id": "upsc-cbi-dsp-ldce-2027",
+      "body": "UPSC",
+      "title": "CBI (DSP) Limited Departmental Competitive Examination, 2027",
+      "category": "UPSC / Departmental",
+      "publishedAt": "16 Dec 2026",
+      "summary": "UPSC Annual Calendar 2027 lists notification on 16 Dec 2026, application deadline 05 Jan 2027 and examination on 27 Feb 2027. This is a Limited Departmental Competitive Examination, not an open direct-recruitment exam for all graduates; only candidates meeting the service/department eligibility in the notice should apply.",
+      "applicationStart": "2026-12-16",
+      "applicationEnd": "2027-01-05",
+      "examDate": "27 Feb 2027",
+      "eligibility": "LDCE – restricted to eligible departmental/service candidates; not a general public exam",
+      "officialUrl": "https://upsc.gov.in/examination-calendar/",
+      "applicationUrl": "https://upsconline.nic.in/",
+      "status": "Applications open – LDCE eligibility restrictions apply"
     }
   ]
 }
