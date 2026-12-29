@@ -80,3 +80,15 @@
 .epn-notification-unread .epn-notification-dot{background:#16845a}
 .epn-notification-empty{padding:20px;text-align:center;font-size:10px;color:#829087}
 @media(max-width:600px){.epn-header-actions{gap:8px}.epn-notification-bell{width:35px;height:35px}.epn-notification-panel{right:-4px}}
+
+
+/* Folder navigation and manual agent refresh */
+.epn-folder-nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:0 0 28px;padding:10px;background:#fff;border:1px solid #e3ebe5;border-radius:13px}
+.epn-folder-nav a,.epn-refresh-button{display:inline-flex;align-items:center;gap:8px;padding:11px 14px;border:1px solid #e3ebe5;border-radius:9px;background:#f8fbf9;color:#285b40;text-decoration:none;font-size:11px;font-weight:800}
+.epn-folder-nav a:hover{background:#edf7f0;border-color:#b9d9c3}
+.epn-refresh-button{margin-left:auto;background:#176c49;border-color:#176c49;color:white;cursor:pointer}
+.epn-refresh-button:disabled{opacity:.65;cursor:wait}
+.epn-refresh-message{margin:-16px 2px 20px;color:#68776d;font-size:10px}
+.epn-spin{animation:epn-spin 1s linear infinite}
+@keyframes epn-spin{to{transform:rotate(360deg)}}
+@media(max-width:600px){.epn-folder-nav{gap:6px}.epn-folder-nav a,.epn-refresh-button{padding:9px 10px;font-size:10px}.epn-refresh-button{margin-left:0}}
