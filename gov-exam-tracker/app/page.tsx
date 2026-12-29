@@ -2,8 +2,11 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { ArrowUpRight, BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search } from "lucide-react";
+import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search } from "lucide-react";
+import updateFeed from "../data/updates.json";
 
+type Update = { id: string; body: string; title: string; category: string; publishedAt: string; summary: string; applicationStart: string; applicationEnd: string; examDate: string; eligibility: string; officialUrl: string; applicationUrl: string; status: string };
+const verifiedUpdates = updateFeed.updates as Update[];
 type Notice = { exam: string; body: string; category: string; notification: string; lastDate: string; examDate: string; status: "Schedule published" | "Applications open" | "Applications closed" | "Awaiting calendar"; official: string; detail?: string };
 
 const notices: Notice[] = [
@@ -64,7 +67,7 @@ export default function GovernmentNotificationsPage() {
   const filtered = useMemo(() => notices.filter((n) => (category === "All" || n.category === category) && (status === "All" || n.status === status) && (n.exam + " " + n.body).toLowerCase().includes(query.toLowerCase())), [category, status, query]);
   const announced = notices.filter((n) => n.status !== "Awaiting calendar").length;
   return <main className="epn-page">
-    <header className="epn-header"><Link href="/" className="epn-brand"><span className="epn-mark">E</span><span>ExamPath<small>GOVERNMENT EXAM PREP</small></span></Link><Link href="/" className="epn-back">Back to ExamPath <ArrowUpRight size={15}/></Link></header>
+    <header className="epn-header"><div className="epn-brand"><span className="epn-mark">G</span><span>GovExam Tracker<small>OFFICIAL NOTIFICATION WATCH</small></span></div><span className="epn-header-date">India · Updated {updateFeed.lastChecked}</span></header>
     <section className="epn-hero"><div><span className="epn-kicker"><BellRing size={14}/> 2027 EXAM WATCH</span><h1>Government Exam<br/><em>Notification Tracker</em></h1><p>One place to track recruitment notices, application windows and exam dates. Dates are shown only when published by the recruiting authority.</p><div className="epn-hero-note"><CheckCircle2 size={15}/> Officially published dates are separated from schedules still awaited.</div></div><div className="epn-hero-icon"><CalendarDays size={66}/><span>2027</span></div></section>
     <div className="epn-stats"><div><b>{notices.length}</b><span>Exams tracked</span></div><div><b>{announced}</b><span>With official schedule dates</span></div><div><b>{notices.length-announced}</b><span>Awaiting 2027 calendar</span></div></div>
     <section className="epn-section"><div className="epn-section-heading"><div><span className="epn-kicker">LIVE TRACKER</span><h2>2027 notifications & exam dates</h2><p>UPSC dates are taken from its 2027 annual programme. Other bodies remain marked “Awaiting calendar” until their official 2027 schedule is available.</p></div><a className="epn-calendar-source" href="https://upsc.gov.in/uploads/2026/06/Calendar-Year-2027-Engl-200526.pdf" target="_blank" rel="noreferrer"><FileText size={15}/> UPSC 2027 Calendar <ExternalLink size={13}/></a></div>
@@ -72,7 +75,17 @@ export default function GovernmentNotificationsPage() {
       <div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>{filtered.map(n=><tr key={n.exam}><td><b>{n.exam}</b><small>{n.body}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}</tbody></table>{filtered.length===0&&<div className="epn-empty">No exams match these filters.</div>}</div>
       <p className="epn-disclaimer"><Clock3 size={14}/> “Awaiting calendar” means no 2027 date is being claimed here. Always confirm eligibility, vacancies, fee and application dates in the latest official notification.</p>
     </section>
+    <section className="epn-section">
+      <div className="epn-section-heading"><div><span className="epn-kicker">LATEST VERIFIED UPDATES</span><h2>Recruitment announcements</h2><p>New notices, corrigenda and recruitment updates verified against official source documents. Latest check: {updateFeed.lastChecked}.</p></div></div>
+      <div className="epn-updates-list">{verifiedUpdates.map(u=><article className="epn-update-card" key={u.id}>
+        <div className="epn-update-top"><span className="epn-update-body">{u.body}</span><span className="epn-update-status">{u.status}</span><time>{u.publishedAt}</time></div>
+        <h3>{u.title}</h3><p>{u.summary}</p>
+        <div className="epn-update-meta"><span><b>Apply from:</b> {u.applicationStart}</span><span><b>Last date:</b> {u.applicationEnd}</span><span><b>Exam:</b> {u.examDate}</span></div>
+        <p className="epn-update-eligibility"><b>Eligibility:</b> {u.eligibility}</p>
+        <div className="epn-update-links"><a href={u.officialUrl} target="_blank" rel="noreferrer">Official notice <ExternalLink size={13}/></a><a href={u.applicationUrl} target="_blank" rel="noreferrer">Recruitment / application page <ExternalLink size={13}/></a></div>
+      </article>)}</div>
+    </section>
     <section className="epn-section epn-portals-section"><div className="epn-section-heading"><div><span className="epn-kicker">SEPARATE OFFICIAL LINKS DIRECTORY</span><h2>Official websites & application portals</h2><p>Use these recruiting-authority websites for original notifications, PDFs, application forms, admit cards and results.</p></div></div><div className="epn-portal-grid">{portals.map(([name, desc, url])=><a className="epn-portal" href={url} target="_blank" rel="noreferrer" key={name}><span><b>{name}</b><small>{desc}</small></span><ExternalLink size={16}/></a>)}</div></section>
-    <footer className="epn-footer"><span>ExamPath · Government Exam Notification Tracker 2027</span><span>Last checked: 29 December 2026 · Verify every notice on the official portal.</span></footer>
+    <footer className="epn-footer"><span>GovExam Tracker · Government Recruitment Notifications</span><span>Last checked: {updateFeed.lastChecked} · Always verify dates and eligibility on the official portal.</span></footer>
   </main>;
 }
