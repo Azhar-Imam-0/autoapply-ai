@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { redirect } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search, RefreshCw, FolderOpen } from "lucide-react";
 import updateFeed from "../data/updates.json";
@@ -178,5 +179,4 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
   </main>;
 }
 
-import { redirect } from "next/navigation";
 export default function HomePage() { redirect("/all-india-exams"); }
