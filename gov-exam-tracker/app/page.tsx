@@ -6,13 +6,14 @@ import { useEffect, useMemo, useState } from "react";
 import { BellRing, CalendarDays, CheckCircle2, Clock3, ExternalLink, FileText, Search, RefreshCw, FolderOpen } from "lucide-react";
 import updateFeed from "../data/updates.json";
 import sourceMonitorFeed from "../data/source-monitor.json";
+import directoryFeed from "../data/exam-directory.json";
 
 type Update = { id: string; body: string; title: string; category: string; publishedAt: string; summary: string; applicationStart: string; applicationEnd: string; examDate: string; eligibility: string; officialUrl: string; applicationUrl: string; status: string };
 const verifiedUpdates = updateFeed.updates as Update[];
 type SourceLead = { id: string; source: string; title: string; url: string; detectedAt: string; reviewStatus: string };
 type SourceStatus = { name: string; url: string; status: string; matchingLinks?: number; newLinks?: number; error?: string };
 const sourceMonitor = sourceMonitorFeed as { lastChecked: string | null; note: string; firstRunBaseline: boolean; sources: SourceStatus[]; alerts: SourceLead[] };
-type Notice = { exam: string; body: string; category: string; notification: string; applicationStart?: string; lastDate: string; feeDeadline?: string; vacancies?: string; examDuration?: string; examDate: string; status: "Schedule published" | "Advance intimation" | "Applications open" | "Applications closed" | "Awaiting calendar"; official: string; detail?: string };
+type Notice = { id?: string; scope?: string; exam: string; body: string; category: string; notification: string; applicationStart?: string; lastDate: string; feeDeadline?: string; vacancies?: string; examDuration?: string; examDate: string; status: "Schedule published" | "Advance intimation" | "Applications open" | "Applications closed" | "Awaiting calendar"; official: string; detail?: string };
 
 const notices: Notice[] = [
   { exam: "Civil Services Examination (Prelims)", body: "UPSC", category: "UPSC", notification: "13 Jan 2027", lastDate: "02 Feb 2027", examDate: "23 May 2027", status: "Schedule published", official: "https://upsc.gov.in/", feeDeadline: "Not released — detailed notice pending", vacancies: "Not released — detailed notice pending", examDuration: "1 day" },
@@ -44,6 +45,16 @@ const notices: Notice[] = [
   { exam: "JPSC Combined Civil Services", body: "Jharkhand Public Service Commission", category: "State PSC", notification: "Not announced", lastDate: "Not announced", examDate: "Not announced", status: "Awaiting calendar", official: "https://www.jpsc.gov.in/" },
 ];
 
+const directoryNotices = directoryFeed.exams as Notice[];
+const replacedLegacyNames = new Set([
+  "SSC CGL / CHSL / MTS / CPO / GD", "IBPS PO / Clerk (CSA) / SO",
+  "IBPS RRB Officer / Office Assistant", "SBI PO / Junior Associate",
+  "RBI Grade B / Assistant", "NABARD Grade A / B", "LIC AAO / ADO / Assistant",
+  "NIACL AO / Assistant", "RRB NTPC / Group D / ALP / JE", "CTET / UGC NET",
+  "BPSC Combined Competitive Examination", "JPSC Combined Civil Services"
+]);
+const allNotices = [...notices.filter((item) => !replacedLegacyNames.has(item.exam)), ...directoryNotices.filter((item) => item.id !== "sebi-a")];
+
 const portals = [
   ["UPSC", "Union Public Service Commission", "https://upsc.gov.in/"],
   ["SSC", "Staff Selection Commission", "https://ssc.gov.in/"],
@@ -62,7 +73,7 @@ const portals = [
   ["UPSC Apply", "UPSC online application portal", "https://upsconline.nic.in/"],
 ];
 
-const categories = ["All", "UPSC", "SSC", "Banking", "Railways", "Insurance", "Defence", "Teaching", "State PSC"];
+const categories = ["All", "UPSC", "SSC", "Banking", "Regulators", "Railways", "Insurance", "Defence", "Teaching", "Research / Science", "PSU / Technical", "Central Recruitment", "Postal"];
 const statusClass = (status: string) => status === "Applications open" ? "epn-status epn-open" : status === "Schedule published" ? "epn-status epn-scheduled" : status === "Advance intimation" ? "epn-status epn-intimation" : status === "Applications closed" ? "epn-status epn-closed" : "epn-status epn-pending";
 
 const NOTIFICATION_SEEN_KEY = "govexamtracker-seen-notification-ids-v1";
@@ -98,7 +109,7 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
   return <main className="epn-page">
     <header className="epn-header"><div className="epn-brand"><span className="epn-mark">G</span><span>GovExam Tracker<small>OFFICIAL NOTIFICATION WATCH</small></span></div><div className="epn-header-actions"><span className="epn-header-date">India · Updated {updateFeed.lastChecked}</span><div className="epn-notification-wrap"><button type="button" className="epn-notification-bell" aria-label={unreadUpdates.length ? `${unreadUpdates.length} unread notifications` : "Notifications"} aria-expanded={notificationOpen} onClick={() => setNotificationOpen((open) => !open)}><BellRing size={19}/>{unreadUpdates.length > 0 && <span className="epn-notification-count">{unreadUpdates.length > 99 ? "99+" : unreadUpdates.length}</span>}</button>{notificationOpen && <div className="epn-notification-panel"><div className="epn-notification-panel-head"><div><b>Notifications</b><small>{unreadUpdates.length ? `${unreadUpdates.length} new update${unreadUpdates.length === 1 ? "" : "s"}` : "You are all caught up"}</small></div><button type="button" onClick={markAllNotificationsRead} disabled={unreadUpdates.length === 0}>Mark all as read</button></div>{verifiedUpdates.length === 0 ? <p className="epn-notification-empty">No recruitment updates yet.</p> : <div className="epn-notification-items">{verifiedUpdates.slice(0, 6).map((item) => <a href={item.officialUrl} target="_blank" rel="noreferrer" key={item.id} className={unreadUpdates.some((unread) => unread.id === item.id) ? "epn-notification-item epn-notification-unread" : "epn-notification-item"} onClick={() => { if (!seenNotificationIds?.includes(item.id)) { const next = [...(seenNotificationIds ?? []), item.id]; setSeenNotificationIds(next); try { window.localStorage.setItem(NOTIFICATION_SEEN_KEY, JSON.stringify(next)); } catch {} } }}><span className="epn-notification-dot"/><span><b>{item.title}</b><small>{item.body} · {item.publishedAt}</small></span></a>)}</div>}</div>}</div></div></header>
     <section className="epn-hero"><div><span className="epn-kicker"><BellRing size={14}/> YOUR GOVERNMENT EXAM DASHBOARD · 2027</span><h1>Find your next<br/><em>government opportunity.</em></h1><p>Track verified notifications, application windows and exam dates across central, banking, regulatory and state recruitments.</p><div className="epn-hero-note"><CheckCircle2 size={15}/> Official dates are separated from tentative or awaited information.</div></div><div className="epn-hero-icon"><CalendarDays size={58}/><span>2027</span></div></section>
-    <div className="epn-stats"><div><b>{notices.length}</b><span>Exams tracked</span></div><div><b>{announced}</b><span>With official schedule dates</span></div><div><b>{notices.length-announced}</b><span>Awaiting 2027 calendar</span></div></div>
+    <div className="epn-stats"><div><b>{allNotices.length}</b><span>Exams tracked</span></div><div><b>{announced}</b><span>With official schedule dates</span></div><div><b>{notices.length-announced}</b><span>Awaiting 2027 calendar</span></div></div>
     <nav className="epn-folder-nav" aria-label="Exam tracker folders">
       <a className={activePage === "all-india" ? "epn-folder-active" : ""} href="/all-india-exams"><FolderOpen size={16}/> All India Govt Exams</a>
       <a className={activePage === "jharkhand" ? "epn-folder-active" : ""} href="/jharkhand-exams"><FolderOpen size={16}/> Jharkhand Exams</a>
@@ -114,16 +125,7 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
     {activePage === "jharkhand" && <section className="epn-section" id="jharkhand-exams">
       <div className="epn-section-heading"><div><span className="epn-kicker">STATE RECRUITMENT TRACKER</span><h2>Jharkhand Government Exams</h2><p>JPSC, JSSC and Jharkhand department recruitments. Entries marked “Awaiting calendar” are exam streams to monitor, not claims that a notification is currently open.</p></div><a className="epn-calendar-source" href="https://www.jssc.nic.in/" target="_blank" rel="noreferrer"><FileText size={15}/> JSSC official portal <ExternalLink size={13}/></a></div>
       <div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination / recruitment</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>
-        {[
-          ...notices.filter(n=>n.category==="State PSC"&&n.body.includes("Jharkhand")),
-          {exam:"JSSC Combined Graduate Level (JGGLCCE)",body:"Jharkhand Staff Selection Commission",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.jssc.nic.in/"},
-          {exam:"JSSC Intermediate Level recruitment",body:"Jharkhand Staff Selection Commission",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.jssc.nic.in/"},
-          {exam:"Jharkhand Police Constable recruitment",body:"Jharkhand Police / JSSC",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.jssc.nic.in/"},
-          {exam:"Jharkhand Excise Constable recruitment",body:"Jharkhand Staff Selection Commission",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.jssc.nic.in/"},
-          {exam:"Jharkhand Forest Guard recruitment",body:"Jharkhand Staff Selection Commission / Forest Department",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.jssc.nic.in/"},
-          {exam:"Jharkhand Graduate Trained Teacher recruitment",body:"Jharkhand Staff Selection Commission",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.jssc.nic.in/"},
-          {exam:"Jharkhand PGT Teacher recruitment",body:"Jharkhand Staff Selection Commission",category:"State PSC",notification:"Not announced",lastDate:"Not announced",examDate:"Not announced",status:"Awaiting calendar",official:"https://www.jssc.nic.in/"}
-        ].filter(n=>(category==="All"||category==="State PSC")&&(status==="All"||n.status===status)&&(n.exam+" "+n.body).toLowerCase().includes(query.toLowerCase())).map(n=><tr key={n.exam}><td><b>{n.exam}</b><small>{n.body}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}
+        {allNotices.filter(n=>n.scope==="jharkhand").filter(n=>(category==="All"||category==="State PSC")&&(status==="All"||n.status===status)&&(n.exam+" "+n.body).toLowerCase().includes(query.toLowerCase())).map(n=><tr key={n.exam}><td><b>{n.exam}</b><small>{n.body}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}
       </tbody></table></div>
       <p className="epn-disclaimer"><Clock3 size={14}/> Jharkhand vacancies, domicile/reservation rules, local-language requirements and dates must be confirmed from the relevant JPSC/JSSC department notification. This directory does not imply an active application window.</p>
     </section>}
@@ -139,14 +141,7 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
           <span className="epn-open-apps-count">3 applications</span>
         </div>
         <div className="epn-open-apps-list">
-          <article className="epn-open-app-card">
-            <div className="epn-open-app-top"><span className="epn-open-app-status">APPLICATION OPEN</span><span className="epn-open-app-deadline">Deadline · 31 Dec 2026</span></div>
-            <div className="epn-open-app-title-row"><div><span className="epn-open-app-org">Bihar Public Service Commission</span><h4>Assistant Education Development Officer (AEDO)</h4><span className="epn-open-app-advt">Advertisement 16/2026</span></div><span className="epn-open-app-vacancies">935 <small>vacancies</small></span></div>
-            <div className="epn-open-app-facts"><span>Pay Level 5</span><span>Graduate in any discipline</span><span>Fee deadline · 30 Dec</span></div>
-            <div className="epn-open-app-match"><span className="epn-open-app-match-label">PROFILE MATCH</span><b>Age and graduation requirements appear to match.</b><p>Your B.F.Tech degree and 77% marks meet the stated graduation requirement. Your age is within the unreserved male upper-age limit.</p></div>
-            <details className="epn-open-app-details"><summary>Important conditions before applying</summary><p>This is a Bihar state recruitment. Do not claim Jharkhand OBC reservation unless you independently satisfy Bihar's category rules. Confirm Indian citizenship and the notification's age reference dates (minimum age 01.08.2026; maximum-age clause states 01.08.2025).</p></details>
-            <div className="epn-open-app-actions"><a className="epn-apply-primary" href="https://bpsconline.bihar.gov.in/candidate/login" target="_blank" rel="noreferrer">Apply online <ExternalLink size={14}/></a><a href="https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf" target="_blank" rel="noreferrer">Read notification <FileText size={14}/></a></div>
-          </article>
+          
           <article className="epn-open-app-card">
             <div className="epn-open-app-top"><span className="epn-open-app-status">APPLICATION OPEN</span><span className="epn-open-app-deadline">Deadline · 11 Jan 2027</span></div>
             <div className="epn-open-app-title-row"><div><span className="epn-open-app-org">National Bank for Agriculture and Rural Development</span><h4>Assistant Manager · Grade A (RDBS General)</h4><span className="epn-open-app-advt">Recruitment 2026</span></div><span className="epn-open-app-vacancies">158 <small>all streams</small></span></div>
