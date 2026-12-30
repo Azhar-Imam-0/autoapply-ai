@@ -2259,6 +2259,20 @@
       "status": "Awaiting calendar",
       "official": "https://cghs.gov.in/",
       "detail": "Recurring or ad-hoc recruitment route. No active notification or date is implied. Verify the current advertisement and post-wise eligibility on the official recruiting authority website."
+    },
+    {
+      "id": "lic-assistant",
+      "scope": "central",
+      "exam": "LIC Assistant recruitment",
+      "body": "Life Insurance Corporation",
+      "category": "Insurance",
+      "notification": "Not announced",
+      "applicationStart": "—",
+      "lastDate": "Not announced",
+      "examDate": "Not announced",
+      "status": "Awaiting calendar",
+      "official": "https://licindia.in/careers",
+      "detail": "Ad-hoc recruitment route; no active notification or date is implied. Verify the current advertisement and eligibility on the official LIC careers portal."
     }
   ]
 }
