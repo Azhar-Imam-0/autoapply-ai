@@ -51,16 +51,17 @@ export function SEBIMockTests() {
     const timer = window.setInterval(() => {
       setRemaining(current => {
         const left = current[activePaper];
-        if (left <= 1) {
-          window.clearInterval(timer);
-          if (activePaper === 1) { setActivePaper(2); setActiveSection("commerce_accountancy"); return { ...current, 1: 0 }; }
-          setSubmitted(true); return { ...current, 2: 0 };
-        }
+        if (left <= 1) { window.clearInterval(timer); return { ...current, [activePaper]: 0 }; }
         return { ...current, [activePaper]: left - 1 };
       });
     }, 1000);
     return () => window.clearInterval(timer);
   }, [started, submitted, activePaper]);
+  useEffect(() => {
+    if (!started || submitted) return;
+    if (activePaper === 1 && remaining[1] === 0) { setActivePaper(2); setActiveSection("commerce_accountancy"); }
+    if (activePaper === 2 && remaining[2] === 0) setSubmitted(true);
+  }, [remaining, started, submitted, activePaper]);
   const sections = activePaper === 1 ? PAPER_I : PAPER_II;
   const sectionQuestions = questions.filter(q => q.section === activeSection);
   const score = questions.reduce((total, q) => answers[q.id] === undefined ? total : total + (answers[q.id] === q.correct_option ? q.marks : -q.negative_marks), 0);
@@ -68,7 +69,7 @@ export function SEBIMockTests() {
   if (!paper) return <main className="ep-library">
     <header className="ep-library-top"><Link href="/exam-prep/sebi-grade-a">← SEBI Grade A</Link><b>Phase I · Full-length mocks</b></header>
     <section className="ep-page-heading"><span className="ep-eyebrow">GENERAL STREAM · PHASE I</span><h1>SEBI Grade A Mock Tests</h1>
-      <p>Each full mock: 130 questions · 200 marks · 100 minutes · 1/4 negative marking.</p>
+      <p>Each full mock: 130 questions · 200 marks · 100 minutes · 1/4 negative marking. Paper I cut-off: 30%; Paper II: 40%; aggregate: 40%.</p>
       {loading ? <p>Loading published mock tests…</p> : error ? <p className="ep-inline-note">{error}</p> : papers.length ? <div className="ep-subject-list">{papers.map(p => <button className="ep-subject-row" key={p.id} onClick={() => loadPaper(p)}><b>{p.title}</b><span>{p.total_questions} questions · {p.duration_minutes} min</span><span>Start mock →</span></button>)}</div> : <p>Mocks are being prepared and will appear here only after content and answer-key validation.</p>}
     </section>
   </main>;
@@ -77,7 +78,7 @@ export function SEBIMockTests() {
     <section className="ep-page-heading">
       <span className="ep-eyebrow">PAPER {activePaper} · {activePaper === 1 ? "60 MINUTES" : "40 MINUTES"}</span>
       <h1>{submitted ? "Mock submitted" : started ? "Mock in progress" : "Ready to begin?"}</h1>
-      <p>Paper I: 80 questions / 100 marks · Paper II: 50 questions / 100 marks · Wrong answer: −1/4 of question marks.</p>
+      <p>Paper I: 80 questions / 100 marks / 60 minutes · Paper II: 50 questions / 100 marks / 40 minutes. Minimum cut-offs: Paper I 30%, Paper II 40%, aggregate 40%. Wrong answer: −1/4 of question marks.</p>
       <div style={{ display: "flex", gap: 16, flexWrap: "wrap", fontWeight: 800 }}><span>Paper I: {format(remaining[1])}</span><span>Paper II: {format(remaining[2])}</span></div>
       {!started && !submitted && <button className="ep-primary-link" onClick={() => setStarted(true)}>Start 100-minute mock</button>}
       {started && !submitted && <button className="ep-primary-link" onClick={() => setSubmitted(true)}>Submit full mock</button>}
