@@ -94,7 +94,7 @@ def read_json(path, default):
 
 def fetch_links(name, page_url):
     request = Request(page_url, headers={"User-Agent": "GovExamTracker-OfficialNoticeMonitor/1.0 (+https://github.com/Azhar-Imam-0/autoapply-ai)"})
-    with urlopen(request, timeout=25) as response:
+    with urlopen(request, timeout=10) as response:
         content_type = response.headers.get("Content-Type", "")
         raw = response.read(4_000_000)
         charset = "utf-8"
