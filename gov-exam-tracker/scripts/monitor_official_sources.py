@@ -29,9 +29,42 @@ SOURCES = [
     ("SEBI", "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes"),
     ("NABARD", "https://www.nabard.org/careers-notices1.aspx"),
     ("SBI", "https://sbi.bank.in/web/careers/current-openings"),
+    ("PFRDA", "https://www.pfrda.org.in/web/pfrda/vacancies"),
+    ("IRDAI", "https://irdai.gov.in/careers"),
+    ("IFSCA", "https://ifsca.gov.in/Jobs"),
+    ("SIDBI", "https://www.sidbi.in/en/careers"),
+    ("NHB", "https://nhb.org.in/careers/"),
+    ("ECGC", "https://www.ecgc.in/"),
+    ("RRB", "https://www.rrbcdg.gov.in/"),
+    ("NTA", "https://nta.ac.in/"),
+    ("CTET", "https://ctet.nic.in/"),
+    ("KVS", "https://kvsangathan.nic.in/"),
+    ("NVS", "https://navodaya.gov.in/"),
+    ("NESTS", "https://nests.tribal.gov.in/"),
+    ("DRDO", "https://drdo.gov.in/"),
+    ("DRDO RAC", "https://rac.gov.in/"),
+    ("ISRO", "https://www.isro.gov.in/Careers.html"),
+    ("BARC", "https://www.barc.gov.in/careers.html"),
+    ("ASRB", "https://asrb.org.in/"),
+    ("FCI", "https://fci.gov.in/"),
+    ("India Post", "https://www.indiapost.gov.in/"),
+    ("ESIC", "https://www.esic.gov.in/recruitments"),
+    ("NHAI", "https://nhai.gov.in/"),
+    ("ICMR", "https://www.icmr.gov.in/"),
+    ("CSIR", "https://www.csir.res.in/"),
+    ("NPCIL", "https://www.npcilcareers.co.in/"),
+    ("ONGC", "https://ongcindia.com/"),
+    ("IOCL", "https://iocl.com/latest-job-opening"),
+    ("NTPC", "https://careers.ntpc.co.in/"),
+    ("BHEL", "https://careers.bhel.in/"),
+    ("SAIL", "https://sailcareers.com/"),
+    ("Coal India", "https://www.coalindia.in/"),
+    ("AAI", "https://www.aai.aero/en/careers"),
+    ("FSSAI", "https://www.fssai.gov.in/"),
     ("JPSC", "https://www.jpsc.gov.in/"),
     ("JSSC", "https://jssc.nic.in/"),
-    ("BPSC", "https://bpsc.bihar.gov.in/"),
+    ("Jharkhand Government", "https://www.jharkhand.gov.in/"),
+    ("Jharkhand High Court", "https://jharkhandhighcourt.nic.in/"),
 ]
 
 class Links(HTMLParser):
@@ -84,7 +117,16 @@ def fetch_links(name, page_url):
         if host != base_host and not host.endswith("." + base_host):
             continue
         label = title or parsed.path.rsplit("/", 1)[-1] or name
-        if KEYWORDS.search(label) or KEYWORDS.search(parsed.path):
+        # Career landing pages contain navigation, brand, benefits and historic
+        # documents. Keep only links with a meaningful recruitment-related label
+        # or a clearly named notice file; discard generic UI labels and UUIDs.
+        if len(label.strip()) < 5 or re.fullmatch(r"[0-9a-f-]{24,}", label.strip(), re.I):
+            continue
+        if re.fullmatch(r"(back|home|english|hindi|brand|benefits|employee onboarding|current openings|contact us|about us)", label.strip(), re.I):
+            continue
+        if re.search(r"/web/careers/(?:$|best-in-class-benefits|brand-sbi|employee-onboarding)", absolute, re.I):
+            continue
+        if KEYWORDS.search(label) or re.search(r"(?:advert|recruit|vacan|notification|notice|exam|career|corrigend|result|selection|interview)", parsed.path, re.I):
             found[absolute] = {"title": label[:240], "url": absolute}
     return sorted(found.values(), key=lambda item: (item["title"].lower(), item["url"]))[:500]
 
