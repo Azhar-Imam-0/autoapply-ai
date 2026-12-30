@@ -89,6 +89,7 @@ export function BPSCAEDOMockTests() {
       <article className="ep-material-card">
         <span className="ep-eyebrow">PRACTICE BANK</span>
         <h2>Start a short verified practice set</h2>
+        <p><b>Current starter set: 16 verified questions · 30 minutes.</b> This is a short practice set, not a full-length Prelims or Mains mock. Full-length papers will be published separately after complete syllabus coverage and answer validation.</p>
         <p>Five options are used, including option E for “I do not wish to answer”. In this practice set, wrong answers and completely blank questions lose one-third mark; option E earns zero.</p>
         <p>These are original syllabus-aligned practice questions, not official BPSC previous-year questions and not a full-length mock.</p>
         {error && <p className="ep-inline-note">{error}</p>}
