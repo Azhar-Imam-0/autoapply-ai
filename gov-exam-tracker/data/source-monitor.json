@@ -1,74 +1,266 @@
 {
   "lastChecked": "2026-12-29T20:55:02Z",
   "mode": "official-source link change detection",
-  "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
+  "note": "Expanded to 43 official recruiting-authority sources across Central / All-India and Jharkhand. New links are leads only and must be checked against the original notice. Newly added sources are pending their first scheduled check.",
   "firstRunBaseline": false,
   "sources": [
     {
       "name": "UPSC",
       "url": "https://upsc.gov.in/whats-new",
-      "status": "error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "SSC",
       "url": "https://ssc.gov.in/for-candidates/examination-notices",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
-      "status": "checked",
-      "matchingLinks": 14,
-      "newLinks": 0
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "RBI",
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-      "status": "checked",
-      "matchingLinks": 1,
-      "newLinks": 0
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
-      "status": "checked",
-      "matchingLinks": 144,
-      "newLinks": 0
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "NABARD",
       "url": "https://www.nabard.org/careers-notices1.aspx",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "SBI",
       "url": "https://sbi.bank.in/web/careers/current-openings",
-      "status": "checked",
-      "matchingLinks": 123,
-      "newLinks": 123
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "PFRDA",
+      "url": "https://www.pfrda.org.in/web/pfrda/vacancies",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "IRDAI",
+      "url": "https://irdai.gov.in/careers",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "IFSCA",
+      "url": "https://ifsca.gov.in/Jobs",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "SIDBI",
+      "url": "https://www.sidbi.in/en/careers",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "NHB",
+      "url": "https://nhb.org.in/careers/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "ECGC",
+      "url": "https://www.ecgc.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "RRB",
+      "url": "https://www.rrbcdg.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "NTA",
+      "url": "https://nta.ac.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "CTET",
+      "url": "https://ctet.nic.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "KVS",
+      "url": "https://kvsangathan.nic.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "NVS",
+      "url": "https://navodaya.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "NESTS",
+      "url": "https://nests.tribal.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "DRDO",
+      "url": "https://drdo.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "DRDO RAC",
+      "url": "https://rac.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "ISRO",
+      "url": "https://www.isro.gov.in/Careers.html",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "BARC",
+      "url": "https://www.barc.gov.in/careers.html",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "ASRB",
+      "url": "https://asrb.org.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "FCI",
+      "url": "https://fci.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "India Post",
+      "url": "https://www.indiapost.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "ESIC",
+      "url": "https://www.esic.gov.in/recruitments",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "NHAI",
+      "url": "https://nhai.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "ICMR",
+      "url": "https://www.icmr.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "CSIR",
+      "url": "https://www.csir.res.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "NPCIL",
+      "url": "https://www.npcilcareers.co.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "ONGC",
+      "url": "https://ongcindia.com/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "IOCL",
+      "url": "https://iocl.com/latest-job-opening",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "NTPC",
+      "url": "https://careers.ntpc.co.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "BHEL",
+      "url": "https://careers.bhel.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "SAIL",
+      "url": "https://sailcareers.com/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "Coal India",
+      "url": "https://www.coalindia.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "AAI",
+      "url": "https://www.aai.aero/en/careers",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "FSSAI",
+      "url": "https://www.fssai.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "JPSC",
       "url": "https://www.jpsc.gov.in/",
-      "status": "checked",
-      "matchingLinks": 59,
-      "newLinks": 0
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
       "name": "JSSC",
       "url": "https://jssc.nic.in/",
-      "status": "error",
-      "error": "<urlopen error timed out>"
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     },
     {
-      "name": "BPSC",
-      "url": "https://bpsc.bihar.gov.in/",
-      "status": "checked",
-      "matchingLinks": 16,
-      "newLinks": 1
+      "name": "Jharkhand Government",
+      "url": "https://www.jharkhand.gov.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+    },
+    {
+      "name": "Jharkhand High Court",
+      "url": "https://jharkhandhighcourt.nic.in/",
+      "status": "pending",
+      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
     }
   ],
   "alerts": [
@@ -93,30 +285,6 @@
       "source": "SBI",
       "title": "Assistant Manager (Law) - LIST OF CANDIDATES PROVISIONALLY SELECTED",
       "url": "https://sbi.bank.in/documents/77530/57941334/SCO_02_AM-RESULT-5+FORMAT.pdf/5373b748-f632-5496-a222-b555fb48c77b?t=1795613150591",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "bb3619c70ede2468",
-      "source": "SBI",
-      "title": "Back",
-      "url": "https://sbi.bank.in/web/careers/",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c5aa2574edd391e9",
-      "source": "SBI",
-      "title": "Best in class benefits",
-      "url": "https://sbi.bank.in/web/careers/best-in-class-benefits",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "66f3be55d1347b91",
-      "source": "SBI",
-      "title": "Brand SBI",
-      "url": "https://sbi.bank.in/web/careers/brand-sbi",
       "detectedAt": "2026-12-29T20:55:02Z",
       "reviewStatus": "Unverified — check official notice"
     },
@@ -253,814 +421,6 @@
       "source": "SBI",
       "title": "CORRIGENDUM (130 KB)",
       "url": "https://sbi.bank.in/documents/77530/52947104/corrigendum.pdf/da5f16dd-2234-2eb3-5401-ff40b28aa0e6?t=1767267842772",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "d1ad39016a982112",
-      "source": "SBI",
-      "title": "CORRIGENDUM (138 KB) (138 KB)",
-      "url": "https://sbi.bank.in/documents/77530/57941334/23042026_SCO-2026-27-04_CORRI.pdf/60a0b4cd-0622-6990-14b5-3544f381f54f?t=1776922725218",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "4b1f184aeacc4f79",
-      "source": "SBI",
-      "title": "CORRIGENDUM (15 KB)",
-      "url": "https://sbi.bank.in/documents/77530/52947104/16022026_CORRIGENDUM_AD_RS_2025_26_23.pdf/c9f8562a-395f-001d-ed53-94487415fc65?t=1771234705111",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "2c69a20ba78dea5e",
-      "source": "SBI",
-      "title": "Current Openings",
-      "url": "https://sbi.bank.in/web/careers/current-openings",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "7f8936ff118d5614",
-      "source": "SBI",
-      "title": "Deputy Manager (Law) - LIST OF CANDIDATES PROVISIONALLY SELECTED",
-      "url": "https://sbi.bank.in/documents/77530/57941334/SCO_02_DM-RESULT-5+FORMAT.pdf/b5b3191f-7370-5341-3c17-c11a81868a7d?t=1795613169183",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "233a45890a6244a8",
-      "source": "SBI",
-      "title": "DGM (RISK AND OPERATIONAL ANALYTICS)/ DGM (DATA ENGINEERING MODEL APPLICATION DEVELOPMENT AND AI OPS) – INTERVIEW SCHEDULE",
-      "url": "https://sbi.bank.in/documents/77530/57941334/SCO_30_INT_SCH_DGM.pdf/55ee1710-c506-821e-85e7-8ae24934b0a6?t=1798532825218",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "af69ee83edf63e64",
-      "source": "SBI",
-      "title": "Employee Onboarding",
-      "url": "https://sbi.bank.in/web/careers/employee-onboarding",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "188672275b90b379",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/0/221124-FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_19_ISD.pdf/0c50fafe-83f4-5c45-01ae-8c035269222b?t=1732273762232",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "ffcce25d06771db9",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/0/Final_+Advertisement_+From+25.08.25to15.09.25.pdf/c4538eac-39e7-252f-7cfb-e71f25d54d0c?t=1756116286509",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "23a036e9e650fcf6",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/130924-FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_16_IT+_RM.pdf/24675268-8b92-091d-9985-86e8e9faedd4?t=1726225207411",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "0c88b0e3f977f66f",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/211024-ADVERTISEMENT_ADV_CRPD_SCO_2024_25_17.pdf/ea2720c3-6eb4-c549-3af4-d239505fd0d3?t=1729515028225",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c0b438a28801da33",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/31012025_FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_27.pdf/2874a4d9-82d1-4bda-8742-f389c773b304?t=1738327256428",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "aa5337488eca41f2",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/ADVERTISEMENT+31+CDBA+BENGALURU.pdf/5c3418db-08cf-e9ae-daf5-1ea0094c02d6?t=1738933023700",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "e8d5b6b1130cb28a",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/ADVERTISEMENT+VP+INVESTOR+RELATION_2024-25_28.pdf/e2b2687b-eb33-a25c-7bdf-18cf8f729f29?t=1737538808786",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "af48e0da20330d83",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/Advertisement+for+the+engagement+of+Concurrent+Auditors.pdf/6bd60032-70db-50c1-e1ce-cf698d740721?t=1739798779385",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c79dbeeb3193bc0d",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_30-GITC.pdf/e434b7da-3f83-5dc2-5c75-cc1c3f09c0b9?t=1738931930574",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "e35d6ef32d613ac7",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/43947057/FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2024-25_35.pdf/0d8b42ec-afc7-4422-000e-2303d9171167?t=1741093590620",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "7c2759741a568d55",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/52947104/28012026_Advertisement+-+Final.pdf/3b8a2b1b-2c63-14d0-0938-bd66727dad43?t=1769602529122",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "537a8fda14b474f8",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/52947104/Advertisement+_Wealth+MGMT_27.10.2025.pdf/717eb027-4b72-c427-9a5a-e254a35108af?t=1761543501962",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "de3523f6fac42bbc",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/52947104/DETAILED+ADVERTISEMENT_SCO_2025-26_10_FINAL.pdf/9436cc75-8404-99ab-164a-b77f145ea020?t=1757575945330",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "b3b33f6038faf85f",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/52947104/DETAILED+ADVERTISEMENT_SCO_2025-26_16_FINAL.pdf/7ee57ed2-151a-1257-909a-8c271bd4bb97?t=1762840692307",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "e09c795159f3c3bc",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/52947104/FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2025-26_09+%281%29.pdf/3aaf9a46-dadc-bcdb-9830-4e569c41f9c1?t=1756530733657",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "4d7be2713a471c17",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/52947104/FINAL+ADVERTISEMENT_CRPD_SCO_2025-26_05_IAD.pdf/2b0e8958-29e3-4a98-69f4-605511cf76ab?t=1752210053818",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c400f6baf9d44558",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/52947104/FINAL+ADVERTISEMENT_CRPD_SCO_2025-26_14.pdf/294d4799-7745-ce41-852f-8a7bfb72c58f?t=1759902033160",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c3476176b0d8c2c4",
-      "source": "SBI",
-      "title": "English",
-      "url": "https://sbi.bank.in/documents/77530/57941334/1_Advertisement+_Wealth+MGMT_30.09.2026.pdf/ed836f34-1d3a-408a-f3a5-09005623781a?t=1790692625089",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "ac220d7b68e2dcfc",
-      "source": "SBI",
-      "title": "English (1 MB)",
-      "url": "https://sbi.bank.in/documents/77530/57941334/04112026_FINAL+DRAFT+ADVERTISEMENT+CRPD-SCO_29_ENGINEER.pdf/4d1be5a0-727d-61b5-1ea4-85570f437345?t=1793788834905",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "2a93673e56ae597c",
-      "source": "SBI",
-      "title": "English (250 KB)",
-      "url": "https://sbi.bank.in/documents/77530/52947104/DETAILED+ADVERTISEMENT_SUPPORT+OFFICER_CMPOC_SCO-28.pdf/6bb7b471-03c1-f45d-1fa3-5a8270e391b6?t=1772092947710",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "91a7cd0bcb9be1b7",
-      "source": "SBI",
-      "title": "English (673 KB)",
-      "url": "https://sbi.bank.in/documents/77530/57941334/19052026_ENGAGEMENT+OF+APPRENTICE+2026+ADVERTISEMENT+CRPD_APPR_2026-27_07.pdf/fa9015ff-2268-a829-f9e8-8c1b5d55e126?t=1779173730791",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c6466306c0642b1b",
-      "source": "SBI",
-      "title": "English (738 KB)",
-      "url": "https://sbi.bank.in/documents/77530/57941334/15042026_ADVERTISEMENT_ADV_CRPD_RS_2026_27_06.pdf/8cae2a8a-b88d-c8e4-6b34-33c49038304a?t=1776238460086",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "8cf613096ffb0973",
-      "source": "SBI",
-      "title": "English (846 KB)",
-      "url": "https://sbi.bank.in/documents/77530/52947104/23022026_FINAL+ADVERTISEMENT_ADV_CRPD_SCO_2025-26_24.pdf/681f2df5-5011-85cc-6802-c11dd4ea9ded?t=1771850507367",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "646e3ae73a4fa4ee",
-      "source": "SBI",
-      "title": "English (987 KB)",
-      "url": "https://sbi.bank.in/documents/77530/52947104/1_Advertisement+_Wealth+MGMT_02.12.2025.pdf/2788f63d-697c-ee09-2fb0-1c6502d171a7?t=1764654253632",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "fdd823082677b013",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/csfile/CBO_RESULT-2025-26_18-15-COLUMNS.pdf",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "6cfd1caee6c7e6a4",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/0/03122024-sco_16_select_list.pdf/67955dcb-740b-9d88-ac5c-9a035c492221?t=1733218402835",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "0f482dd8bc775874",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/0/05102024-sco_11_select+list.pdf/55340737-2a57-2879-7445-758ff78461f3?t=1728131975722",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "30d2fe2a1bdf755e",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/0/06122024-SCO_14_SELECT_LIST.pdf/e0a6003f-8a8b-d725-b44b-66f8fc05a2f4?t=1733488094971",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "004277f07213e9e3",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/030924-sco_12_select+list.pdf/9e740768-bfb8-2f4d-0fe8-6caeac56dc22?t=1725345650755",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "6fea9fd7f367ff25",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/060824-sco_04_select+list.pdf/d2d95be0-ce75-58c2-ab1d-655ac09777e3?t=1722943401557",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "141f6550151c843b",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/070824-sco_05_select+list.pdf/76eadb3d-c2ff-b830-501c-d2451246a811?t=1723031359408",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "50f085b50c38d932",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/090824-sco_02_select_list.pdf/b581b483-fa7b-8e0d-ef92-329de30cef4e?t=1723207069065",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "8a66f314e0f4edc7",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/090824-sco_03_select+list.pdf/1bd980db-1163-e197-1412-2ccf9494eb28?t=1723207179227",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "a51bf7f74663290f",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/090824-sco_08_select+list.pdf/71bc12ee-feae-1e00-6687-56c17ded4fe8?t=1723206910456",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "4bf70439504a4de3",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/100924-sco_select_list_13.pdf/94752ca8-1830-ff9e-8df5-19892970191d?t=1725949013631",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "d95c2193657d0f9e",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/170920241534-sco_10_select+list.pdf/86389ccb-2cd4-275f-ecb0-5d0273af76bd?t=1726567458764",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "aba3711d4dce56d6",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/200824-sco_01_select+list_DBA.pdf/e34d2134-ab81-7487-7b69-e4f3005dabb7?t=1724154837219",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "99a063d1fcb517bf",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/290824-SCO_06_FINAL_SELECT_LIST.pdf/b8c23847-21ac-807d-1e73-f33a2051c54e?t=1724909527863",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "b44f62e01102b139",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/SBIPO-RESULT-2024-25-15-COL-FORMAT.pdf/d9e10a8d-278a-901e-fc64-e357f8a43b8d?t=1749791449007",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "1a30947ef16c3316",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/43947057/SCO_19_SELECT_LIST.pdf/c9cef38c-97de-f589-d80f-8bf6fa97c1da?t=1739798539906",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c062273605a43822",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/19122025-SBIPO-RESULT-2025-25-15-COL-FORMAT+%281%29.pdf/676b6ad1-999c-cc50-00e3-7e83ea16c5d6?t=1766141040106",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "7445c14959116f94",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/CBO_RESULT-2025-26-15-COLUMNS.pdf/2fff40d3-d71b-36ee-c8a1-065348043b7b?t=1763556858512",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "3d1a965cd2c465eb",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/sco_14_Select_list.pdf/0f312bbc-c1d4-c6c9-eba9-76fc19e63c71?t=1764679780336",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "476ec2228aa5417c",
-      "source": "SBI",
-      "title": "FINAL RESULT",
-      "url": "https://sbi.bank.in/webfiles/uploads/files_2627/12/SBIPO-RESULT-2026-27-15-COL-FORMAT.pdf",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "83b0390d1acb91b3",
-      "source": "SBI",
-      "title": "FINAL RESULT - ASSISTANT MANAGER (ENGINEER – FIRE)",
-      "url": "https://sbi.bank.in/documents/77530/43947057/sco_18_AM%28FIRE%29_SELECT_LIST+%281%29.pdf/e2b229a7-e26c-1d87-9502-2581e0dc5f60?t=1742036294874",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "4453acf0024e24d9",
-      "source": "SBI",
-      "title": "FINAL RESULT - CENTRAL RESEARCH TEAM (PRODUCT LEAD)",
-      "url": "https://sbi.bank.in/documents/77530/43947057/SCO_20_SELECT_LIST_CRT%28PL%29.pdf/5a33fdf4-0df0-21aa-f3fe-24d8cfa69b87?t=1742209528724",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "59367f048cc5832a",
-      "source": "SBI",
-      "title": "FINAL RESULT - DEPUTY MANAGER (SYSTEMS) - INFORMATION SECURITY",
-      "url": "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_INFORMATION_SECURITY_SELECT_LIST.pdf/279a53d1-a08d-ba0d-17f9-4d0e33028469?t=1743510355443",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "1df3551cfe9af403",
-      "source": "SBI",
-      "title": "FINAL RESULT - DEPUTY MANAGER (SYSTEMS) - INFRA SUPPORT & CLOUD OPERATIONS",
-      "url": "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_IT_INFRA+SUPPORT-CLOUD_OPERATIONS_SELECT_LIST.pdf/358ab2bf-1083-1a64-19a1-7e557770ee08?t=1743510293099",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "47ea00bee5e730d1",
-      "source": "SBI",
-      "title": "FINAL RESULT - DEPUTY MANAGER (SYSTEMS) - IT ARCHITECT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_IT_ARCHITECT_SELECT_LIST.pdf/4abf6691-1074-7e9e-79ac-b9f28183af20?t=1743510335923",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "13665905aeabd630",
-      "source": "SBI",
-      "title": "FINAL RESULT - DEPUTY MANAGER (SYSTEMS) - NETWORKING OPERATIONS",
-      "url": "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_NETWORKING+OPERATIONS_SELECT_LIST.pdf/1e614c71-0c3e-5240-0d27-58f08a2bd060?t=1743510316413",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "998db53225b5d72b",
-      "source": "SBI",
-      "title": "FINAL RESULT - DEPUTY MANAGER (SYSTEMS) - PROJECT MANAGEMENT & DELIVERY",
-      "url": "https://sbi.bank.in/documents/77530/52947104/SCO_15_DM_IT_PROJECT+MANAGEMENT_SELECT_LIST.pdf/8fa60e04-fd2e-60e7-2267-318ce899e0fe?t=1743510260659",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "40eef0b6cee089d3",
-      "source": "SBI",
-      "title": "FINAL RESULT - RELATIONSHIP MANAGER TEAM LEAD",
-      "url": "https://sbi.bank.in/documents/77530/43947057/SCO_20_SELECT_LIST_RMTL.pdf/0a36c011-1764-66ec-9a21-3f1fd9b930df?t=1742209554741",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "01c1afd0f7ed7088",
-      "source": "SBI",
-      "title": "FINAL RESULT – ASSISTANT MANAGER (SYSTEM)",
-      "url": "https://sbi.bank.in/documents/77530/43947057/SCO_15_AM_FINAL_RESULT-15+FORMAT.pdf/c07e3d98-a582-e753-8ca3-c71175f321b3?t=1742211884164",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "10f72cb7382c095d",
-      "source": "SBI",
-      "title": "FINAL RESULT – REGIONAL HEAD",
-      "url": "https://sbi.bank.in/documents/77530/43947057/SCO_20_SELECT_LIST_RH.pdf/522bcb95-fe26-8490-2cdf-187c552ee4d2?t=1742537629913",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "2bddbe70022b7018",
-      "source": "SBI",
-      "title": "Growth oriented culture",
-      "url": "https://sbi.bank.in/web/careers/growth-oriented-culture",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "966ecafeb0875550",
-      "source": "SBI",
-      "title": "Hindi",
-      "url": "https://sbi.bank.in/documents/77530/52947104/09022026_Final+Advertisement+-+Hindi.pdf/1c557c24-77df-92aa-21e7-e586a46d7bf8?t=1770638509018",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "08b6bff4700c07ad",
-      "source": "SBI",
-      "title": "Hindi",
-      "url": "https://sbi.bank.in/documents/77530/52947104/Final+Advertisement+-+Hindi.pdf/06856584-7b19-5241-2c31-7b98ff5873f6?t=1748416538152",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "69988c8a49f6c48f",
-      "source": "SBI",
-      "title": "Hindi",
-      "url": "https://sbi.bank.in/documents/77530/52947104/HINDI+ADVERTISEMENT_SCO-16.pdf/8a939d97-1fd9-b158-807f-ec54d7e65502?t=1763123543829",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "f62659b8cd513ea4",
-      "source": "SBI",
-      "title": "Learning & Development",
-      "url": "https://sbi.bank.in/web/careers/learning-development",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "36cab27f61ff7305",
-      "source": "SBI",
-      "title": "LETTER TO SUCCESSFUL CANDIDATES",
-      "url": "https://sbi.bank.in/web/careers/po-allotment-letter-2026",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "136976aa469a1466",
-      "source": "SBI",
-      "title": "LIST OF CANDIDATES PROVISIONALLY SELECTED",
-      "url": "https://sbi.bank.in/documents/77530/57941334/SCO_03_BMO-RESULT-5+FORMAT_29122026.pdf/86b04d3a-544d-3b64-3b68-8fea066053ad?t=1798541046790",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "f9906309f77342bf",
-      "source": "SBI",
-      "title": "LIST OF PROVISIONALLY SELECTED CANDIDATES (214 KB)",
-      "url": "https://sbi.bank.in/webfiles/uploads/files_2627/Apprentices-2026-RESULT-15-FORMAT.pdf",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "202731c9245eae18",
-      "source": "SBI",
-      "title": "MAIN EXAM RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/27022026_Junior+Associates-mains-2025-RESULT-15+FORMAT.pdf/e4e8f7b3-d429-a855-3000-142dfdb5295b?t=1772180230964",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "0c38d9702f63cb9c",
-      "source": "SBI",
-      "title": "MAIN EXAM RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/Junior+Associates-SPLDRIVE-2024-25-RESULT-15+FORMAT.pdf/a11c4ca7-f15c-0941-6a70-26d1acf1d717?t=1748419884479",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "10870c4cd01518e5",
-      "source": "SBI",
-      "title": "MAIN EXAM RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/Junior+Associates-mains-2024-RESULT-15+FORMAT.pdf/2be30817-a971-8bca-74ff-3f1274a37079?t=1749637240610",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "3896c469663ef1a4",
-      "source": "SBI",
-      "title": "MAIN EXAM RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/SBIPO2024-Main-WTRESULT-15+columns.pdf/6689270d-d6d3-5d6c-1798-3844e7db6759?t=1747816987666",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "96d0ae6fd34aca03",
-      "source": "SBI",
-      "title": "MAIN EXAM RESULT",
-      "url": "https://sbi.bank.in/documents/77530/52947104/SBIPO2025-Main-WTRESULT-15+columns.pdf/40d26751-4e5a-cef0-4dee-6f621893a3c9?t=1762423400237",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "2f0586e83af1533e",
-      "source": "SBI",
-      "title": "MAIN EXAM RESULT",
-      "url": "https://sbi.bank.in/webfiles/uploads/files_2627/11/Junior_Associates-SPLDRIVE-2025-26-RESULT-15_FORMAT.pdf",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "1d82d1b0d4146158",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES",
-      "url": "https://sbi.bank.in/web/careers/cbo-marks-2025",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "45a5768f762b4a83",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES",
-      "url": "https://sbi.bank.in/web/careers/cbo-marks-2026-rs",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "0ac37e0b9a11575f",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES",
-      "url": "https://sbi.bank.in/web/careers/clk-mains-2025-rs",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "20ca1208353687e7",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES",
-      "url": "https://sbi.bank.in/web/careers/junior-associate-main-2024-results",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "fcd65d2594e7cbea",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES",
-      "url": "https://sbi.bank.in/web/careers/po-main-2024-results",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "cdf151a10d4b9066",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES",
-      "url": "https://sbi.bank.in/web/careers/po-mains-2025",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "40046d7db04672d9",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES IN PRELIMINARY EXAMINATION",
-      "url": "https://sbi.bank.in/web/careers/popre-results-2026",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "4cbb4e643fb4eedb",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES- JUNIOR ASSOCIATES (2024-25) - WAITLIST-II",
-      "url": "https://sbi.bank.in/web/careers/ja-waitlist2-2025",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "083bf08b76d6358a",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES- JUNIOR ASSOCIATES (2024-25) - WAITLIST-III",
-      "url": "https://sbi.bank.in/web/careers/ja-waitlist-3-2025",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "dceec979d41edea4",
-      "source": "SBI",
-      "title": "MARKS SECURED BY THE CANDIDATES- JUNIOR ASSOCIATES (2024-25) WAITLIST-I",
-      "url": "https://sbi.bank.in/web/careers/ja-waitlist1-2025",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "a57bc1fa01aa50b6",
-      "source": "SBI",
-      "title": "Our Leaders",
-      "url": "https://sbi.bank.in/web/careers/our-leaders",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "7fac4c61692e5abb",
-      "source": "SBI",
-      "title": "Our Legacy",
-      "url": "https://sbi.bank.in/web/careers/our-legacy",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "0e1760a7708b3adc",
-      "source": "SBI",
-      "title": "Post Your Query",
-      "url": "https://sbi.bank.in/web/careers/post-your-query",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "9655c03deec04132",
-      "source": "SBI",
-      "title": "PRELIMINARY EXAM RESULT",
-      "url": "https://sbi.bank.in/web/careers/clk-prephase-2025",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "62a02fc678944c06",
-      "source": "SBI",
-      "title": "PRELIMINARY EXAM RESULT",
-      "url": "https://sbi.bank.in/web/careers/crpd/2024/clk-pre-phase-1-result",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "194b5452d0cb21e2",
-      "source": "SBI",
-      "title": "PRELIMINARY EXAM RESULT",
-      "url": "https://sbi.bank.in/web/careers/ja-spldrive-pre-2026",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "1cad3fa95ff389cf",
-      "source": "SBI",
-      "title": "PRELIMINARY EXAM RESULT",
-      "url": "https://sbi.bank.in/web/careers/japre-results-2026",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "d286536456c80825",
-      "source": "SBI",
-      "title": "PRELIMINARY EXAM RESULT",
-      "url": "https://sbi.bank.in/web/careers/po-pre-result-2025",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "235177271d92bab8",
-      "source": "SBI",
-      "title": "PRELIMINARY EXAM RESULT",
-      "url": "https://sbi.bank.in/web/careers/special-drive-ja-pre-marks-2024",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "61ed82ad89a178e5",
-      "source": "SBI",
-      "title": "PRELIMINARY EXAMINATION RESULT",
-      "url": "https://sbi.bank.in/webfiles/uploads/files_2627/08/SBIPO2026-Prelims-WTRESULT-15_columns.pdf",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "2587c52c7dd7d03b",
-      "source": "SBI",
-      "title": "Recruitment Results",
-      "url": "https://sbi.bank.in/web/careers/recruitment-results",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "9480117fa08aca62",
-      "source": "SBI",
-      "title": "Recruitment Results & Archive",
-      "url": "https://sbi.bank.in/web/careers/recruitment-results-archive",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "6afa1963e8582900",
-      "source": "SBI",
-      "title": "Roles @ SBI",
-      "url": "https://sbi.bank.in/web/careers/roles-sbi",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "f8acaabe1012fa59",
-      "source": "SBI",
-      "title": "THE SBI STORY",
-      "url": "https://sbi.bank.in/web/careers",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "dd350cf34be7bd1d",
-      "source": "SBI",
-      "title": "What are we looking for",
-      "url": "https://sbi.bank.in/web/careers/what-are-we-looking-for",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "69b581e241b70a3e",
-      "source": "SBI",
-      "title": "World of opportunities",
-      "url": "https://sbi.bank.in/web/careers/world-of-opportunities",
-      "detectedAt": "2026-12-29T20:55:02Z",
-      "reviewStatus": "Unverified — check official notice"
-    },
-    {
-      "id": "c4338353164ce2c4",
-      "source": "BPSC",
-      "title": "Important Notices: Updated Examination Dates for Advt. No. 15/2026 -TRE 4.0 and Advt. No. 16/2026 AEDO",
-      "url": "https://bpsc.bihar.gov.in/wp-content/uploads/2025/06/Calendar-AEDO-TRE_4.pdf",
       "detectedAt": "2026-12-29T20:55:02Z",
       "reviewStatus": "Unverified — check official notice"
     }
