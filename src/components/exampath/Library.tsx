@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
-import { ArrowLeft, ChevronRight, ClipboardList, ExternalLink, FileText, Folder, Video } from "lucide-react";
+import { ArrowLeft, BookOpen, ChevronRight, ClipboardList, ExternalLink, FileText, Folder, Video } from "lucide-react";
 import { createSupabaseBrowserClient } from "@/lib/supabase";
 import AudioControls from "@/components/exampath/AudioControls";
 import { getExam, slugify, videosForExam, videosForTopic } from "@/lib/exampath-content";
