@@ -424,7 +424,13 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       { name: "Testbook — SEBI Grade A previous papers", url: "https://testbook.com/sebi-grade-a/previous-year-papers", coverage: "Memory-based papers and practice tests; access may vary by paper." },
     ],
     "bpsc-aedo": [
-      { name: "BPSC — Advertisement No. 16/2026", url: "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf", coverage: "Official revised syllabus and examination scheme. The earlier 2025 recruitment advertisement was cancelled; do not treat unrelated BPSC papers as AEDO PYQs." },
+      { name: "BPSC — Advertisement No. 16/2026 (current controlling notification)", url: "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf", coverage: "Official revised syllabus and examination scheme. Use this notification as the authority for the current recruitment." },
+      { name: "BPSC AEDO — April 2026 previous-paper collection (all available dates)", url: "https://www.adda247.com/exams/bihar/bpsc-aedo-previous-year-question-papers/", coverage: "Index of the earlier AEDO cycle papers: General Studies, General Aptitude and General Language across April 2026 dates. These belong to cancelled Advertisement 87/2025 and are practice references for the new cycle, not a guarantee of its pattern." },
+      { name: "14 April 2026 — General Studies Paper (English PDF)", url: "https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/04/15123844/BPSC-AEDO-Paper-2-GS-Question-Paper-14-April-2026-English-2.pdf", coverage: "Full paper PDF from the earlier recruitment cycle. Use for topic and question-style analysis; independently verify answers." },
+      { name: "14 April 2026 — General Studies Paper (alternate PDF copy)", url: "https://www.careerpower.in/blog/wp-content/uploads/2026/04/14165943/BPSC-AEDO-Paper-2-GS-Question-Paper-14-April-2026.pdf", coverage: "Full paper copy with readable question text; earlier Advertisement 87/2025 cycle." },
+      { name: "15 April 2026 — General Aptitude Paper (English PDF)", url: "https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/04/15123944/BPSC-AEDO-Paper-3-General-Aptitude-Question-Paper-15-April-2026-English-exam.pdf", coverage: "Full General Aptitude paper PDF. Useful for arithmetic and reasoning question styles; earlier Advertisement 87/2025 cycle." },
+      { name: "17 April 2026 — General Studies Paper (Hindi PDF)", url: "https://www.adda247.com/jobs/wp-content/uploads/sites/22/2026/04/23160716/BPSC-AEDO-GS-Paper-Phase-II-17-April-2026-Hindi.pdf", coverage: "General Studies paper PDF from the earlier recruitment cycle." },
+      { name: "20 April 2026 — General Studies Paper (English PDF)", url: "https://www.adda247.com/jobs/wp-content/uploads/2026/05/02151457/BPSC-AEDO-GS-Paper-2-Held-on-20-April-2026-English-exam.pdf", coverage: "General Studies paper PDF from the earlier recruitment cycle." },
       { name: "BPSC — Official examination calendar", url: "https://bpsc.bihar.gov.in/exam-calendar/", coverage: "Official schedule updates; check for revised dates and notices." },
     ],
   };
@@ -457,6 +463,11 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       { id: "mzPCW4pSDVI", title: "SEBI Grade A Phase II Paper 1 & 2 solved", coverage: "Previous-year Phase II Paper 1 and Paper 2 solution session.", year: "2024", publisher: "EduTap" },
       { id: "Fp_712RBd5s", title: "SEBI Grade A Phase II Paper 2 solved", coverage: "Subject paper PYQ solution for the 2022 and 2024 cycles.", year: "2022 & 2024", publisher: "EduTap" },
     ],
+    "bpsc-aedo": [
+      { id: "csa_LLGlhbk", title: "BPSC AEDO 14 April 2026 General Studies Paper — Full Analysis", coverage: "Question-wise discussion of the earlier-cycle GS paper. Use to analyse subject breadth and question style; do not assume the same distribution in the new cycle.", year: "14 Apr 2026 · Earlier cycle", publisher: "Bihar Pariksha" },
+      { id: "lHypsi6QDxM", title: "BPSC AEDO 2026 Science Paper Analysis — Physics, Chemistry and Biology", coverage: "Discussion of the science questions from the earlier-cycle paper, including concept explanations.", year: "14 Apr 2026 · Earlier cycle", publisher: "Bodhisattva IAS" },
+      { id: "vqc-oPQ4Qe8", title: "BPSC AEDO 15 April 2026 General Aptitude — Full Solutions", coverage: "Question-wise solutions covering arithmetic and reasoning, including series, coding, non-verbal reasoning, ratios, percentages, interest and speed/work.", year: "15 Apr 2026 · Earlier cycle", publisher: "The Officer's Academy" },
+    ],
   };
   const videoList = pyqVideos[examSlug] || [];
 
@@ -469,7 +480,7 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
     <article className="ep-material-card ep-pyq-guidance">
       <span className="ep-eyebrow">ARCHIVE COVERAGE</span>
       <h2>{examSlug === "bpsc-aedo" ? "AEDO-specific paper archive" : "2017–2026"}</h2>
-      <p>{examSlug === "bpsc-aedo" ? "This is a newly added recruitment. No authenticated AEDO previous-paper set is currently published in this library. The official notification and examination calendar are listed below; original practice questions are kept separate and are never labelled as PYQs." : "We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions."}</p>
+      <p>{examSlug === "bpsc-aedo" ? "The available April 2026 AEDO papers belong to the earlier Advertisement 87/2025 recruitment cycle, which was cancelled before the current Advertisement 16/2026. They are included as previous-cycle practice papers for understanding question style and topic breadth, not as an official prediction of the new cycle. The current syllabus is governed by Advertisement 16/2026." : "We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions."}</p>
       <p><b>Important:</b> Memory-based questions will be clearly labelled. They will not be presented as official papers.</p>
     </article>
     <section className="ep-pyq-video-section">
