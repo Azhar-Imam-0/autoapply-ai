@@ -18,6 +18,7 @@ const EXAMS: Record<string, { code: string; name: string; back: string }> = {
   "rbi-grade-a": { code: "RBI_GRADE_A", name: "RBI Grade A", back: "/exam-prep/rbi-grade-a" },
   "nabard-grade-a": { code: "NABARD_GRADE_A", name: "NABARD Grade A", back: "/exam-prep/nabard-grade-a" },
   "sebi-grade-a": { code: "SEBI_GRADE_A", name: "SEBI Grade A", back: "/exam-prep/sebi-grade-a" },
+  "bpsc-aedo": { code: "BPSC_AEDO", name: "BPSC AEDO", back: "/exam-prep/bpsc-aedo" },
 };
 
 export function QuestionBankMock({ examSlug }: { examSlug: string }) {
