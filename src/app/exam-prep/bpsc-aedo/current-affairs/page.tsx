@@ -30,6 +30,7 @@ export default function BpscAedoCurrentAffairsPage() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
   const [revealed, setRevealed] = useState<Record<string, boolean>>({});
+  const [answers, setAnswers] = useState<Record<string, number>>({});
   const [monthFilter, setMonthFilter] = useState("all");
 
   useEffect(() => {
@@ -92,8 +93,8 @@ export default function BpscAedoCurrentAffairsPage() {
         {rows.map((item, index) => <article className="ep-question" key={item.id}>
           <span className="ep-eyebrow">{item.event_date} · {item.paper_code || "GENERAL AWARENESS"}</span>
           <b>{index + 1}. {item.question}</b>
-          <div className="ep-options">{(item.options || []).map((option, optionIndex) => <label key={optionIndex}><input type="radio" name={item.id} disabled={revealed[item.id]} onChange={() => setRevealed(current => ({ ...current, [item.id]: true }))}/>{String.fromCharCode(65 + optionIndex)}. {option}</label>)}</div>
-          {!revealed[item.id] ? <button className="ep-secondary-button" onClick={() => setRevealed(current => ({ ...current, [item.id]: true }))}>Reveal answer and explanation</button> : <p className="ep-answer-note">Correct answer: {item.correct_option === null ? "Pending" : String.fromCharCode(65 + item.correct_option)}. {item.explanation}</p>}
+          <div className="ep-options">{(item.options || []).map((option, optionIndex) => <label key={optionIndex}><input type="radio" name={item.id} disabled={revealed[item.id]} checked={answers[item.id] === optionIndex} onChange={() => setAnswers(current => ({ ...current, [item.id]: optionIndex }))}/>{String.fromCharCode(65 + optionIndex)}. {option}</label>)}</div>
+          {!revealed[item.id] ? <button className="ep-secondary-button" disabled={answers[item.id] === undefined} onClick={() => setRevealed(current => ({ ...current, [item.id]: true }))}>Check answer</button> : <p className="ep-answer-note">Your answer: {answers[item.id] === undefined ? "Not attempted" : String.fromCharCode(65 + answers[item.id])}. Correct answer: {item.correct_option === null ? "Pending" : String.fromCharCode(65 + item.correct_option)}. {item.explanation}</p>}
           {(item.source_url || item.source_reference) && <a href={item.source_url || item.source_reference || "#"} target="_blank" rel="noreferrer" className="ep-official-link">Original source <ExternalLink size={13}/></a>}
         </article>)}
       </section>) : <article className="ep-material-card"><span className="ep-eyebrow">ARCHIVE READY · CONTENT BEING VERIFIED</span><h2>No verified daily questions yet</h2><p>The daily and monthly archive is set up, but it will only show questions after the event date, answer, explanation and source link have been checked. It will not fill the archive with unverified or invented current affairs.</p></article>}
