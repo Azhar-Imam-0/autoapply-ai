@@ -174,8 +174,8 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
         <span className="ep-folder-icon"><ClipboardList size={23}/></span>
         <span className="ep-folder-copy"><b>{examSlug === "bpsc-aedo" ? "AEDO Previous Papers & Official References" : "Previous Year Papers & Solutions"}</b><small>{examSlug === "bpsc-aedo" ? "Official AEDO notification, exam calendar and clearly labelled practice material" : "Year-wise papers, answer keys and detailed explanations"}</small><em>{examSlug === "bpsc-aedo" ? "No authenticated AEDO PYQs published yet" : "2017–2026 archive · verification in progress"}</em></span><ChevronRight size={18}/>
       </Link>}
-      {<Link href={`/exam-prep/${examSlug}/mock-tests`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>{examSlug === "rbi-grade-b" ? "Phase I Mock Tests" : examSlug === "bpsc-aedo" ? "Prelims & Mains Mock Tests" : "Question-bank practice"}</b><small>{examSlug === "rbi-grade-b" ? "Full-length timed papers · 200 questions · 120 minutes" : examSlug === "bpsc-aedo" ? "Prelims: 150 questions · 150 marks · 120 minutes; Mains: three objective papers" : "Timed practice from verified, exam-tagged questions"}</small><em>{examSlug === "rbi-grade-b" ? "Published practice papers" : examSlug === "bpsc-aedo" ? "Open stage-wise practice tests" : "Open a timed practice set"}</em></span><ChevronRight size={18}/></Link>}
-      {examSlug === "bpsc-aedo" && <Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-folder-card"><span className="ep-folder-icon"><BookOpen size={23}/></span><span className="ep-folder-copy"><b>Static GS & Bihar GK</b><small>History, geography, polity, economy, science and Bihar-specific foundation topics</small><em>Open static syllabus and topic notes</em></span><ChevronRight size={18}/></Link>}
+      {<Link href={`/exam-prep/${examSlug}/mock-tests`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>{examSlug === "rbi-grade-b" ? "Phase I Mock Tests" : examSlug === "bpsc-aedo" ? "AEDO Topic-wise Practice" : "Question-bank practice"}</b><small>{examSlug === "rbi-grade-b" ? "Full-length timed papers · 200 questions · 120 minutes" : examSlug === "bpsc-aedo" ? "16 verified five-option questions currently available; full-length papers are still being built" : "Timed practice from verified, exam-tagged questions"}</small><em>{examSlug === "rbi-grade-b" ? "Published practice papers" : examSlug === "bpsc-aedo" ? "Open the 30-minute starter set" : "Open a timed practice set"}</em></span><ChevronRight size={18}/></Link>}
+      {examSlug === "bpsc-aedo" && <Link href={`/exam-prep/${examSlug}/syllabus?track=static`} className="ep-folder-card"><span className="ep-folder-icon"><BookOpen size={23}/></span><span className="ep-folder-copy"><b>Static GS & Bihar GK</b><small>History, geography, polity, economy, science and Bihar-specific foundation topics</small><em>Open static syllabus and topic notes</em></span><ChevronRight size={18}/></Link>}
       {examSlug === "bpsc-aedo" && <Link href={`/exam-prep/${examSlug}/current-affairs`} className="ep-folder-card"><span className="ep-folder-icon"><BookOpen size={23}/></span><span className="ep-folder-copy"><b>Daily General Awareness & Monthly Archive</b><small>National, international and Bihar current affairs with dated sources and answer explanations</small><em>Open daily and month-wise revision</em></span><ChevronRight size={18}/></Link>}
       <Link href={`/exam-prep/${examSlug}/videos`} className="ep-folder-card">
         <span className="ep-folder-icon"><Video size={23}/></span>
@@ -186,7 +186,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
   </PageShell>;
 }
 
-export function SyllabusFolderPage({ examSlug, phase }: { examSlug: string; phase?: StudyPhase }) {
+export function SyllabusFolderPage({ examSlug, phase, track }: { examSlug: string; phase?: StudyPhase; track?: "static" }) {
   const exam = getExam(examSlug);
   const supabase = useMemo(() => createSupabaseBrowserClient(), []);
   const [items, setItems] = useState<SyllabusItem[]>([]);
@@ -198,18 +198,18 @@ export function SyllabusFolderPage({ examSlug, phase }: { examSlug: string; phas
     supabase.from("rbi_gk_syllabus_items").select("id,exam_code,section,paper,subject,topic,subtopic,priority,status,phase,stream,official_source_url,sort_order").eq("exam_code", exam.code).order("sort_order").then(({ data, error }) => {
       if (!alive) return;
       if (error) setError(error.message);
-      setItems(((data || []) as SyllabusItem[]).filter((item) => belongsToStudyPhase(examSlug, item, phase)));
+      setItems(((data || []) as SyllabusItem[]).filter((item) => belongsToStudyPhase(examSlug, item, phase) && (track !== "static" || !/current affairs/i.test(`${item.subject || ""} ${item.topic || ""} ${item.section || ""}`))));
       setLoading(false);
     });
     return () => { alive = false; };
-  }, [supabase, exam, examSlug, phase]);
+  }, [supabase, exam, examSlug, phase, track]);
   const groups = useMemo(() => {
     const map = new Map<string, SyllabusItem[]>();
     items.forEach((item) => map.set(item.subject || "Other topics", [...(map.get(item.subject || "Other topics") || []), item]));
     return [...map.entries()];
   }, [items]);
   if (!exam) return <PageShell examSlug={examSlug} current="Syllabus"><h1>Exam not found</h1></PageShell>;
-  const phaseTitle = phase === "phase-1" ? (examSlug === "bpsc-aedo" ? "Preliminary Examination Syllabus" : "Phase I Syllabus") : phase === "phase-2" ? "Phase II Syllabus" : phase === "paper-1" ? "Paper I Syllabus" : phase === "paper-2" ? "Paper II Syllabus" : phase === "paper-3" ? "Paper III Syllabus" : "Syllabus";
+  const phaseTitle = track === "static" && examSlug === "bpsc-aedo" ? "Static General Studies & Bihar GK" : phase === "phase-1" ? (examSlug === "bpsc-aedo" ? "Preliminary Examination Syllabus" : "Phase I Syllabus") : phase === "phase-2" ? "Phase II Syllabus" : phase === "paper-1" ? "Paper I Syllabus" : phase === "paper-2" ? "Paper II Syllabus" : phase === "paper-3" ? "Paper III Syllabus" : "Syllabus";
   return <PageShell examSlug={examSlug} current={phaseTitle}>
     <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name}</span><h1>{phaseTitle}</h1><p>Choose a subject folder to see its topics. Shared syllabus topics remain visible in every applicable paper.</p></section>
     {error && <p className="ep-inline-note">Could not load syllabus: {error}</p>}
