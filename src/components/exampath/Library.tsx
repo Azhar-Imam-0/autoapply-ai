@@ -172,7 +172,7 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       </Link>
       {<Link href={`/exam-prep/${examSlug}/pyqs`} className="ep-folder-card">
         <span className="ep-folder-icon"><ClipboardList size={23}/></span>
-        <span className="ep-folder-copy"><b>Previous Year Papers & Solutions</b><small>Year-wise papers, answer keys and detailed explanations</small><em>2017–2026 archive · verification in progress</em></span><ChevronRight size={18}/>
+        <span className="ep-folder-copy"><b>{examSlug === "bpsc-aedo" ? "AEDO Previous Papers & Official References" : "Previous Year Papers & Solutions"}</b><small>{examSlug === "bpsc-aedo" ? "Official AEDO notification, exam calendar and clearly labelled practice material" : "Year-wise papers, answer keys and detailed explanations"}</small><em>{examSlug === "bpsc-aedo" ? "No authenticated AEDO PYQs published yet" : "2017–2026 archive · verification in progress"}</em></span><ChevronRight size={18}/>
       </Link>}
       {<Link href={`/exam-prep/${examSlug}/mock-tests`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>{examSlug === "rbi-grade-b" ? "Phase I Mock Tests" : examSlug === "bpsc-aedo" ? "Prelims & Mains Mock Tests" : "Question-bank practice"}</b><small>{examSlug === "rbi-grade-b" ? "Full-length timed papers · 200 questions · 120 minutes" : examSlug === "bpsc-aedo" ? "Prelims: 150 questions · 150 marks · 120 minutes; Mains: three objective papers" : "Timed practice from verified, exam-tagged questions"}</small><em>{examSlug === "rbi-grade-b" ? "Published practice papers" : examSlug === "bpsc-aedo" ? "Open stage-wise practice tests" : "Open a timed practice set"}</em></span><ChevronRight size={18}/></Link>}
       {examSlug === "bpsc-aedo" && <Link href={`/exam-prep/${examSlug}/syllabus`} className="ep-folder-card"><span className="ep-folder-icon"><BookOpen size={23}/></span><span className="ep-folder-copy"><b>Static GS & Bihar GK</b><small>History, geography, polity, economy, science and Bihar-specific foundation topics</small><em>Open static syllabus and topic notes</em></span><ChevronRight size={18}/></Link>}
@@ -468,8 +468,8 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
     </section>
     <article className="ep-material-card ep-pyq-guidance">
       <span className="ep-eyebrow">ARCHIVE COVERAGE</span>
-      <h2>2017–2026</h2>
-      <p>We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions.</p>
+      <h2>{examSlug === "bpsc-aedo" ? "AEDO-specific paper archive" : "2017–2026"}</h2>
+      <p>{examSlug === "bpsc-aedo" ? "This is a newly added recruitment. No authenticated AEDO previous-paper set is currently published in this library. The official notification and examination calendar are listed below; original practice questions are kept separate and are never labelled as PYQs." : "We are building a 5–10 year archive. Original question papers, official answer keys where released, and independently checked explanations will be kept separate from model practice questions."}</p>
       <p><b>Important:</b> Memory-based questions will be clearly labelled. They will not be presented as official papers.</p>
     </article>
     <section className="ep-pyq-video-section">
@@ -507,8 +507,8 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       })}
     </div> : <article className="ep-material-card">
       <span className="ep-eyebrow">PAPER COLLECTION IN PROGRESS</span>
-      <h2>No verified previous-year paper solutions published yet</h2>
-      <p>The database currently does not contain authenticated 2017–2026 past-paper records for {exam.name}. I have kept unverified and newly generated practice questions out of this archive so they are not mistaken for actual PYQs.</p>
+      <h2>{examSlug === "bpsc-aedo" ? "No authenticated AEDO previous paper is available yet" : "No verified previous-year paper solutions published yet"}</h2>
+      <p>{examSlug === "bpsc-aedo" ? "The library currently has no source-authenticated AEDO past-paper records. We will not substitute unrelated BPSC recruitment papers or generated practice questions and call them AEDO PYQs." : `The database currently does not contain authenticated 2017–2026 past-paper records for ${exam.name}. I have kept unverified and newly generated practice questions out of this archive so they are not mistaken for actual PYQs.`}</p>
       <p>When papers are added, they will appear here year-wise with paper/phase, source reference, answer key and detailed solution.</p>
     </article>}
     <p className="ep-video-disclaimer">Only source-attributed, answer-checked questions appear in this archive. Original practice sets remain separate.</p>
