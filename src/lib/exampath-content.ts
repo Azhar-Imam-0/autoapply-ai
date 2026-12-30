@@ -9730,6 +9730,52 @@ export const OFFICIAL_VIDEOS: OfficialVideo[] = [
     videoType: "current-update",
     coverage: "Current-affairs revision for the stated period. Cross-check time-sensitive facts against official releases.",
   }
+,
+  {
+    id: "DmjW8F8lMnE",
+    title: "BPSC AEDO Official Syllabus Breakdown · Advertisement 16/2026",
+    examSlugs: ["bpsc-aedo"],
+    publisher: "Vedansh GS Academy",
+    duration: "Syllabus overview · 18 minutes",
+    description: "A recent Hindi walkthrough of the revised Prelims and Mains syllabus, Option E rule and exam structure. Use the BPSC notification as the final authority.",
+    sourceUrl: "https://www.youtube.com/watch?v=DmjW8F8lMnE",
+    tags: ["BPSC AEDO", "syllabus", "exam pattern", "option E", "Prelims", "Mains"],
+    topicKeywords: [],
+    publishedAt: "2026-12-23",
+    language: "Hindi",
+    videoType: "foundation",
+    coverage: "Exam orientation only; not a substitute for subject-wise concept lessons."
+  },
+  {
+    id: "viZV8wWKme0",
+    title: "BPSC AEDO Geography Marathon · India, World and Bihar",
+    examSlugs: ["bpsc-aedo"],
+    publisher: "The Officer's Academy",
+    duration: "Long-form revision class",
+    description: "Geography revision with Bihar-specific rivers, soils, irrigation, physical regions and India/world geography.",
+    sourceUrl: "https://www.youtube.com/watch?v=viZV8wWKme0",
+    tags: ["BPSC AEDO", "Bihar geography", "rivers", "soils", "irrigation", "India geography"],
+    topicKeywords: ["physical geography of india", "physiographic divisions of bihar", "rivers and drainage of bihar", "climate agriculture and resources", "bihar physical regions and rivers", "general geography"],
+    publishedAt: "2026-01-06",
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Broad marathon and MCQ revision. Some facts are from the earlier recruitment cycle; independently verify current figures and official updates."
+  },
+  {
+    id: "xeESYhJ8lcY",
+    title: "BPSC AEDO Economics Marathon · Indian and Bihar Economy",
+    examSlugs: ["bpsc-aedo"],
+    publisher: "The Officer's Academy",
+    duration: "Long-form revision class",
+    description: "A broad economy revision covering economic basics, GDP, budget, public finance and Bihar economy.",
+    sourceUrl: "https://www.youtube.com/watch?v=xeESYhJ8lcY",
+    tags: ["BPSC AEDO", "Indian economy", "Bihar economy", "GDP", "budget", "economic survey"],
+    topicKeywords: ["fundamentals of indian economy", "public finance and development", "bihar economy after independence", "bihar budget and development programmes", "indian economic system"],
+    publishedAt: "2026-01-04",
+    language: "Hindi",
+    videoType: "concept",
+    coverage: "Concept and MCQ revision only. The video contains older 2024–25/2025 figures; do not use those statistics as current without checking the latest Bihar Economic Survey and Budget."
+  }
 ];
 
 
