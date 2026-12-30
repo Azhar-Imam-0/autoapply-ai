@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-30T08:17:00Z",
+  "lastChecked": "2026-12-30T23:50:58Z",
   "mode": "official-source link change detection",
   "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
   "firstRunBaseline": false,
@@ -19,8 +19,9 @@
     {
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
-      "status": "error",
-      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
+      "status": "checked",
+      "matchingLinks": 13,
+      "newLinks": 0
     },
     {
       "name": "RBI",
@@ -80,8 +81,8 @@
       "name": "NHB",
       "url": "https://nhb.org.in/careers/",
       "status": "checked",
-      "matchingLinks": 22,
-      "newLinks": 0
+      "matchingLinks": 23,
+      "newLinks": 1
     },
     {
       "name": "ECGC",
@@ -121,7 +122,7 @@
       "name": "NVS",
       "url": "https://navodaya.gov.in/",
       "status": "error",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "name": "NESTS",
@@ -173,7 +174,7 @@
       "url": "https://www.indiapost.gov.in/",
       "status": "checked",
       "matchingLinks": 8,
-      "newLinks": 0
+      "newLinks": 1
     },
     {
       "name": "ESIC",
@@ -192,8 +193,8 @@
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/",
       "status": "checked",
-      "matchingLinks": 15,
-      "newLinks": 0
+      "matchingLinks": 17,
+      "newLinks": 2
     },
     {
       "name": "CSIR",
@@ -212,8 +213,8 @@
       "name": "ONGC",
       "url": "https://ongcindia.com/",
       "status": "checked",
-      "matchingLinks": 8,
-      "newLinks": 0
+      "matchingLinks": 9,
+      "newLinks": 1
     },
     {
       "name": "IOCL",
@@ -287,5 +288,46 @@
       "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     }
   ],
-  "alerts": []
+  "alerts": [
+    {
+      "id": "1a20cd994562fd4b",
+      "source": "NHB",
+      "title": "English File Download",
+      "url": "https://www.nhb.org.in/wp-content/uploads/2026/12/Technical-Bid-Opening-Notice.pdf",
+      "detectedAt": "2026-12-30T23:50:58Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "90a53c9f123ab905",
+      "source": "India Post",
+      "title": "Public Notice- Temporary suspension of booking of mails destined to USA. (opens in a new tab)",
+      "url": "https://www.indiapost.gov.in/api/documents/file/103pg7k2njv60000p3a0i337nye08g9p0sj633pgzv3iv5x3csuk0i9n7368zk",
+      "detectedAt": "2026-12-30T23:50:58Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "baad4450d22a8f49",
+      "source": "ICMR",
+      "title": "Advertisement (Adv.No. ICMR/Rectt/BMHRC/Faculty/01/2026-RPCell) for the post of Faculty (Medical), ICMR-BMHRC, Bhopal (Last Date extended to July 29, 2026)",
+      "url": "https://www.icmr.gov.in/post/advertisement-adv-no-icmr-rectt-bmhrc-faculty-01-2026-rpcell-for-the-post-of-faculty-medical-icmr-bmhrc-bhopal-last-date-extended-to-july-29-2026",
+      "detectedAt": "2026-12-30T23:50:58Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "74c9ac80a51f11c3",
+      "source": "ICMR",
+      "title": "Notice for interview for various Faculty Positions which refers to Adv.No.ICMR/Rectt./ BMHRC/Faculty/01/2026-RPCell dated. 15.06.2026 at BMHRC, Bhopal",
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Recruitment/1798624216_noticeforinterviewbmhrcfacultypositions2026.pdf",
+      "detectedAt": "2026-12-30T23:50:58Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "90fc08c0acad7ae0",
+      "source": "ONGC",
+      "title": "30 December 2026: List of shortlisted candidates for document verification – NAPS/NATS (Advt. No. ONGC/APPR/1/2026 dated 29.10.2026) - ONGC Ankleshwar Asset",
+      "url": "https://ongcindia.com/documents/77751/2659209/apprentices-result-ankleshwarDec.pdf/891cc0d8-9b56-dec5-153e-a7d190a80e98",
+      "detectedAt": "2026-12-30T23:50:58Z",
+      "reviewStatus": "Unverified — check official notice"
+    }
+  ]
 }
