@@ -9,7 +9,7 @@ import sourceMonitorFeed from "../data/source-monitor.json";
 import directoryFeed from "../data/exam-directory.json";
 
 type Update = { id: string; body: string; title: string; category: string; publishedAt: string; summary: string; applicationStart: string; applicationEnd: string; examDate: string; eligibility: string; officialUrl: string; applicationUrl: string; status: string };
-const verifiedUpdates = updateFeed.updates.filter((item) => !/BPSC|Bihar Public Service Commission|Jharkhand/i.test(item.body + " " + item.title)) as Update[];
+const verifiedUpdates = updateFeed.updates.filter((item) => !/Jharkhand/i.test(item.body + " " + item.title)) as Update[];
 const jharkhandUpdates = updateFeed.updates.filter((item) => /Jharkhand/i.test(item.body + " " + item.title)) as Update[];
 type SourceLead = { id: string; source: string; title: string; url: string; detectedAt: string; reviewStatus: string };
 type SourceStatus = { name: string; url: string; status: string; matchingLinks?: number; newLinks?: number; error?: string };
