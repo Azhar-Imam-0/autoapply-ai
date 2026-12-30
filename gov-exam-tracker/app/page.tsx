@@ -9,7 +9,8 @@ import sourceMonitorFeed from "../data/source-monitor.json";
 import directoryFeed from "../data/exam-directory.json";
 
 type Update = { id: string; body: string; title: string; category: string; publishedAt: string; summary: string; applicationStart: string; applicationEnd: string; examDate: string; eligibility: string; officialUrl: string; applicationUrl: string; status: string };
-const verifiedUpdates = updateFeed.updates.filter((item) => !/BPSC|Bihar Public Service Commission/i.test(item.body + " " + item.title)) as Update[];
+const verifiedUpdates = updateFeed.updates.filter((item) => !/BPSC|Bihar Public Service Commission|Jharkhand/i.test(item.body + " " + item.title)) as Update[];
+const jharkhandUpdates = updateFeed.updates.filter((item) => /Jharkhand/i.test(item.body + " " + item.title)) as Update[];
 type SourceLead = { id: string; source: string; title: string; url: string; detectedAt: string; reviewStatus: string };
 type SourceStatus = { name: string; url: string; status: string; matchingLinks?: number; newLinks?: number; error?: string };
 const sourceMonitor = sourceMonitorFeed as { lastChecked: string | null; note: string; firstRunBaseline: boolean; sources: SourceStatus[]; alerts: SourceLead[] };
@@ -45,7 +46,7 @@ const notices: Notice[] = [
   { exam: "JPSC Combined Civil Services", body: "Jharkhand Public Service Commission", category: "State PSC", notification: "Not announced", lastDate: "Not announced", examDate: "Not announced", status: "Awaiting calendar", official: "https://www.jpsc.gov.in/" },
 ];
 
-const directoryNotices = directoryFeed.exams as Notice[];
+const directoryNotices = directoryFeed.exams as unknown as Notice[];
 const replacedLegacyNames = new Set([
   "SSC CGL / CHSL / MTS / CPO / GD", "IBPS PO / Clerk (CSA) / SO",
   "IBPS RRB Officer / Office Assistant", "SBI PO / Junior Associate",
@@ -53,7 +54,8 @@ const replacedLegacyNames = new Set([
   "NIACL AO / Assistant", "RRB NTPC / Group D / ALP / JE", "CTET / UGC NET",
   "BPSC Combined Competitive Examination", "JPSC Combined Civil Services"
 ]);
-const allNotices = [...notices.filter((item) => !replacedLegacyNames.has(item.exam)), ...directoryNotices.filter((item) => item.id !== "sebi-a")];
+const cycleSpecificIds = new Set(["upsc-cse","upsc-ifos","upsc-ies","upsc-iss","upsc-capf","upsc-cms","upsc-nda","upsc-cds","upsc-ese","upsc-geo"]);
+const allNotices = [...notices.filter((item) => !replacedLegacyNames.has(item.exam)), ...directoryNotices.filter((item) => item.id !== "sebi-a" && !cycleSpecificIds.has(item.id || ""))];
 
 const portals = [
   ["UPSC", "Union Public Service Commission", "https://upsc.gov.in/"],
@@ -97,6 +99,9 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
 
   const unreadUpdates = seenNotificationIds === null ? [] : verifiedUpdates.filter((item) => !seenNotificationIds.includes(item.id));
   const visibleSourceAlerts = sourceMonitor.alerts.filter((item) => /recruit|vacanc|advert|notification|interview|exam|selected|result|corrigend|schedule/i.test(item.title + " " + item.url) && !/\/web\/careers\/(?:$|best-in-class-benefits|brand-sbi)/i.test(item.url)).slice(0, 15);
+  const centralSourceStatuses = sourceMonitor.sources.filter((item) => !/JPSC|JSSC|Jharkhand/i.test(item.name));
+  const visibleCentralAlerts = visibleSourceAlerts.filter((item) => !/JPSC|JSSC|Jharkhand/i.test(item.source));
+  const visibleJharkhandAlerts = visibleSourceAlerts.filter((item) => /JPSC|JSSC|Jharkhand/i.test(item.source));
 
   const markAllNotificationsRead = () => {
     const allIds = verifiedUpdates.map((item) => item.id);
@@ -127,6 +132,7 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
       <div className="epn-table-wrap"><table className="epn-table"><thead><tr><th>Examination / recruitment</th><th>Notification</th><th>Last date</th><th>Exam date</th><th>Status</th><th>Official</th></tr></thead><tbody>
         {allNotices.filter(n=>n.scope==="jharkhand").filter(n=>(status==="All"||n.status===status)&&(n.exam+" "+n.body).toLowerCase().includes(query.toLowerCase())).map(n=><tr key={n.exam}><td><b>{n.exam}</b><small>{n.body}</small></td><td>{n.notification}</td><td>{n.lastDate}</td><td>{n.examDate}</td><td><span className={statusClass(n.status)}>{n.status}</span></td><td><a href={n.official} target="_blank" rel="noreferrer" aria-label={"Official website for "+n.exam}><ExternalLink size={16}/></a></td></tr>)}
       </tbody></table></div>
+      {jharkhandUpdates.length > 0 && <section className="epn-section"><div className="epn-section-heading"><div><span className="epn-kicker">JHARKHAND RECRUITMENT UPDATES</span><h2>Latest Jharkhand notices</h2><p>Updates from Jharkhand authorities are kept separate from the Central / All-India feed.</p></div></div><div className="epn-updates-list">{jharkhandUpdates.map(u=><article className="epn-update-card" key={u.id}><div className="epn-update-top"><span className="epn-update-body">{u.body}</span><span className="epn-update-status">{u.status}</span><time>{u.publishedAt}</time></div><h3>{u.title}</h3><p>{u.summary}</p><p className="epn-update-eligibility"><b>Eligibility:</b> {u.eligibility}</p><div className="epn-update-links"><a href={u.officialUrl} target="_blank" rel="noreferrer">Official notice <ExternalLink size={13}/></a><a href={u.applicationUrl} target="_blank" rel="noreferrer">Recruitment / application page <ExternalLink size={13}/></a></div></article>)}</div></section>}
       <p className="epn-disclaimer"><Clock3 size={14}/> Jharkhand vacancies, domicile/reservation rules, local-language requirements and dates must be confirmed from the relevant JPSC/JSSC department notification. This directory does not imply an active application window.</p>
     </section>}
     {activePage === "eligibility" && <section id="personal-eligibility" className="epn-section epn-eligible-section">
@@ -159,7 +165,7 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
             <div className="epn-open-app-actions"><a className="epn-apply-primary" href="https://ibpsreg.ibps.in/uiiclajul26/" target="_blank" rel="noreferrer">Apply online <ExternalLink size={14}/></a><a href="https://uiic.co.in/web/sites/default/files/Recruitment_UiiC/Uiic-assistant-notification-2026.pdf" target="_blank" rel="noreferrer">Read notification <FileText size={14}/></a></div>
           </article>
         </div>
-        <div className="epn-open-app-note"><b>Jharkhand opportunities:</b> No currently open generalist application matching this degree profile has been confirmed in the latest check. Specialist posts and closed recruitment stages are not listed as apply-now opportunities.</div>
+        <div className="epn-open-app-note"><b>Jharkhand opportunities:</b> No currently open generalist Jharkhand application matching this degree profile has been confirmed in the latest check. Specialist posts and closed recruitment stages are not listed as apply-now opportunities.</div>
         <p className="epn-open-app-checked">Last checked · 29 December 2026 · Confirm status on the official portal before submission.</p>
       </section>
       <div className="epn-eligible-grid">
@@ -188,13 +194,13 @@ export function GovernmentNotificationsPage({ activePage = "all-india" }: { acti
     {activePage === "all-india" && <>
     <section className="epn-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">AUTOMATED OFFICIAL-SOURCE MONITOR</span><h2>New links detected by the agent</h2><p>Checks official recruitment portals twice daily. New links are leads for review, not confirmed notifications. Last check: {sourceMonitor.lastChecked || "First run pending"}.</p></div><a className="epn-calendar-source" href="/api/refresh" aria-label="Open the manual official-source refresh workflow"><RefreshCw size={15}/> Manual refresh <ExternalLink size={13}/></a></div>
-      <div className="epn-hero-note"><CheckCircle2 size={15}/> {sourceMonitor.note} <span> · {sourceMonitor.sources.filter(s=>s.status==="checked").length}/{sourceMonitor.sources.length} sources checked successfully</span></div>
-      {visibleSourceAlerts.length === 0 ? <p className="epn-disclaimer">{sourceMonitor.firstRunBaseline ? "The agent will establish its first baseline on its initial run. New links found on later runs will appear here." : "No new matching links have been detected since the last baseline."}</p> : <div className="epn-updates-list">{visibleSourceAlerts.map(item=><article className="epn-update-card" key={item.id}>
+      <div className="epn-hero-note"><CheckCircle2 size={15}/> {sourceMonitor.note} <span> · {centralSourceStatuses.filter(s=>s.status==="checked").length}/{centralSourceStatuses.length} central sources checked successfully</span></div>
+      {visibleCentralAlerts.length === 0 ? <p className="epn-disclaimer">{sourceMonitor.firstRunBaseline ? "The agent will establish its first baseline on its initial run. New links found on later runs will appear here." : "No new matching links have been detected since the last baseline."}</p> : <div className="epn-updates-list">{visibleCentralAlerts.map(item=><article className="epn-update-card" key={item.id}>
         <div className="epn-update-top"><span className="epn-update-body">{item.source}</span><span className="epn-update-status">Needs verification</span><time>{item.detectedAt}</time></div>
         <h3>{item.title}</h3><p>New matching link detected on the official {item.source} portal. Open it and verify the original notice, dates and eligibility before relying on it.</p>
         <div className="epn-update-links"><a href={item.url} target="_blank" rel="noreferrer">Open detected official link <ExternalLink size={13}/></a></div>
       </article>)}</div>}
-      <div className="epn-portal-grid">{sourceMonitor.sources.map(source=><div className="epn-portal" key={source.name}><span><b>{source.name}</b><small>{source.status === "checked" ? `${source.matchingLinks ?? 0} matching links · ${source.newLinks ?? 0} new` : `Check failed: ${source.error || "Unknown error"}`}</small></span><a href={source.url} target="_blank" rel="noreferrer" aria-label={`Open ${source.name} official portal`}><ExternalLink size={16}/></a></div>)}</div>
+      <div className="epn-portal-grid">{centralSourceStatuses.map(source=><div className="epn-portal" key={source.name}><span><b>{source.name}</b><small>{source.status === "checked" ? `${source.matchingLinks ?? 0} matching links · ${source.newLinks ?? 0} new` : `Check failed: ${source.error || "Unknown error"}`}</small></span><a href={source.url} target="_blank" rel="noreferrer" aria-label={`Open ${source.name} official portal`}><ExternalLink size={16}/></a></div>)}</div>
     </section>
     <section className="epn-section">
       <div className="epn-section-heading"><div><span className="epn-kicker">LATEST VERIFIED UPDATES</span><h2>Recruitment announcements</h2><p>New notices, corrigenda and recruitment updates verified against official source documents. Latest check: {updateFeed.lastChecked}.</p></div></div>
