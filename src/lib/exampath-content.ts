@@ -13,6 +13,7 @@ export const EXAMS: ExamDefinition[] = [
   { slug: "rbi-grade-b", code: "RBI_GRADE_B", name: "RBI Grade B", authority: "Reserve Bank of India", short: "RBI", description: "Build concepts for Phase I, ESI, Finance and Management.", officialUrl: "https://www.rbi.org.in/" },
   { slug: "sebi-grade-a", code: "SEBI_GRADE_A", name: "SEBI Grade A", authority: "Securities and Exchange Board of India", short: "SEBI", description: "Study the common paper and stream-specific syllabus.", officialUrl: "https://www.sebi.gov.in/" },
   { slug: "nabard-grade-a", code: "NABARD_GRADE_A", name: "NABARD Grade A", authority: "National Bank for Agriculture and Rural Development", short: "NABARD", description: "Prepare for the Generalist stream, including ESI and ARD.", officialUrl: "https://www.nabard.org/" },
+  { slug: "bpsc-aedo", code: "BPSC_AEDO", name: "BPSC Assistant Education Development Officer", authority: "Bihar Public Service Commission", short: "BPSC AEDO", description: "Prepare for Prelims, General Language, General Studies and General Aptitude with Bihar-focused coverage.", officialUrl: "https://bpsc.bihar.gov.in/" },
 ];
 
 export type OfficialVideo = {
