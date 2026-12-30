@@ -157,8 +157,8 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
       </div>
     </section>
     <section className="ep-phase-section">
-      <div className="ep-section-title"><div><span className="ep-eyebrow">BEYOND WRITTEN EXAMS</span><h2>Final-stage and assessment preparation</h2><p>Prepare for the actual final stages prescribed for this exam, with topic coverage, practice drills and video demonstrations.</p></div></div>
-      <Link href={`/exam-prep/${examSlug}/selection-prep`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>Complete Selection Preparation</b><small>Prepare for every official stage through final interview</small><em>Open complete preparation plan</em></span><ChevronRight size={18}/></Link>
+      <div className="ep-section-title"><div><span className="ep-eyebrow">{examSlug === "bpsc-aedo" ? "AFTER THE WRITTEN EXAM" : "BEYOND WRITTEN EXAMS"}</span><h2>{examSlug === "bpsc-aedo" ? "Document verification preparation" : "Final-stage and assessment preparation"}</h2><p>{examSlug === "bpsc-aedo" ? "Prepare original certificates, category claims and eligibility documents. The current AEDO notification does not prescribe an interview." : "Prepare for the actual final stages prescribed for this exam, with topic coverage, practice drills and video demonstrations."}</p></div></div>
+      <Link href={`/exam-prep/${examSlug}/selection-prep`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>{examSlug === "bpsc-aedo" ? "Document Verification Checklist" : "Complete Selection Preparation"}</b><small>{examSlug === "bpsc-aedo" ? "Degree, marksheets, date-of-birth, domicile and applicable reservation certificates" : "Prepare for every official stage through final interview"}</small><em>Open complete preparation plan</em></span><ChevronRight size={18}/></Link>
     </section>
     </>}
     <section className="ep-folder-grid" aria-label="Study folders">
@@ -174,7 +174,8 @@ export function ExamFolderPage({ examSlug }: { examSlug: string }) {
         <span className="ep-folder-icon"><ClipboardList size={23}/></span>
         <span className="ep-folder-copy"><b>Previous Year Papers & Solutions</b><small>Year-wise papers, answer keys and detailed explanations</small><em>2017–2026 archive · verification in progress</em></span><ChevronRight size={18}/>
       </Link>}
-      {<Link href={`/exam-prep/${examSlug}/mock-tests`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>{examSlug === "rbi-grade-b" ? "Phase I Mock Tests" : "Question-bank practice"}</b><small>{examSlug === "rbi-grade-b" ? "Full-length timed papers · 200 questions · 120 minutes" : "Timed practice from verified, exam-tagged questions"}</small><em>{examSlug === "rbi-grade-b" ? "Published practice papers" : "Open a timed practice set"}</em></span><ChevronRight size={18}/></Link>}
+      {<Link href={`/exam-prep/${examSlug}/mock-tests`} className="ep-folder-card"><span className="ep-folder-icon"><ClipboardList size={23}/></span><span className="ep-folder-copy"><b>{examSlug === "rbi-grade-b" ? "Phase I Mock Tests" : examSlug === "bpsc-aedo" ? "Prelims & Mains Mock Tests" : "Question-bank practice"}</b><small>{examSlug === "rbi-grade-b" ? "Full-length timed papers · 200 questions · 120 minutes" : examSlug === "bpsc-aedo" ? "Prelims: 150 questions · 150 marks · 120 minutes; Mains: three objective papers" : "Timed practice from verified, exam-tagged questions"}</small><em>{examSlug === "rbi-grade-b" ? "Published practice papers" : examSlug === "bpsc-aedo" ? "Open stage-wise practice tests" : "Open a timed practice set"}</em></span><ChevronRight size={18}/></Link>}
+      {examSlug === "bpsc-aedo" && <Link href={`/exam-prep/${examSlug}/current-affairs`} className="ep-folder-card"><span className="ep-folder-icon"><BookOpen size={23}/></span><span className="ep-folder-copy"><b>Daily General Awareness & Monthly Archive</b><small>National, international and Bihar current affairs with dated sources and answer explanations</small><em>Open daily and month-wise revision</em></span><ChevronRight size={18}/></Link>}
       <Link href={`/exam-prep/${examSlug}/videos`} className="ep-folder-card">
         <span className="ep-folder-icon"><Video size={23}/></span>
         <span className="ep-folder-copy"><b>Video library</b><small>Official and selected learning videos</small><em>{videosForExam(examSlug).length} videos available</em></span><ChevronRight size={18}/>
@@ -207,7 +208,7 @@ export function SyllabusFolderPage({ examSlug, phase }: { examSlug: string; phas
     return [...map.entries()];
   }, [items]);
   if (!exam) return <PageShell examSlug={examSlug} current="Syllabus"><h1>Exam not found</h1></PageShell>;
-  const phaseTitle = phase === "phase-1" ? "Phase I Syllabus" : phase === "phase-2" ? "Phase II Syllabus" : phase === "paper-1" ? "Paper I Syllabus" : phase === "paper-2" ? "Paper II Syllabus" : "Syllabus";
+  const phaseTitle = phase === "phase-1" ? (examSlug === "bpsc-aedo" ? "Preliminary Examination Syllabus" : "Phase I Syllabus") : phase === "phase-2" ? "Phase II Syllabus" : phase === "paper-1" ? "Paper I Syllabus" : phase === "paper-2" ? "Paper II Syllabus" : phase === "paper-3" ? "Paper III Syllabus" : "Syllabus";
   return <PageShell examSlug={examSlug} current={phaseTitle}>
     <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name}</span><h1>{phaseTitle}</h1><p>Choose a subject folder to see its topics. Shared syllabus topics remain visible in every applicable paper.</p></section>
     {error && <p className="ep-inline-note">Could not load syllabus: {error}</p>}
@@ -240,7 +241,7 @@ export function SubjectTopicsPage({ examSlug, subjectSlug, phase }: { examSlug: 
   }, [items]);
   if (!exam) return <PageShell examSlug={examSlug} current="Topics"><h1>Exam not found</h1></PageShell>;
   return <PageShell examSlug={examSlug} current={subject}>
-    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · {phase === "phase-1" ? "PHASE I" : phase === "phase-2" ? "PHASE II" : phase === "paper-1" ? "PAPER I" : phase === "paper-2" ? "PAPER II" : "SYLLABUS"}</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
+    <section className="ep-page-heading"><span className="ep-eyebrow">{exam.name} · {phase === "phase-1" ? (examSlug === "bpsc-aedo" ? "PRELIMS" : "PHASE I") : phase === "phase-2" ? "PHASE II" : phase === "paper-1" ? "PAPER I" : phase === "paper-2" ? "PAPER II" : phase === "paper-3" ? "PAPER III" : "SYLLABUS"}</span><h1>{subject}</h1><p>Open a topic to see its study material, audio, questions and videos.</p></section>
     {error && <p className="ep-inline-note">Could not load topics: {error}</p>}
     {loading ? <div className="ep-loading">Loading topics…</div> : topicGroups.length ? <div className="ep-topic-list">{topicGroups.map(([topic, rows], index) => <article className="ep-topic-row ep-topic-group" key={topic}><div className="ep-topic-main"><span className="ep-topic-number">{String(index + 1).padStart(2, "0")}</span><div><b>{topic}</b><small>{rows.length} subtopic{rows.length === 1 ? "" : "s"}</small></div></div><div className="ep-topic-subtopics">{rows.map((row) => <Link key={row.id} href={`/exam-prep/${examSlug}/topic/${row.id}`}><span>{row.subtopic || "Open topic material"}</span><ChevronRight size={14}/></Link>)}</div></article>)}</div> : <div className="ep-empty"><h2>Topics are being organised</h2><p>This subject does not have mapped topics yet.</p></div>}
   </PageShell>;
@@ -401,7 +402,7 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
     return () => { alive = false; };
   }, [supabase, exam]);
 
-  if (!exam || !["rbi-grade-b", "nabard-grade-a", "sebi-grade-a"].includes(examSlug)) {
+  if (!exam || !["rbi-grade-b", "nabard-grade-a", "sebi-grade-a", "bpsc-aedo"].includes(examSlug)) {
     return <PageShell examSlug={examSlug} current="Previous year papers"><div className="ep-empty"><h2>Folder not available</h2><Link href={`/exam-prep/${examSlug}`}>Return to exam library</Link></div></PageShell>;
   }
 
@@ -420,6 +421,10 @@ export function PreviousYearPapersPage({ examSlug }: { examSlug: string }) {
       { name: "ixamBee — SEBI Grade A memory-based papers", url: "https://www.ixambee.com/miscellaneous-pdf/sebi_gr_a_2024_phase_1_paper_1_previous_year_paper1722255216.pdf", coverage: "2024 Phase I paper with answers and explanations; PDF." },
       { name: "Adda247 — SEBI Grade A previous papers", url: "https://www.adda247.com/jobs/sebi-grade-a-previous-year-paper/", coverage: "Available Phase I papers from recent cycles, including memory-based sets." },
       { name: "Testbook — SEBI Grade A previous papers", url: "https://testbook.com/sebi-grade-a/previous-year-papers", coverage: "Memory-based papers and practice tests; access may vary by paper." },
+    ],
+    "bpsc-aedo": [
+      { name: "BPSC — Advertisement No. 16/2026", url: "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf", coverage: "Official revised syllabus and examination scheme. The earlier 2025 recruitment advertisement was cancelled; do not treat unrelated BPSC papers as AEDO PYQs." },
+      { name: "BPSC — Official examination calendar", url: "https://bpsc.bihar.gov.in/exam-calendar/", coverage: "Official schedule updates; check for revised dates and notices." },
     ],
   };
   const sourceList = sourceLibraries[examSlug] || [];
