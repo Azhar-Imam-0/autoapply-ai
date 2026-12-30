@@ -45,7 +45,7 @@ type Lesson = {
 type LessonSection = { id: string; lesson_id: string; section_order: number; section_type: string; heading: string; content: string; question_ids: string[] | null };
 type Question = { id: string; lesson_id: string; question: string; options: string[]; correct_option: number; explanation: string; why_others_wrong: string | null; answer_status: string };
 
-type StudyPhase = "phase-1" | "phase-2" | "paper-1" | "paper-2";
+type StudyPhase = "phase-1" | "phase-2" | "paper-1" | "paper-2" | "paper-3";
 
 function belongsToStudyPhase(examSlug: string, item: Pick<SyllabusItem, "phase" | "paper" | "section">, phase?: StudyPhase) {
   if (!phase) return true;
@@ -66,6 +66,13 @@ function belongsToStudyPhase(examSlug: string, item: Pick<SyllabusItem, "phase" 
   if (examSlug === "nabard-grade-a") return phase === "phase-1"
     ? /prelim|phase\s*i/.test(label)
     : phase === "phase-2" && /mains|phase\s*ii/.test(label);
+  if (examSlug === "bpsc-aedo") {
+    if (phase === "phase-1") return item.phase === "PRELIMS";
+    if (phase === "paper-1") return item.phase === "MAINS_LANGUAGE";
+    if (phase === "paper-2") return item.phase === "MAINS_GS";
+    if (phase === "paper-3") return item.phase === "MAINS_APTITUDE";
+    return false;
+  }
   return false;
 }
 
@@ -85,6 +92,12 @@ const STUDY_TRACKS: Record<string, { key: StudyPhase; title: string; description
   "sebi-grade-a": [
     { key: "phase-1", title: "Phase I · Screening", description: "Paper I common aptitude and Paper II stream-specific syllabus" },
     { key: "phase-2", title: "Phase II · Mains", description: "Descriptive English and stream-specific Paper II syllabus" },
+  ],
+  "bpsc-aedo": [
+    { key: "phase-1", title: "Preliminary Examination", description: "General Studies, Bihar-focused topics and General Mental Ability" },
+    { key: "paper-1", title: "Mains Paper I · General Language", description: "General English (30 marks) and General Hindi (70 marks), separately qualifying" },
+    { key: "paper-2", title: "Mains Paper II · General Studies", description: "Indian and Bihar history, geography, polity, economy, science and current affairs" },
+    { key: "paper-3", title: "Mains Paper III · General Aptitude", description: "Numerical ability, arithmetic, reasoning, series, coding and spatial skills" },
   ],
 };
 
