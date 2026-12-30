@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-29",
+  "lastChecked": "2026-12-30",
   "updates": [
     {
       "id": "upsc-advt-16-2026-railway-jso",
@@ -157,14 +157,14 @@
       "title": "Specialist Cadre Officer — Rajbhasha Adhikari (JMGS-I)",
       "category": "Banking / Specialist",
       "publishedAt": "Not stated on portal",
-      "summary": "SBI's Rajbhasha Adhikari Specialist Cadre Officer recruitment is listed on IBPS's official ongoing-recruitments page. The application portal confirms registration from 30 November to 30 December 2026. The application window closes tomorrow (as checked on 29 December 2026).",
+      "summary": "SBI's Rajbhasha Adhikari Specialist Cadre Officer recruitment registration runs from 30 November through 30 December 2026. The application window closes today. Hindi/English language and specialist academic conditions apply; this is not a generalist banking post.",
       "applicationStart": "2026-11-30",
       "applicationEnd": "2026-12-30",
       "examDate": "Not announced",
       "eligibility": "Hindi/English language and specialist academic conditions apply. The user's B.F.Tech qualification should not be assumed to meet the specialist Rajbhasha requirement.",
       "officialUrl": "https://sbi.bank.in/web/careers",
       "applicationUrl": "https://ibpsreg.ibps.in/sbirajmoct26/",
-      "status": "Applications open — closes 30 December 2026"
+      "status": "Applications open — closes today, 30 December 2026"
     },
     {
       "id": "sebi-grade-a-2026-advance-intimation",
@@ -195,6 +195,81 @@
       "officialUrl": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice_BPSC-20261126-8n7etp.pdf",
       "applicationUrl": "https://bpsconline.bihar.gov.in/",
       "status": "Applications open"
+    },
+    {
+      "id": "upsc-cbi-dsp-ldce-2027",
+      "body": "UPSC",
+      "title": "CBI (DSP) Limited Departmental Competitive Examination 2027",
+      "category": "Departmental / LDCE",
+      "publishedAt": "2026-12-16",
+      "summary": "UPSC notification dated 16 December 2026 is active. Applications close 5 January 2027 at 6:00 PM and the two-day examination begins 27 February 2027. This is a Limited Departmental Competitive Examination, not an open recruitment for all graduates.",
+      "applicationStart": "2026-12-16",
+      "applicationEnd": "2027-01-05",
+      "examDate": "2027-02-27",
+      "eligibility": "Strict departmental eligibility applies to eligible serving personnel in the specified feeder services/organisations under the notification. Not open to ordinary external applicants; read the UPSC notice before applying.",
+      "officialUrl": "https://www.upsc.gov.in/active-examinations/cbi-dsp-ldce-3/",
+      "applicationUrl": "https://upsconline.nic.in/",
+      "status": "Applications open — departmental LDCE only"
+    },
+    {
+      "id": "rcf-officer-finance-e1-10112026",
+      "body": "Rashtriya Chemicals and Fertilizers",
+      "title": "Officer (Finance), E1 Grade — Advertisement 10112026",
+      "category": "PSU / Specialist Finance",
+      "publishedAt": "2026-12-24",
+      "summary": "RCF published the Officer (Finance) E1 Grade recruitment on 24 December 2026. The advertisement lists 10 vacancies. Applications opened 24 December and close 9 January 2027 at 5:00 PM. Finance-specific qualifications and experience are mandatory.",
+      "applicationStart": "2026-12-24",
+      "applicationEnd": "2027-01-09",
+      "examDate": "",
+      "eligibility": "Finance-specialist recruitment. The detailed advertisement specifies CA/CMA or the prescribed full-time commerce/finance graduation plus postgraduate finance qualification route and relevant experience. A general unrelated degree alone is not sufficient.",
+      "officialUrl": "https://www.rcfltd.com/files/DETAILED%20ADVERTISEMENT%20FOR%20OFFICER%20%20FINANCE%20E1%20GRADE%202026.pdf",
+      "applicationUrl": "https://ibpsreg.ibps.in/rcffodec26/",
+      "status": "Applications open"
+    },
+    {
+      "id": "rcf-unionised-direct-skill-test-7-posts-05122026",
+      "body": "Rashtriya Chemicals and Fertilizers",
+      "title": "Unionised Category recruitment — 7 posts (Direct Skill Test), Advertisement 05122026",
+      "category": "PSU / Technical and Skilled Posts",
+      "publishedAt": "2026-12-18",
+      "summary": "RCF's official recruitment page lists a 7-post Unionised Category recruitment with online registration from 19 December 2026 to 2 January 2027 at 5:00 PM. The detailed advertisement identifies 3 Equipment Attendant (Auto Workshop–Crane Operator), 1 Nurse Grade II, 1 X-Ray Technician Grade II and 2 Boiler Operator Grade III posts. Selection is by direct skill test.",
+      "applicationStart": "2026-12-19",
+      "applicationEnd": "2027-01-02",
+      "examDate": "",
+      "eligibility": "Highly post-specific: crane operator requires valid heavy-vehicle and mobile-crane licences plus 2 years' experience; nursing and X-ray roles require relevant qualifications and experience; Boiler Operator requires the specified boiler-attendant competency and experience. Not a generalist opening.",
+      "officialUrl": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf",
+      "applicationUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
+      "status": "Applications open — direct skill test; post-specific eligibility"
+    },
+    {
+      "id": "jharkhand-rdd-pmayg-east-singhbhum-block-posts-2026",
+      "body": "Jharkhand Rural Development Department",
+      "title": "PMAY-G recruitment — Accountant-cum-Computer Operator posts, East Singhbhum",
+      "category": "Jharkhand / State Department",
+      "publishedAt": "",
+      "summary": "The Jharkhand Rural Development Department recruitment portal lists two Accountant-cum-Computer Operator vacancies under PMAY-G for East Singhbhum: one District Level and one Block Level. The portal shows applications open from 18 December through 31 December 2026. Candidates must check the original advertisement for post-wise qualification and engagement conditions.",
+      "applicationStart": "2026-12-18",
+      "applicationEnd": "2026-12-31",
+      "examDate": "",
+      "eligibility": "Only the two advertised Accountant-cum-Computer Operator posts are covered. District/block-level posting and PMAY-G scheme conditions apply; verify educational, computer, experience and local conditions in the downloadable advertisement.",
+      "officialUrl": "https://applyrdd.jharkhand.gov.in/AdvtDetails.aspx?id=h0D88ayAMlKdak1SiMcfrA%3D%3D",
+      "applicationUrl": "https://applyrdd.jharkhand.gov.in/CurrentOpenings.aspx",
+      "status": "Applications open — closes 31 December 2026"
+    },
+    {
+      "id": "rbi-liaison-officers-contract-advance-2026",
+      "body": "Reserve Bank of India",
+      "title": "Lateral recruitment of Liaison Officers on full-time contract basis — advance advertisement release",
+      "category": "Banking / Contract / Specialist",
+      "publishedAt": "2026-12-22",
+      "summary": "RBI published a notice on 22 December 2026 stating that the Liaison Officer recruitment advertisement is intended to appear in newspapers from 30 December 2026. This is an advance publication notice, not a complete recruitment notification or confirmed online application window. No application dates are stated in this notice.",
+      "applicationStart": "",
+      "applicationEnd": "",
+      "examDate": "",
+      "eligibility": "Full-time contract lateral engagement. Detailed eligibility, experience, vacancy count, application procedure and dates are not stated in the publication notice; await and verify the full advertisement before treating applications as open.",
+      "officialUrl": "https://rbi.org.in/SCRIPTS/BS_ViewTenders.aspx?Id=26537",
+      "applicationUrl": "https://opportunities.rbi.org.in/",
+      "status": "Upcoming — advertisement publication announced; detailed notice awaited"
     }
   ]
 }
