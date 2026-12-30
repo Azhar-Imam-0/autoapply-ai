@@ -1,266 +1,290 @@
 {
-  "lastChecked": "2026-12-29T20:55:02Z",
+  "lastChecked": "2026-12-30T08:17:00Z",
   "mode": "official-source link change detection",
-  "note": "Expanded to 43 official recruiting-authority sources across Central / All-India and Jharkhand. The expanded source list is awaiting its first complete baseline check. New links will be shown as unverified leads until the original notice is reviewed.",
+  "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
   "firstRunBaseline": false,
   "sources": [
     {
       "name": "UPSC",
       "url": "https://upsc.gov.in/whats-new",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "SSC",
       "url": "https://ssc.gov.in/for-candidates/examination-notices",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error [SSL: UNEXPECTED_MESSAGE] unexpected message (_ssl.c:1011)>"
     },
     {
       "name": "RBI",
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 1,
+      "newLinks": 0
     },
     {
       "name": "SEBI",
       "url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 144,
+      "newLinks": 0
     },
     {
       "name": "NABARD",
       "url": "https://www.nabard.org/careers-notices1.aspx",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "SBI",
       "url": "https://sbi.bank.in/web/careers/current-openings",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 0,
+      "newLinks": 0
     },
     {
       "name": "PFRDA",
       "url": "https://www.pfrda.org.in/web/pfrda/vacancies",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 40,
+      "newLinks": 0
     },
     {
       "name": "IRDAI",
       "url": "https://irdai.gov.in/careers",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 12,
+      "newLinks": 0
     },
     {
       "name": "IFSCA",
       "url": "https://ifsca.gov.in/Jobs",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "name": "SIDBI",
       "url": "https://www.sidbi.in/en/careers",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 3,
+      "newLinks": 0
     },
     {
       "name": "NHB",
       "url": "https://nhb.org.in/careers/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 22,
+      "newLinks": 0
     },
     {
       "name": "ECGC",
       "url": "https://www.ecgc.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 6,
+      "newLinks": 0
     },
     {
       "name": "RRB",
       "url": "https://www.rrbcdg.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "NTA",
       "url": "https://nta.ac.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 500,
+      "newLinks": 0
     },
     {
       "name": "CTET",
       "url": "https://ctet.nic.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 4,
+      "newLinks": 0
     },
     {
       "name": "KVS",
       "url": "https://kvsangathan.nic.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 0,
+      "newLinks": 0
     },
     {
       "name": "NVS",
       "url": "https://navodaya.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "NESTS",
       "url": "https://nests.tribal.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 18,
+      "newLinks": 0
     },
     {
       "name": "DRDO",
       "url": "https://drdo.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "name": "DRDO RAC",
       "url": "https://rac.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error [Errno 111] Connection refused>"
     },
     {
       "name": "ISRO",
       "url": "https://www.isro.gov.in/Careers.html",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 18,
+      "newLinks": 0
     },
     {
       "name": "BARC",
       "url": "https://www.barc.gov.in/careers.html",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "name": "ASRB",
       "url": "https://asrb.org.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "FCI",
       "url": "https://fci.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 0,
+      "newLinks": 0
     },
     {
       "name": "India Post",
       "url": "https://www.indiapost.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 8,
+      "newLinks": 0
     },
     {
       "name": "ESIC",
       "url": "https://www.esic.gov.in/recruitments",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "NHAI",
       "url": "https://nhai.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 0,
+      "newLinks": 0
     },
     {
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 15,
+      "newLinks": 0
     },
     {
       "name": "CSIR",
       "url": "https://www.csir.res.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 3,
+      "newLinks": 0
     },
     {
       "name": "NPCIL",
       "url": "https://www.npcilcareers.co.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "ONGC",
       "url": "https://ongcindia.com/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 8,
+      "newLinks": 0
     },
     {
       "name": "IOCL",
       "url": "https://iocl.com/latest-job-opening",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "HTTP Error 307: Temporary Redirect"
     },
     {
       "name": "NTPC",
       "url": "https://careers.ntpc.co.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "BHEL",
       "url": "https://careers.bhel.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "SAIL",
       "url": "https://sailcareers.com/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 11,
+      "newLinks": 0
     },
     {
       "name": "Coal India",
       "url": "https://www.coalindia.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "name": "AAI",
       "url": "https://www.aai.aero/en/careers",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 0,
+      "newLinks": 0
     },
     {
       "name": "FSSAI",
       "url": "https://www.fssai.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 0,
+      "newLinks": 0
     },
     {
       "name": "JPSC",
       "url": "https://www.jpsc.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 58,
+      "newLinks": 0
     },
     {
       "name": "JSSC",
       "url": "https://jssc.nic.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error timed out>"
     },
     {
       "name": "Jharkhand Government",
       "url": "https://www.jharkhand.gov.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "checked",
+      "matchingLinks": 13,
+      "newLinks": 0
     },
     {
       "name": "Jharkhand High Court",
       "url": "https://jharkhandhighcourt.nic.in/",
-      "status": "pending",
-      "error": "Added to expanded monitoring registry; awaiting next scheduled check."
+      "status": "error",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
     }
   ],
   "alerts": []
