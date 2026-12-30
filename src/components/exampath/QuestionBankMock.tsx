@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { createSupabaseBrowserClient } from "@/lib/supabase";
+import { SEBIMockTests } from "@/components/exampath/SEBIMockTests";
 
 type PracticeQuestion = {
   id: string;
@@ -20,6 +21,11 @@ const EXAMS: Record<string, { code: string; name: string; back: string }> = {
 };
 
 export function QuestionBankMock({ examSlug }: { examSlug: string }) {
+  if (examSlug === "sebi-grade-a") return <SEBIMockTests />;
+  return <LegacyQuestionBankMock examSlug={examSlug} />;
+}
+
+function LegacyQuestionBankMock({ examSlug }: { examSlug: string }) {
   const exam = EXAMS[examSlug];
   const supabase = useMemo(() => createSupabaseBrowserClient(), []);
   const [questions, setQuestions] = useState<PracticeQuestion[]>([]);
