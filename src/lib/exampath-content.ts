@@ -9792,6 +9792,9 @@ export const HOME_FEATURED_VIDEO_IDS = [
   "hHeqcl5N2ek",       // RBI CBDC explainer
   "vUyTeikO-wM",       // SEBI investor awareness
   "QTDVI99qLoo",       // NABARD corporate film
+  "DmjW8F8lMnE",       // BPSC AEDO official syllabus overview
+  "viZV8wWKme0",       // BPSC AEDO geography marathon
+  "xeESYhJ8lcY",       // BPSC AEDO economy marathon
 ] as const;
 
 export function videosForHome() {
