@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-31T08:19:36Z",
+  "lastChecked": "2026-12-31T20:38:19Z",
   "mode": "official-source link change detection",
   "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
   "firstRunBaseline": false,
@@ -20,14 +20,14 @@
       "name": "IBPS",
       "url": "https://www.ibps.in/recruitment/",
       "status": "checked",
-      "matchingLinks": 17,
-      "newLinks": 4
+      "matchingLinks": 15,
+      "newLinks": 0
     },
     {
       "name": "RBI",
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "status": "checked",
-      "matchingLinks": 1,
+      "matchingLinks": 0,
       "newLinks": 0
     },
     {
@@ -55,14 +55,13 @@
       "url": "https://www.pfrda.org.in/web/pfrda/vacancies",
       "status": "checked",
       "matchingLinks": 40,
-      "newLinks": 1
+      "newLinks": 0
     },
     {
       "name": "IRDAI",
       "url": "https://irdai.gov.in/careers",
-      "status": "checked",
-      "matchingLinks": 12,
-      "newLinks": 0
+      "status": "error",
+      "error": "The read operation timed out"
     },
     {
       "name": "IFSCA",
@@ -127,9 +126,8 @@
     {
       "name": "NESTS",
       "url": "https://nests.tribal.gov.in/",
-      "status": "checked",
-      "matchingLinks": 18,
-      "newLinks": 0
+      "status": "error",
+      "error": "<urlopen error [Errno -5] No address associated with hostname>"
     },
     {
       "name": "DRDO",
@@ -212,9 +210,8 @@
     {
       "name": "ONGC",
       "url": "https://ongcindia.com/",
-      "status": "checked",
-      "matchingLinks": 11,
-      "newLinks": 2
+      "status": "error",
+      "error": "The read operation timed out"
     },
     {
       "name": "IOCL",
@@ -264,9 +261,8 @@
     {
       "name": "JPSC",
       "url": "https://www.jpsc.gov.in/",
-      "status": "checked",
-      "matchingLinks": 58,
-      "newLinks": 0
+      "status": "error",
+      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
     },
     {
       "name": "JSSC",
@@ -278,7 +274,7 @@
       "name": "Jharkhand Government",
       "url": "https://www.jharkhand.gov.in/",
       "status": "checked",
-      "matchingLinks": 13,
+      "matchingLinks": 11,
       "newLinks": 0
     },
     {

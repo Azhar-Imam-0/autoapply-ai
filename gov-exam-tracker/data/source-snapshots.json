@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:19:36Z",
+  "updatedAt": "2026-12-31T20:38:19Z",
   "sources": {
     "upsc": {
       "url": "https://upsc.gov.in/whats-new",
@@ -12,10 +12,8 @@
     "ibps": {
       "url": "https://www.ibps.in/recruitment/",
       "urls": [
-        "https://ibpsreg.ibps.in/bomgeooct26/",
         "https://www.ibps.in/index.php/careers",
         "https://www.ibps.in/index.php/careers/",
-        "https://ibpsreg.ibps.in/crnssbloct26/",
         "https://ibpsreg.ibps.in/dpaaaesep26/",
         "https://ibpsreg.ibps.in/ippblmay26/",
         "https://ibpsreg.ibps.in/nabrdamdec26/",
@@ -30,14 +28,12 @@
         "https://www.ibps.in/index.php/recruitment/",
         "https://ibpsreg.ibps.in/uiiclajul26/"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "rbi": {
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
-      "urls": [
-        "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
-      ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "urls": [],
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "sebi": {
       "url": "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
@@ -187,7 +183,7 @@
         "https://www.sebi.gov.in/sebiweb/about/AboutAction.do?doVacancies=yes",
         "https://www.sebi.gov.in/sebiweb/other/careerdetail.jsp?careerId=344"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "nabard": {
       "url": "https://www.nabard.org/careers-notices1.aspx",
@@ -196,7 +192,7 @@
     "sbi": {
       "url": "https://sbi.bank.in/web/careers/current-openings",
       "urls": [],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "pfrda": {
       "url": "https://www.pfrda.org.in/web/pfrda/vacancies",
@@ -242,7 +238,7 @@
         "https://www.pfrda.org.in/web/pfrda/get-to-know/careers/vacancies?delta=10&start=2",
         "https://www.pfrda.org.in/web/pfrda/vacancies"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "irdai": {
       "url": "https://irdai.gov.in/careers",
@@ -273,7 +269,7 @@
         "https://www.sidbi.in/en/latest-development",
         "https://www.sidbi.in/en/careers/careerarchived"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "nhb": {
       "url": "https://nhb.org.in/careers/",
@@ -302,7 +298,7 @@
         "https://www.nhb.org.in/en/vacancy-for-manager-administration-and-security/",
         "https://www.nhb.org.in/hi/careers-with-nhb-archives/"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "ecgc": {
       "url": "https://www.ecgc.in/",
@@ -314,7 +310,7 @@
         "https://main.ecgc.in/financial-result/",
         "https://main.ecgc.in/advertisements/"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "rrb": {
       "url": "https://www.rrbcdg.gov.in/",
@@ -824,7 +820,7 @@
         "https://nta.ac.in/Download/Notice/Notice_20251030154236.pdf",
         "https://nta.ac.in/Download/Notice/Notice_20251030154635.pdf"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "ctet": {
       "url": "https://ctet.nic.in/",
@@ -834,12 +830,12 @@
         "https://ctet.nic.in/duplicate-marks-sheet-and-certificate/",
         "https://ctet.nic.in/"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "kvs": {
       "url": "https://kvsangathan.nic.in/",
       "urls": [],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "nvs": {
       "url": "https://navodaya.gov.in/",
@@ -899,7 +895,7 @@
         "https://www.isro.gov.in/FAQsonCareers.html",
         "https://www.isro.gov.in/ICRB_Recruitment9.html"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "barc": {
       "url": "https://www.barc.gov.in/careers.html",
@@ -912,7 +908,7 @@
     "fci": {
       "url": "https://fci.gov.in/",
       "urls": [],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "india post": {
       "url": "https://www.indiapost.gov.in/",
@@ -926,7 +922,7 @@
         "https://www.indiapost.gov.in/documents/recruitmentrules",
         "https://www.indiapost.gov.in/vacancies"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "esic": {
       "url": "https://www.esic.gov.in/recruitments",
@@ -935,7 +931,7 @@
     "nhai": {
       "url": "https://nhai.gov.in/",
       "urls": [],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "icmr": {
       "url": "https://www.icmr.gov.in/",
@@ -954,7 +950,7 @@
         "https://www.icmr.gov.in/post/result-of-the-call-for-expressions-of-interest-eoi-for-participation-in-unnati-initiative-upgrading-norms-for-growth-and-development-assessment-of-indian-children-phase-ii-cross-sectional-component",
         "https://www.icmr.gov.in/career-results"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "csir": {
       "url": "https://www.csir.res.in/",
@@ -963,7 +959,7 @@
         "https://www.csir.res.in/hi/career-opportunities",
         "https://www.csir.res.in/hi/career-opportunities/recruitment"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "npcil": {
       "url": "https://www.npcilcareers.co.in/",
@@ -1013,7 +1009,7 @@
         "https://sailcareers.com/Default.aspx?PlantName=MTR",
         "https://sailcareers.com/"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "coal india": {
       "url": "https://www.coalindia.in/",
@@ -1022,12 +1018,12 @@
     "aai": {
       "url": "https://www.aai.aero/en/careers",
       "urls": [],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "fssai": {
       "url": "https://www.fssai.gov.in/",
       "urls": [],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "jpsc": {
       "url": "https://www.jpsc.gov.in/",
@@ -1101,8 +1097,6 @@
       "url": "https://www.jharkhand.gov.in/",
       "urls": [
         "https://www.jharkhand.gov.in/Home/ViewDoc?id=D007DO005SD001303122026091158772",
-        "https://www.jharkhand.gov.in/Home/ViewDoc?id=D009DO005SD001525112026014157667",
-        "https://www.jharkhand.gov.in/Home/ViewDoc?id=D009DO005SD001525112026014400664",
         "https://www.jharkhand.gov.in/Home/ViewDoc?id=D012DO003SD00614122026060754454",
         "https://www.jharkhand.gov.in/Home/ViewDoc?id=D012DO003SD00623122026012804024",
         "https://www.jharkhand.gov.in/Home/ViewDoc?id=D009DO005SD001525112026012225956",
@@ -1114,7 +1108,7 @@
         "https://www.jharkhand.gov.in/Home/DocumentList?doctype=eccbc87e4b5ce2fe28308fd9f2a7baf3&subdoctype=1679091c5a880faf6fb5e6087eb1b2dc",
         "https://www.jharkhand.gov.in/Home/DocumentList?doctype=45c48cce2e2d7fbdea1afc51c7c6ad26&subdoctype=1ff1de774005f8da13f42943881c655f"
       ],
-      "checkedAt": "2026-12-31T08:19:36Z"
+      "checkedAt": "2026-12-31T20:38:19Z"
     },
     "jharkhand high court": {
       "url": "https://jharkhandhighcourt.nic.in/",
