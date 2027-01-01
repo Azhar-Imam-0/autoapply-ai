@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-31T20:38:19Z",
+  "lastChecked": "2027-01-01T08:44:09Z",
   "mode": "official-source link change detection",
   "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
   "firstRunBaseline": false,
@@ -27,8 +27,8 @@
       "name": "RBI",
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "status": "checked",
-      "matchingLinks": 0,
-      "newLinks": 0
+      "matchingLinks": 1,
+      "newLinks": 1
     },
     {
       "name": "SEBI",
@@ -55,13 +55,14 @@
       "url": "https://www.pfrda.org.in/web/pfrda/vacancies",
       "status": "checked",
       "matchingLinks": 40,
-      "newLinks": 0
+      "newLinks": 1
     },
     {
       "name": "IRDAI",
       "url": "https://irdai.gov.in/careers",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "checked",
+      "matchingLinks": 12,
+      "newLinks": 0
     },
     {
       "name": "IFSCA",
@@ -80,7 +81,7 @@
       "name": "NHB",
       "url": "https://nhb.org.in/careers/",
       "status": "checked",
-      "matchingLinks": 23,
+      "matchingLinks": 22,
       "newLinks": 0
     },
     {
@@ -126,8 +127,9 @@
     {
       "name": "NESTS",
       "url": "https://nests.tribal.gov.in/",
-      "status": "error",
-      "error": "<urlopen error [Errno -5] No address associated with hostname>"
+      "status": "checked",
+      "matchingLinks": 18,
+      "newLinks": 0
     },
     {
       "name": "DRDO",
@@ -170,9 +172,8 @@
     {
       "name": "India Post",
       "url": "https://www.indiapost.gov.in/",
-      "status": "checked",
-      "matchingLinks": 8,
-      "newLinks": 0
+      "status": "error",
+      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
     },
     {
       "name": "ESIC",
@@ -210,8 +211,9 @@
     {
       "name": "ONGC",
       "url": "https://ongcindia.com/",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "checked",
+      "matchingLinks": 11,
+      "newLinks": 1
     },
     {
       "name": "IOCL",
@@ -261,8 +263,9 @@
     {
       "name": "JPSC",
       "url": "https://www.jpsc.gov.in/",
-      "status": "error",
-      "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
+      "status": "checked",
+      "matchingLinks": 58,
+      "newLinks": 0
     },
     {
       "name": "JSSC",
@@ -273,9 +276,8 @@
     {
       "name": "Jharkhand Government",
       "url": "https://www.jharkhand.gov.in/",
-      "status": "checked",
-      "matchingLinks": 11,
-      "newLinks": 0
+      "status": "error",
+      "error": "The read operation timed out"
     },
     {
       "name": "Jharkhand High Court",
@@ -285,6 +287,30 @@
     }
   ],
   "alerts": [
+    {
+      "id": "659a9e806ae97e74",
+      "source": "RBI",
+      "title": "Vacancies.aspx",
+      "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+      "detectedAt": "2027-01-01T08:44:09Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "1ac85dea23150ec9",
+      "source": "PFRDA",
+      "title": "Custom Range…",
+      "url": "https://www.pfrda.org.in/web/pfrda/get-to-know/careers/vacancies?modifiedFrom=2026-12-31&modifiedTo=2027-01-01",
+      "detectedAt": "2027-01-01T08:44:09Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "03f1f649c2f4ad77",
+      "source": "ONGC",
+      "title": "31 December 2026: List of shortlisted candidates for Secretarial Assistant trade - NAPS (Advt No: ONGC/APPR/1/2026 dated 29.10.2026) ONGC Tel Bhavan, Dehradun",
+      "url": "https://ongcindia.com/documents/77751/2659209/result-secretarial-dehradun.pdf/cc20771d-8fd9-3082-61ab-6914f8dd61c6",
+      "detectedAt": "2027-01-01T08:44:09Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
     {
       "id": "3025dc63cd0df2eb",
       "source": "IBPS",
