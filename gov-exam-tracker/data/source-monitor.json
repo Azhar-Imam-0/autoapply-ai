@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2027-01-01T08:44:09Z",
+  "lastChecked": "2027-01-01T20:58:01Z",
   "mode": "official-source link change detection",
   "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
   "firstRunBaseline": false,
@@ -28,7 +28,7 @@
       "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
       "status": "checked",
       "matchingLinks": 1,
-      "newLinks": 1
+      "newLinks": 0
     },
     {
       "name": "SEBI",
@@ -55,7 +55,7 @@
       "url": "https://www.pfrda.org.in/web/pfrda/vacancies",
       "status": "checked",
       "matchingLinks": 40,
-      "newLinks": 1
+      "newLinks": 0
     },
     {
       "name": "IRDAI",
@@ -173,7 +173,7 @@
       "name": "India Post",
       "url": "https://www.indiapost.gov.in/",
       "status": "error",
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "The read operation timed out"
     },
     {
       "name": "ESIC",
@@ -192,7 +192,7 @@
       "name": "ICMR",
       "url": "https://www.icmr.gov.in/",
       "status": "checked",
-      "matchingLinks": 13,
+      "matchingLinks": 12,
       "newLinks": 0
     },
     {
@@ -213,7 +213,7 @@
       "url": "https://ongcindia.com/",
       "status": "checked",
       "matchingLinks": 11,
-      "newLinks": 1
+      "newLinks": 0
     },
     {
       "name": "IOCL",
@@ -276,17 +276,139 @@
     {
       "name": "Jharkhand Government",
       "url": "https://www.jharkhand.gov.in/",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "checked",
+      "matchingLinks": 11,
+      "newLinks": 0
     },
     {
       "name": "Jharkhand High Court",
       "url": "https://jharkhandhighcourt.nic.in/",
-      "status": "error",
-      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>"
+      "status": "checked",
+      "matchingLinks": 15,
+      "newLinks": 15
     }
   ],
   "alerts": [
+    {
+      "id": "1e24dee5a3581a16",
+      "source": "Jharkhand High Court",
+      "title": "Notice",
+      "url": "https://jharkhandhighcourt.nic.in/notice",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "83f71c327d2ca7de",
+      "source": "Jharkhand High Court",
+      "title": "notices_and_corrigendum",
+      "url": "https://jharkhandhighcourt.nic.in/notices_and_corrigendum",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "6f99ad89dabf2543",
+      "source": "Jharkhand High Court",
+      "title": "Notifications",
+      "url": "https://jharkhandhighcourt.nic.in/notifications",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "d2751047ad0e7106",
+      "source": "Jharkhand High Court",
+      "title": "Vacancies in other Govt. dept.",
+      "url": "https://jharkhandhighcourt.nic.in/vacancies_other_govt_dept",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "245be366256ce7ff",
+      "source": "Jharkhand High Court",
+      "title": "View All",
+      "url": "https://jharkhandhighcourt.nic.in/recruitment",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "d982a400d0ad2f49",
+      "source": "Jharkhand High Court",
+      "title": "➤ Corrigendum of Advt. 05/Admn. Misc. /2024. [24-02-2026] [PDF, 247 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/corrigendum_adv_05admn_misc_2024_24022026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "d99ea042f059ee36",
+      "source": "Jharkhand High Court",
+      "title": "➤ Final result for the post of Assistant/ Clerk of Civil Courts in the State of Jharkhand, under Advt. No. 05/Admn. Misc./2024 [29-04-2026] [PDF, 551 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/Final_Result_Assistant_Civil_Courts_29042026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "46f486af0333edb5",
+      "source": "Jharkhand High Court",
+      "title": "➤ Final result for the post of Legal Assistant on Contractual basis vide Advt. No.01/2026. [26-03-2026] [PDF, 198 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/RESULT_LEGAL_ASSISTANT_26032026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "4beabefd05e727e0",
+      "source": "Jharkhand High Court",
+      "title": "➤ Final result for the posts of Deposition Typist, Court Reader-cum-Deposition Writer and Typist/Copyist for Civil Courts of the State of Jharkhand, vide Advt. No. 03/Admn. Misc./2024 [12-05-2026] [PDF, 549 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/final_result_typist_12052026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "366dba9d32dd3f15",
+      "source": "Jharkhand High Court",
+      "title": "➤ List of candidates eligible for interview of Legal Assistant in the High Court legal Services Committee. [12-03-2026] [PDF, 406 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/eligible_candidates_interview_12032026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "8d2588ec5fffc452",
+      "source": "Jharkhand High Court",
+      "title": "➤ List of candidates shortlisted - Assistant/ Clerk of the Civil Courts in the State of Jharkhand - Advt. No. 05/Admn. Misc./2024. [13-03-2026] [PDF, 378 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/candidates_shortlisted_13032026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "7eba0f7b9d87fb5f",
+      "source": "Jharkhand High Court",
+      "title": "➤ List of candidates shortlisted for the Interview for the posts of Deposition Typist, Court Reader-cum-Deposition Writer and Typist/Copyist for Civil Courts of the State of Jharkhand, under Advt. No. 03/Admn. Misc./2024 [18-04-2026] [PDF, ",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/Deposition_Typist_18042026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "261c4f4f9057211e",
+      "source": "Jharkhand High Court",
+      "title": "➤ Merit list of 714 candidates for engagement of Legal Assistant in the High Court legal Services Committee. [12-03-2026] [PDF, 1581 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/recruitment/merit_list_714_candidate_12032026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "e82a173efb97730a",
+      "source": "Jharkhand High Court",
+      "title": "➤ Sealed Tender are invited for empanelment of advertising agency for publication of various advertisements. [18-11-2026] [PDF, 361 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/tender/tender DAVP 19112026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
+    {
+      "id": "46606667eefe2244",
+      "source": "Jharkhand High Court",
+      "title": "➤ Short Term notice for supply of sports Articles. [23-09-2026] [PDF, 200 KB]",
+      "url": "https://jharkhandhighcourt.nic.in/display_pdf/tender/tender_notice_sports_articles_23092026.pdf",
+      "detectedAt": "2027-01-01T20:58:01Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
     {
       "id": "659a9e806ae97e74",
       "source": "RBI",
