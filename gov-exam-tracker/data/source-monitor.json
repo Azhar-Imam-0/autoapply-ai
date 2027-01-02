@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2027-01-01T20:58:01Z",
+  "lastChecked": "2027-01-02T08:06:45Z",
   "mode": "official-source link change detection",
   "note": "Detected links are leads only. Open the official notice and verify details before treating an item as a confirmed recruitment update.",
   "firstRunBaseline": false,
@@ -55,14 +55,13 @@
       "url": "https://www.pfrda.org.in/web/pfrda/vacancies",
       "status": "checked",
       "matchingLinks": 40,
-      "newLinks": 0
+      "newLinks": 1
     },
     {
       "name": "IRDAI",
       "url": "https://irdai.gov.in/careers",
-      "status": "checked",
-      "matchingLinks": 12,
-      "newLinks": 0
+      "status": "error",
+      "error": "The read operation timed out"
     },
     {
       "name": "IFSCA",
@@ -172,8 +171,9 @@
     {
       "name": "India Post",
       "url": "https://www.indiapost.gov.in/",
-      "status": "error",
-      "error": "The read operation timed out"
+      "status": "checked",
+      "matchingLinks": 8,
+      "newLinks": 0
     },
     {
       "name": "ESIC",
@@ -285,10 +285,18 @@
       "url": "https://jharkhandhighcourt.nic.in/",
       "status": "checked",
       "matchingLinks": 15,
-      "newLinks": 15
+      "newLinks": 0
     }
   ],
   "alerts": [
+    {
+      "id": "20851b5410783627",
+      "source": "PFRDA",
+      "title": "Custom Range…",
+      "url": "https://www.pfrda.org.in/web/pfrda/get-to-know/careers/vacancies?modifiedFrom=2027-01-01&modifiedTo=2027-01-02",
+      "detectedAt": "2027-01-02T08:06:45Z",
+      "reviewStatus": "Unverified — check official notice"
+    },
     {
       "id": "1e24dee5a3581a16",
       "source": "Jharkhand High Court",
