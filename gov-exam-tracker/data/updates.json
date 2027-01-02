@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2027-01-01",
+  "lastChecked": "2027-01-02",
   "updates": [
     {
       "id": "upsc-advt-16-2026-railway-jso",
@@ -217,14 +217,14 @@
       "title": "Unionised Category recruitment — 7 posts (Direct Skill Test), Advertisement 05122026",
       "category": "PSU / Technical and Skilled Posts",
       "publishedAt": "2026-12-18",
-      "summary": "As of 1 January 2027, the official application window remains open until 2 January 2027 at 5:00 PM. The 7 vacancies cover crane operator, nurse, X-ray technician and boiler operator posts; selection is by direct skill test. Strict post-specific licences, qualifications and experience apply.",
+      "summary": "Checked on 2 January 2027: the official IBPS registration portal still lists the application and fee-payment deadline as 2 January 2027 at 5:00 PM. The 7 vacancies cover crane operator, nurse, X-ray technician and boiler operator posts; selection is by direct skill test. Strict post-specific licences, qualifications and experience apply.",
       "applicationStart": "2026-12-19",
       "applicationEnd": "2027-01-02",
       "examDate": "",
       "eligibility": "Highly post-specific: crane operator requires valid heavy-vehicle and mobile-crane licences plus 2 years' experience; nursing and X-ray roles require relevant qualifications and experience; Boiler Operator requires the specified boiler-attendant competency and experience. Not a generalist opening.",
       "officialUrl": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf",
       "applicationUrl": "https://ibpsreg.ibps.in/rcflvapdec26/",
-      "status": "Applications open — closes 2 January 2027 at 5:00 PM; direct skill test and post-specific eligibility"
+      "status": "Applications open — closes today, 2 January 2027 at 5:00 PM; direct skill test and post-specific eligibility"
     },
     {
       "id": "jharkhand-rdd-pmayg-east-singhbhum-block-posts-2026",
@@ -390,6 +390,21 @@
       "officialUrl": "https://uiic.co.in/",
       "applicationUrl": "https://ibpsreg.ibps.in/uiiclajul26/",
       "status": "Applications open"
+    },
+    {
+      "id": "deendayal-port-authority-aee-atm-2026",
+      "body": "Deendayal Port Authority",
+      "title": "Direct recruitment — Assistant Executive Engineer (Mechanical), Assistant Executive Engineer (Civil) and Assistant Traffic Manager Grade I",
+      "category": "Port Authority / Engineering / Operations",
+      "publishedAt": "2026-12-05",
+      "summary": "Deendayal Port Authority Advertisement GA/PS/1736/2026/3663, published for direct recruitment, covers 5 posts: 2 AEE (Mechanical), 2 AEE (Civil) and 1 Assistant Traffic Manager Grade I. The official advertisement and IBPS application portal confirm registration from 5 December 2026 through 4 January 2027. This is a specialist engineering/port-operations recruitment, not a generalist opening.",
+      "applicationStart": "2026-12-05",
+      "applicationEnd": "2027-01-04",
+      "examDate": "",
+      "eligibility": "AEE Mechanical requires a degree in Mechanical Engineering; AEE Civil requires a degree in Civil Engineering; Assistant Traffic Manager Grade I requires a degree, with two years' relevant executive experience in shipping/cargo operations/railway transportation listed as desirable. Age limit 30 years as on 1 December 2026, with specified relaxations. Existing Major Port Authority employees may have a higher age ceiling subject to prescribed qualifications and experience.",
+      "officialUrl": "https://www.deendayalport.gov.in/uploads/Detailed_Advertisement_6ff95483cb.pdf",
+      "applicationUrl": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "status": "Applications open — closes 4 January 2027; engineering/port-operations eligibility"
     }
   ]
 }
